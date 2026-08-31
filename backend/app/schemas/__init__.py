@@ -1,1 +1,1 @@
-"""Pydantic schemas for RosterIQ's API layer."""
+"""Pydantic schemas for Roster Architect's API layer."""

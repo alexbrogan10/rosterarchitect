@@ -1,10 +1,10 @@
-# 🏈 RosterIQ
+# 🏈 Roster Architect
 
 **NFL Front Office Decision Intelligence**
 
-RosterIQ is a full-stack analytics platform for simulating NFL roster construction decisions — the kind of tool a front office analyst might use to evaluate roster health, forecast future needs, and compare extend/replace strategies. It's an independent portfolio project demonstrating full-stack development, applied data analytics, and predictive modeling on sports data.
+Roster Architect is a full-stack analytics platform for simulating NFL roster construction decisions — the kind of tool a front office analyst might use to evaluate roster health, forecast future needs, and compare extend/replace strategies. It's an independent portfolio project demonstrating full-stack development, applied data analytics, and predictive modeling on sports data.
 
-> **Disclaimer:** RosterIQ is an independent analytics and portfolio project. It is not affiliated with, endorsed by, or associated with the National Football League or any NFL team. All analytics and projections are estimates generated from available data and should not be considered professional football operations advice. All teams and players in the bundled sample dataset are entirely fictional, procedurally generated data — not real people or organizations.
+> **Disclaimer:** Roster Architect is an independent analytics and portfolio project. It is not affiliated with, endorsed by, or associated with the National Football League or any NFL team. All analytics and projections are estimates generated from available data and should not be considered professional football operations advice. All teams and players in the bundled sample dataset are entirely fictional, procedurally generated data — not real people or organizations.
 
 ---
 
@@ -37,7 +37,7 @@ RosterIQ is a full-stack analytics platform for simulating NFL roster constructi
 ## Architecture
 
 ```
-RosterIQ/
+roster-architect/
 ├── backend/
 │   ├── app/
 │   │   ├── main.py            # FastAPI app + router registration
@@ -72,7 +72,7 @@ RosterIQ/
 
 ### How a score is built (explainability)
 
-Every headline number in RosterIQ is traceable to a stated formula, not a black box:
+Every headline number in Roster Architect is traceable to a stated formula, not a black box:
 
 1. **Player Value Score** = weighted blend of recent performance, age-curve fit, positional market value, durability, and a rule-based future-outlook proxy.
 2. **Position Health Score** = weighted blend of Starter Strength, Depth, Age Risk, Contract Risk, and Future Stability — each computed from the actual roster and contract data for that team.
@@ -93,7 +93,7 @@ Models are trained offline via `scripts/train_models.py` and loaded from disk �
 
 ## Data
 
-RosterIQ ships with a **fully synthetic, procedurally generated** dataset (`scripts/generate_sample_data.py`, seeded for reproducibility): 8 fictional teams, ~53-player rosters built from realistic positional distributions, multi-season stat histories driven by position-specific aging curves, contracts, and future draft picks. No real player, contract, or team data is used or scraped.
+Roster Architect ships with a **fully synthetic, procedurally generated** dataset (`scripts/generate_sample_data.py`, seeded for reproducibility): 8 fictional teams, ~53-player rosters built from realistic positional distributions, multi-season stat histories driven by position-specific aging curves, contracts, and future draft picks. No real player, contract, or team data is used or scraped.
 
 The ingestion pipeline (`backend/app/ingestion/`) validates everything before it reaches the database:
 

@@ -22,7 +22,7 @@ export function Layout() {
         <div className="flex items-center gap-2 border-b border-surface-700 px-5 py-5">
           <span className="text-2xl">🏈</span>
           <div>
-            <div className="text-lg font-bold leading-tight text-ink-100">RosterIQ</div>
+            <div className="text-lg font-bold leading-tight text-ink-100">Roster Architect</div>
             <div className="text-[11px] leading-tight text-ink-500">Front Office Intelligence</div>
           </div>
         </div>

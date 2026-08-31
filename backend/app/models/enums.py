@@ -1,4 +1,4 @@
-"""Shared enumerations used across the RosterIQ data model."""
+"""Shared enumerations used across the Roster Architect data model."""
 import enum
 
 

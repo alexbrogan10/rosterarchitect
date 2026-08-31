@@ -1,4 +1,4 @@
-"""SQLAlchemy ORM models for RosterIQ."""
+"""SQLAlchemy ORM models for Roster Architect."""
 from app.models.contract import Contract
 from app.models.draft_pick import DraftPick
 from app.models.player import Player

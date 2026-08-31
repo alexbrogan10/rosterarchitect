@@ -1,7 +1,7 @@
 """Data validation and cleaning rules applied to raw CSV data before load.
 
 Handles: missing values, duplicate players, incorrect data types, and
-invalid position codes, per RosterIQ's ingestion requirements.
+invalid position codes, per Roster Architect's ingestion requirements.
 """
 from __future__ import annotations
 

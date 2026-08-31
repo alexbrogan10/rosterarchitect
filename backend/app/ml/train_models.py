@@ -1,4 +1,4 @@
-"""Trains RosterIQ's player-performance projection model.
+"""Trains Roster Architect's player-performance projection model.
 
 Design: rather than predicting a raw future score from scratch (hard with a
 few hundred sample players), the model predicts a *residual correction* on

@@ -1,4 +1,4 @@
-"""Generate a synthetic, fully fictional NFL-style league dataset for RosterIQ.
+"""Generate a synthetic, fully fictional NFL-style league dataset for Roster Architect.
 
 This does NOT use any real player, contract, or team data. It procedurally
 builds a plausible 8-team league (rosters, multi-season stats, contracts,

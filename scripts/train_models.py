@@ -1,4 +1,4 @@
-"""CLI entry point: train and persist RosterIQ's player projection model."""
+"""CLI entry point: train and persist Roster Architect's player projection model."""
 import json
 import os
 import sys

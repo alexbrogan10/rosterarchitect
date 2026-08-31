@@ -32,5 +32,5 @@ else
   echo "Trained model already present — skipping training."
 fi
 
-echo "Starting RosterIQ API..."
+echo "Starting Roster Architect API..."
 exec uvicorn app.main:app --host 0.0.0.0 --port 8000

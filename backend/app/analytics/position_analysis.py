@@ -3,7 +3,7 @@
 For each position group this computes five component scores — Starter
 Strength, Depth, Age Risk, Contract Risk, and Future Stability — and rolls
 them into an Overall Position Health Score with a plain-language
-explanation of the drivers, per RosterIQ's explainability principle.
+explanation of the drivers, per Roster Architect's explainability principle.
 """
 from __future__ import annotations
 
