@@ -1,0 +1,1424 @@
+id,player_id,season,games_played,performance_metrics,overall_performance_score
+1,1,2023,16,"{""pass_yards"": 3593, ""pass_tds"": 30, ""interceptions"": 5, ""completion_pct"": 68.3, ""qbr"": 73.5}",70.2
+2,1,2024,14,"{""pass_yards"": 3602, ""pass_tds"": 26, ""interceptions"": 5, ""completion_pct"": 66.1, ""qbr"": 77.2}",72.4
+3,1,2025,16,"{""pass_yards"": 3964, ""pass_tds"": 36, ""interceptions"": 6, ""completion_pct"": 66.0, ""qbr"": 71.2}",74.1
+4,1,2026,17,"{""pass_yards"": 4109, ""pass_tds"": 30, ""interceptions"": 6, ""completion_pct"": 68.5, ""qbr"": 79.7}",75.3
+5,2,2023,16,"{""pass_yards"": 3463, ""pass_tds"": 20, ""interceptions"": 8, ""completion_pct"": 62.7, ""qbr"": 59.8}",50.4
+6,2,2024,17,"{""pass_yards"": 3333, ""pass_tds"": 28, ""interceptions"": 6, ""completion_pct"": 63.1, ""qbr"": 64.4}",52.8
+7,2,2025,17,"{""pass_yards"": 3774, ""pass_tds"": 25, ""interceptions"": 8, ""completion_pct"": 65.7, ""qbr"": 63.1}",51.0
+8,2,2026,13,"{""pass_yards"": 2578, ""pass_tds"": 21, ""interceptions"": 7, ""completion_pct"": 65.5, ""qbr"": 62.5}",54.1
+9,3,2023,16,"{""pass_yards"": 3255, ""pass_tds"": 24, ""interceptions"": 10, ""completion_pct"": 64.8, ""qbr"": 67.4}",52.7
+10,3,2024,14,"{""pass_yards"": 2952, ""pass_tds"": 17, ""interceptions"": 5, ""completion_pct"": 61.5, ""qbr"": 59.7}",54.6
+11,3,2025,13,"{""pass_yards"": 2706, ""pass_tds"": 23, ""interceptions"": 6, ""completion_pct"": 65.7, ""qbr"": 60.7}",54.8
+12,3,2026,13,"{""pass_yards"": 2736, ""pass_tds"": 22, ""interceptions"": 4, ""completion_pct"": 65.3, ""qbr"": 67.1}",55.3
+13,4,2023,17,"{""rush_yards"": 898, ""rush_tds"": 5, ""yards_per_carry"": 4.4, ""receptions"": 37}",61.5
+14,4,2024,17,"{""rush_yards"": 999, ""rush_tds"": 9, ""yards_per_carry"": 4.1, ""receptions"": 30}",59.0
+15,4,2025,14,"{""rush_yards"": 617, ""rush_tds"": 8, ""yards_per_carry"": 4.4, ""receptions"": 20}",59.8
+16,4,2026,16,"{""rush_yards"": 1026, ""rush_tds"": 10, ""yards_per_carry"": 5.3, ""receptions"": 37}",60.6
+17,5,2025,17,"{""rush_yards"": 619, ""rush_tds"": 4, ""yards_per_carry"": 3.5, ""receptions"": 8}",29.3
+18,5,2026,15,"{""rush_yards"": 765, ""rush_tds"": 4, ""yards_per_carry"": 4.1, ""receptions"": 16}",28.8
+19,6,2023,15,"{""rush_yards"": 789, ""rush_tds"": 8, ""yards_per_carry"": 4.4, ""receptions"": 24}",62.7
+20,6,2024,15,"{""rush_yards"": 990, ""rush_tds"": 7, ""yards_per_carry"": 4.3, ""receptions"": 31}",57.2
+21,6,2025,15,"{""rush_yards"": 620, ""rush_tds"": 7, ""yards_per_carry"": 4.2, ""receptions"": 36}",45.0
+22,6,2026,12,"{""rush_yards"": 301, ""rush_tds"": 7, ""yards_per_carry"": 4.4, ""receptions"": 15}",32.6
+23,7,2024,16,"{""rush_yards"": 1133, ""rush_tds"": 8, ""yards_per_carry"": 4.7, ""receptions"": 19}",64.5
+24,7,2025,13,"{""rush_yards"": 629, ""rush_tds"": 6, ""yards_per_carry"": 4.4, ""receptions"": 34}",63.7
+25,7,2026,15,"{""rush_yards"": 833, ""rush_tds"": 7, ""yards_per_carry"": 4.8, ""receptions"": 37}",68.7
+26,8,2023,15,"{""receptions"": 67, ""rec_yards"": 1254, ""rec_tds"": 9, ""yards_per_reception"": 12.3}",68.7
+27,8,2024,12,"{""receptions"": 49, ""rec_yards"": 782, ""rec_tds"": 8, ""yards_per_reception"": 12.5}",69.5
+28,8,2025,10,"{""receptions"": 44, ""rec_yards"": 540, ""rec_tds"": 6, ""yards_per_reception"": 12.4}",71.7
+29,8,2026,11,"{""receptions"": 40, ""rec_yards"": 914, ""rec_tds"": 6, ""yards_per_reception"": 12.3}",75.8
+30,9,2025,14,"{""receptions"": 75, ""rec_yards"": 1022, ""rec_tds"": 7, ""yards_per_reception"": 13.6}",77.6
+31,9,2026,14,"{""receptions"": 67, ""rec_yards"": 1013, ""rec_tds"": 7, ""yards_per_reception"": 14.3}",82.8
+32,10,2025,17,"{""receptions"": 80, ""rec_yards"": 1059, ""rec_tds"": 6, ""yards_per_reception"": 11.3}",49.8
+33,10,2026,17,"{""receptions"": 62, ""rec_yards"": 907, ""rec_tds"": 3, ""yards_per_reception"": 13.1}",53.1
+34,11,2023,14,"{""receptions"": 41, ""rec_yards"": 740, ""rec_tds"": 1, ""yards_per_reception"": 11.2}",40.1
+35,11,2024,16,"{""receptions"": 41, ""rec_yards"": 368, ""rec_tds"": 4, ""yards_per_reception"": 13.0}",35.7
+36,11,2025,17,"{""receptions"": 42, ""rec_yards"": 611, ""rec_tds"": 2, ""yards_per_reception"": 10.8}",37.2
+37,11,2026,16,"{""receptions"": 56, ""rec_yards"": 711, ""rec_tds"": 4, ""yards_per_reception"": 12.7}",32.6
+38,12,2023,17,"{""receptions"": 62, ""rec_yards"": 1028, ""rec_tds"": 6, ""yards_per_reception"": 10.2}",45.9
+39,12,2024,12,"{""receptions"": 35, ""rec_yards"": 701, ""rec_tds"": 5, ""yards_per_reception"": 11.1}",45.3
+40,12,2025,15,"{""receptions"": 38, ""rec_yards"": 596, ""rec_tds"": 5, ""yards_per_reception"": 13.0}",48.6
+41,12,2026,10,"{""receptions"": 35, ""rec_yards"": 469, ""rec_tds"": 5, ""yards_per_reception"": 13.5}",45.5
+42,13,2025,14,"{""receptions"": 45, ""rec_yards"": 659, ""rec_tds"": 4, ""yards_per_reception"": 11.4}",37.2
+43,13,2026,13,"{""receptions"": 35, ""rec_yards"": 479, ""rec_tds"": 4, ""yards_per_reception"": 12.3}",36.0
+44,14,2023,17,"{""receptions"": 52, ""rec_yards"": 595, ""rec_tds"": 5}",66.7
+45,14,2024,15,"{""receptions"": 26, ""rec_yards"": 600, ""rec_tds"": 4}",64.6
+46,14,2025,17,"{""receptions"": 33, ""rec_yards"": 402, ""rec_tds"": 3}",64.5
+47,14,2026,16,"{""receptions"": 48, ""rec_yards"": 529, ""rec_tds"": 3}",63.4
+48,15,2024,13,"{""receptions"": 30, ""rec_yards"": 366, ""rec_tds"": 4}",54.7
+49,15,2025,16,"{""receptions"": 37, ""rec_yards"": 428, ""rec_tds"": 5}",53.4
+50,15,2026,12,"{""receptions"": 21, ""rec_yards"": 169, ""rec_tds"": 3}",58.6
+51,16,2023,15,"{""receptions"": 39, ""rec_yards"": 337, ""rec_tds"": 2}",41.0
+52,16,2024,12,"{""receptions"": 17, ""rec_yards"": 218, ""rec_tds"": 3}",40.2
+53,16,2025,12,"{""receptions"": 22, ""rec_yards"": 149, ""rec_tds"": 3}",32.8
+54,16,2026,11,"{""receptions"": 21, ""rec_yards"": 143, ""rec_tds"": 1}",26.4
+55,17,2023,12,"{""pressures_allowed"": 19, ""sacks_allowed"": 2, ""run_block_win_rate"": 77.8}",78.4
+56,17,2024,15,"{""pressures_allowed"": 20, ""sacks_allowed"": 5, ""run_block_win_rate"": 81.0}",79.3
+57,17,2025,15,"{""pressures_allowed"": 23, ""sacks_allowed"": 2, ""run_block_win_rate"": 76.1}",80.5
+58,17,2026,16,"{""pressures_allowed"": 15, ""sacks_allowed"": 1, ""run_block_win_rate"": 69.2}",80.0
+59,18,2025,15,"{""pressures_allowed"": 24, ""sacks_allowed"": 3, ""run_block_win_rate"": 75.3}",66.9
+60,18,2026,15,"{""pressures_allowed"": 33, ""sacks_allowed"": 4, ""run_block_win_rate"": 76.8}",70.2
+61,19,2024,16,"{""pressures_allowed"": 30, ""sacks_allowed"": 6, ""run_block_win_rate"": 69.5}",53.2
+62,19,2025,16,"{""pressures_allowed"": 25, ""sacks_allowed"": 5, ""run_block_win_rate"": 63.2}",54.2
+63,19,2026,11,"{""pressures_allowed"": 13, ""sacks_allowed"": 4, ""run_block_win_rate"": 71.6}",54.7
+64,20,2025,16,"{""pressures_allowed"": 26, ""sacks_allowed"": 5, ""run_block_win_rate"": 63.2}",31.4
+65,20,2026,17,"{""pressures_allowed"": 37, ""sacks_allowed"": 7, ""run_block_win_rate"": 61.0}",33.5
+66,21,2025,14,"{""pressures_allowed"": 28, ""sacks_allowed"": 4, ""run_block_win_rate"": 70.8}",62.6
+67,21,2026,14,"{""pressures_allowed"": 18, ""sacks_allowed"": 3, ""run_block_win_rate"": 71.7}",59.2
+68,22,2025,15,"{""pressures_allowed"": 24, ""sacks_allowed"": 4, ""run_block_win_rate"": 69.1}",52.3
+69,22,2026,17,"{""pressures_allowed"": 32, ""sacks_allowed"": 5, ""run_block_win_rate"": 70.4}",55.4
+70,23,2024,14,"{""pressures_allowed"": 18, ""sacks_allowed"": 4, ""run_block_win_rate"": 71.2}",60.8
+71,23,2025,13,"{""pressures_allowed"": 24, ""sacks_allowed"": 4, ""run_block_win_rate"": 70.0}",61.0
+72,23,2026,16,"{""pressures_allowed"": 25, ""sacks_allowed"": 2, ""run_block_win_rate"": 70.6}",63.6
+73,24,2023,16,"{""pressures_allowed"": 22, ""sacks_allowed"": 4, ""run_block_win_rate"": 61.8}",29.3
+74,24,2024,17,"{""pressures_allowed"": 46, ""sacks_allowed"": 5, ""run_block_win_rate"": 60.4}",31.9
+75,24,2025,17,"{""pressures_allowed"": 29, ""sacks_allowed"": 6, ""run_block_win_rate"": 68.5}",29.6
+76,24,2026,12,"{""pressures_allowed"": 23, ""sacks_allowed"": 4, ""run_block_win_rate"": 65.6}",33.0
+77,25,2025,16,"{""pressures_allowed"": 25, ""sacks_allowed"": 6, ""run_block_win_rate"": 59.8}",32.0
+78,25,2026,12,"{""pressures_allowed"": 27, ""sacks_allowed"": 4, ""run_block_win_rate"": 59.2}",33.4
+79,26,2023,14,"{""tackles"": 47, ""sacks"": 9.7, ""tackles_for_loss"": 9.6}",83.2
+80,26,2024,17,"{""tackles"": 75, ""sacks"": 7.5, ""tackles_for_loss"": 8.0}",87.9
+81,26,2025,14,"{""tackles"": 49, ""sacks"": 6.8, ""tackles_for_loss"": 13.2}",90.8
+82,26,2026,12,"{""tackles"": 46, ""sacks"": 11.0, ""tackles_for_loss"": 12.5}",91.0
+83,27,2025,16,"{""tackles"": 35, ""sacks"": 2.5, ""tackles_for_loss"": 6.7}",35.3
+84,27,2026,14,"{""tackles"": 21, ""sacks"": 3.7, ""tackles_for_loss"": 4.6}",33.6
+85,28,2025,17,"{""tackles"": 43, ""sacks"": 3.8, ""tackles_for_loss"": 5.1}",48.4
+86,28,2026,16,"{""tackles"": 53, ""sacks"": 5.4, ""tackles_for_loss"": 8.6}",47.8
+87,29,2023,14,"{""tackles"": 38, ""sacks"": 6.5, ""tackles_for_loss"": 8.9}",65.4
+88,29,2024,10,"{""tackles"": 26, ""sacks"": 5.2, ""tackles_for_loss"": 4.9}",63.5
+89,29,2025,13,"{""tackles"": 37, ""sacks"": 7.7, ""tackles_for_loss"": 9.1}",64.2
+90,29,2026,15,"{""tackles"": 48, ""sacks"": 4.8, ""tackles_for_loss"": 7.5}",64.0
+91,30,2025,12,"{""tackles"": 31, ""sacks"": 4.1, ""tackles_for_loss"": 5.4}",44.1
+92,30,2026,17,"{""tackles"": 27, ""sacks"": 2.7, ""tackles_for_loss"": 5.7}",47.3
+93,31,2024,15,"{""tackles"": 35, ""sacks"": 4.6, ""tackles_for_loss"": 3.0}",28.7
+94,31,2025,17,"{""tackles"": 42, ""sacks"": 2.3, ""tackles_for_loss"": 2.6}",32.9
+95,31,2026,17,"{""tackles"": 46, ""sacks"": 4.3, ""tackles_for_loss"": 5.6}",32.0
+96,32,2023,17,"{""sacks"": 8.9, ""pressures"": 50, ""tackles"": 40}",74.2
+97,32,2024,17,"{""sacks"": 11.4, ""pressures"": 50, ""tackles"": 41}",75.3
+98,32,2025,11,"{""sacks"": 10.8, ""pressures"": 28, ""tackles"": 20}",78.6
+99,32,2026,17,"{""sacks"": 12.8, ""pressures"": 48, ""tackles"": 45}",77.2
+100,33,2025,17,"{""sacks"": 7.9, ""pressures"": 38, ""tackles"": 31}",53.3
+101,33,2026,13,"{""sacks"": 7.8, ""pressures"": 25, ""tackles"": 19}",55.4
+102,34,2023,16,"{""sacks"": 7.9, ""pressures"": 39, ""tackles"": 33}",48.4
+103,34,2024,12,"{""sacks"": 7.0, ""pressures"": 25, ""tackles"": 20}",48.7
+104,34,2025,16,"{""sacks"": 6.8, ""pressures"": 29, ""tackles"": 30}",49.8
+105,34,2026,16,"{""sacks"": 8.1, ""pressures"": 27, ""tackles"": 26}",53.4
+106,35,2025,17,"{""sacks"": 1.7, ""pressures"": 30, ""tackles"": 33}",33.1
+107,35,2026,14,"{""sacks"": 4.6, ""pressures"": 19, ""tackles"": 20}",37.7
+108,36,2023,16,"{""tackles"": 128, ""sacks"": 4.9, ""interceptions"": 2, ""pass_deflections"": 9}",91.4
+109,36,2024,14,"{""tackles"": 94, ""sacks"": 4.3, ""interceptions"": 3, ""pass_deflections"": 8}",93.9
+110,36,2025,16,"{""tackles"": 82, ""sacks"": 4.8, ""interceptions"": 2, ""pass_deflections"": 6}",94.8
+111,36,2026,15,"{""tackles"": 88, ""sacks"": 5.0, ""interceptions"": 2, ""pass_deflections"": 7}",95.1
+112,37,2025,15,"{""tackles"": 72, ""sacks"": 3.6, ""interceptions"": 1, ""pass_deflections"": 4}",57.4
+113,37,2026,16,"{""tackles"": 87, ""sacks"": 2.6, ""interceptions"": 1, ""pass_deflections"": 3}",58.9
+114,38,2025,13,"{""tackles"": 56, ""sacks"": 1.0, ""interceptions"": 2, ""pass_deflections"": 4}",44.0
+115,38,2026,17,"{""tackles"": 63, ""sacks"": 3.9, ""interceptions"": 1, ""pass_deflections"": 3}",45.1
+116,39,2024,17,"{""tackles"": 68, ""sacks"": 3.0, ""interceptions"": 0, ""pass_deflections"": 3}",35.1
+117,39,2025,15,"{""tackles"": 50, ""sacks"": 1.9, ""interceptions"": 2, ""pass_deflections"": 3}",37.7
+118,39,2026,14,"{""tackles"": 53, ""sacks"": 2.0, ""interceptions"": 1, ""pass_deflections"": 5}",40.3
+119,40,2025,15,"{""tackles"": 70, ""sacks"": 2.8, ""interceptions"": 2, ""pass_deflections"": 5}",46.9
+120,40,2026,16,"{""tackles"": 40, ""sacks"": 2.7, ""interceptions"": 0, ""pass_deflections"": 2}",49.1
+121,41,2025,16,"{""pass_deflections"": 16, ""interceptions"": 3, ""tackles"": 36, ""targets_allowed_comp_pct"": 57.4}",61.3
+122,41,2026,12,"{""pass_deflections"": 12, ""interceptions"": 3, ""tackles"": 36, ""targets_allowed_comp_pct"": 57.6}",62.0
+123,42,2024,14,"{""pass_deflections"": 7, ""interceptions"": 3, ""tackles"": 36, ""targets_allowed_comp_pct"": 55.1}",51.9
+124,42,2025,17,"{""pass_deflections"": 12, ""interceptions"": 3, ""tackles"": 33, ""targets_allowed_comp_pct"": 60.5}",52.1
+125,42,2026,14,"{""pass_deflections"": 13, ""interceptions"": 4, ""tackles"": 43, ""targets_allowed_comp_pct"": 63.3}",53.2
+126,43,2023,14,"{""pass_deflections"": 13, ""interceptions"": 3, ""tackles"": 37, ""targets_allowed_comp_pct"": 60.4}",57.3
+127,43,2024,17,"{""pass_deflections"": 12, ""interceptions"": 2, ""tackles"": 51, ""targets_allowed_comp_pct"": 57.5}",52.5
+128,43,2025,13,"{""pass_deflections"": 8, ""interceptions"": 3, ""tackles"": 29, ""targets_allowed_comp_pct"": 58.9}",51.4
+129,43,2026,16,"{""pass_deflections"": 11, ""interceptions"": 3, ""tackles"": 39, ""targets_allowed_comp_pct"": 54.7}",44.6
+130,44,2023,14,"{""pass_deflections"": 10, ""interceptions"": 3, ""tackles"": 30, ""targets_allowed_comp_pct"": 62.6}",49.9
+131,44,2024,13,"{""pass_deflections"": 13, ""interceptions"": 3, ""tackles"": 31, ""targets_allowed_comp_pct"": 57.8}",48.5
+132,44,2025,14,"{""pass_deflections"": 12, ""interceptions"": 2, ""tackles"": 35, ""targets_allowed_comp_pct"": 56.2}",50.3
+133,44,2026,15,"{""pass_deflections"": 17, ""interceptions"": 1, ""tackles"": 44, ""targets_allowed_comp_pct"": 60.2}",51.9
+134,45,2025,15,"{""pass_deflections"": 7, ""interceptions"": 3, ""tackles"": 42, ""targets_allowed_comp_pct"": 60.3}",47.1
+135,45,2026,13,"{""pass_deflections"": 10, ""interceptions"": 1, ""tackles"": 26, ""targets_allowed_comp_pct"": 61.0}",50.2
+136,46,2023,15,"{""pass_deflections"": 11, ""interceptions"": 2, ""tackles"": 29, ""targets_allowed_comp_pct"": 54.7}",54.2
+137,46,2024,14,"{""pass_deflections"": 8, ""interceptions"": 2, ""tackles"": 35, ""targets_allowed_comp_pct"": 61.7}",43.3
+138,46,2025,17,"{""pass_deflections"": 12, ""interceptions"": 2, ""tackles"": 40, ""targets_allowed_comp_pct"": 66.8}",36.3
+139,46,2026,16,"{""pass_deflections"": 8, ""interceptions"": 2, ""tackles"": 22, ""targets_allowed_comp_pct"": 67.2}",22.3
+140,47,2023,15,"{""tackles"": 79, ""interceptions"": 3, ""pass_deflections"": 10}",82.4
+141,47,2024,16,"{""tackles"": 73, ""interceptions"": 3, ""pass_deflections"": 9}",78.5
+142,47,2025,14,"{""tackles"": 72, ""interceptions"": 3, ""pass_deflections"": 8}",69.5
+143,47,2026,13,"{""tackles"": 51, ""interceptions"": 2, ""pass_deflections"": 10}",65.5
+144,48,2023,14,"{""tackles"": 52, ""interceptions"": 3, ""pass_deflections"": 8}",55.4
+145,48,2024,17,"{""tackles"": 72, ""interceptions"": 2, ""pass_deflections"": 9}",57.1
+146,48,2025,14,"{""tackles"": 56, ""interceptions"": 2, ""pass_deflections"": 7}",56.7
+147,48,2026,10,"{""tackles"": 29, ""interceptions"": 1, ""pass_deflections"": 6}",50.8
+148,49,2023,11,"{""tackles"": 32, ""interceptions"": 1, ""pass_deflections"": 5}",31.1
+149,49,2024,13,"{""tackles"": 37, ""interceptions"": 1, ""pass_deflections"": 5}",27.7
+150,49,2025,17,"{""tackles"": 39, ""interceptions"": 1, ""pass_deflections"": 4}",23.5
+151,49,2026,14,"{""tackles"": 38, ""interceptions"": 1, ""pass_deflections"": 4}",23.4
+152,50,2023,12,"{""tackles"": 42, ""interceptions"": 3, ""pass_deflections"": 7}",55.7
+153,50,2024,14,"{""tackles"": 49, ""interceptions"": 2, ""pass_deflections"": 11}",58.1
+154,50,2025,17,"{""tackles"": 61, ""interceptions"": 2, ""pass_deflections"": 6}",54.7
+155,50,2026,12,"{""tackles"": 36, ""interceptions"": 1, ""pass_deflections"": 6}",61.5
+156,51,2023,16,"{""field_goal_pct"": 93.6, ""punt_avg"": 44.4, ""kicking_rating"": 84.9}",88.0
+157,51,2024,15,"{""field_goal_pct"": 93.3, ""punt_avg"": 44.1, ""kicking_rating"": 90.2}",91.9
+158,51,2025,16,"{""field_goal_pct"": 97.3, ""punt_avg"": 47.3, ""kicking_rating"": 86.7}",94.7
+159,51,2026,14,"{""field_goal_pct"": 95.3, ""punt_avg"": 45.3, ""kicking_rating"": 88.1}",87.8
+160,52,2023,15,"{""field_goal_pct"": 89.2, ""punt_avg"": 42.3, ""kicking_rating"": 78.7}",63.3
+161,52,2024,17,"{""field_goal_pct"": 83.0, ""punt_avg"": 43.1, ""kicking_rating"": 75.0}",63.3
+162,52,2025,16,"{""field_goal_pct"": 86.7, ""punt_avg"": 44.2, ""kicking_rating"": 82.4}",68.0
+163,52,2026,14,"{""field_goal_pct"": 86.3, ""punt_avg"": 42.4, ""kicking_rating"": 77.0}",66.2
+164,53,2024,15,"{""field_goal_pct"": 84.5, ""punt_avg"": 41.0, ""kicking_rating"": 74.2}",65.4
+165,53,2025,17,"{""field_goal_pct"": 84.6, ""punt_avg"": 42.4, ""kicking_rating"": 73.5}",60.5
+166,53,2026,16,"{""field_goal_pct"": 87.1, ""punt_avg"": 40.8, ""kicking_rating"": 73.1}",63.3
+167,54,2023,17,"{""pass_yards"": 3815, ""pass_tds"": 22, ""interceptions"": 6, ""completion_pct"": 68.1, ""qbr"": 56.6}",64.0
+168,54,2024,12,"{""pass_yards"": 2899, ""pass_tds"": 20, ""interceptions"": 6, ""completion_pct"": 67.0, ""qbr"": 80.3}",65.3
+169,54,2025,16,"{""pass_yards"": 3350, ""pass_tds"": 32, ""interceptions"": 6, ""completion_pct"": 64.9, ""qbr"": 71.5}",64.2
+170,54,2026,16,"{""pass_yards"": 3947, ""pass_tds"": 29, ""interceptions"": 4, ""completion_pct"": 65.9, ""qbr"": 75.8}",64.6
+171,55,2023,15,"{""pass_yards"": 2693, ""pass_tds"": 21, ""interceptions"": 10, ""completion_pct"": 61.0, ""qbr"": 52.1}",43.9
+172,55,2024,16,"{""pass_yards"": 2782, ""pass_tds"": 22, ""interceptions"": 10, ""completion_pct"": 60.9, ""qbr"": 57.7}",34.2
+173,55,2025,16,"{""pass_yards"": 3294, ""pass_tds"": 20, ""interceptions"": 10, ""completion_pct"": 59.7, ""qbr"": 50.3}",31.2
+174,55,2026,14,"{""pass_yards"": 2577, ""pass_tds"": 11, ""interceptions"": 11, ""completion_pct"": 59.3, ""qbr"": 51.7}",25.2
+175,56,2023,16,"{""pass_yards"": 3668, ""pass_tds"": 27, ""interceptions"": 9, ""completion_pct"": 67.9, ""qbr"": 74.1}",55.6
+176,56,2024,14,"{""pass_yards"": 2990, ""pass_tds"": 18, ""interceptions"": 7, ""completion_pct"": 67.0, ""qbr"": 60.7}",57.1
+177,56,2025,13,"{""pass_yards"": 2604, ""pass_tds"": 23, ""interceptions"": 6, ""completion_pct"": 64.8, ""qbr"": 54.7}",55.6
+178,56,2026,16,"{""pass_yards"": 3219, ""pass_tds"": 25, ""interceptions"": 6, ""completion_pct"": 65.7, ""qbr"": 60.2}",48.4
+179,57,2023,17,"{""rush_yards"": 958, ""rush_tds"": 11, ""yards_per_carry"": 5.3, ""receptions"": 38}",85.3
+180,57,2024,17,"{""rush_yards"": 1354, ""rush_tds"": 9, ""yards_per_carry"": 4.8, ""receptions"": 44}",83.9
+181,57,2025,17,"{""rush_yards"": 1250, ""rush_tds"": 8, ""yards_per_carry"": 5.1, ""receptions"": 53}",85.6
+182,57,2026,17,"{""rush_yards"": 1194, ""rush_tds"": 8, ""yards_per_carry"": 4.7, ""receptions"": 33}",86.0
+183,58,2025,15,"{""rush_yards"": 655, ""rush_tds"": 8, ""yards_per_carry"": 4.4, ""receptions"": 20}",38.2
+184,58,2026,14,"{""rush_yards"": 646, ""rush_tds"": 5, ""yards_per_carry"": 3.9, ""receptions"": 31}",39.6
+185,59,2023,17,"{""rush_yards"": 860, ""rush_tds"": 4, ""yards_per_carry"": 3.8, ""receptions"": 20}",49.9
+186,59,2024,15,"{""rush_yards"": 801, ""rush_tds"": 5, ""yards_per_carry"": 3.4, ""receptions"": 23}",42.3
+187,59,2025,17,"{""rush_yards"": 395, ""rush_tds"": 4, ""yards_per_carry"": 4.3, ""receptions"": 26}",32.4
+188,59,2026,15,"{""rush_yards"": 466, ""rush_tds"": 4, ""yards_per_carry"": 3.4, ""receptions"": 21}",17.8
+189,60,2025,16,"{""rush_yards"": 525, ""rush_tds"": 6, ""yards_per_carry"": 3.7, ""receptions"": 21}",40.8
+190,60,2026,17,"{""rush_yards"": 789, ""rush_tds"": 5, ""yards_per_carry"": 4.2, ""receptions"": 10}",42.5
+191,61,2023,15,"{""receptions"": 64, ""rec_yards"": 1178, ""rec_tds"": 7, ""yards_per_reception"": 11.7}",74.7
+192,61,2024,9,"{""receptions"": 42, ""rec_yards"": 595, ""rec_tds"": 7, ""yards_per_reception"": 14.7}",79.6
+193,61,2025,15,"{""receptions"": 53, ""rec_yards"": 1109, ""rec_tds"": 8, ""yards_per_reception"": 14.0}",80.2
+194,61,2026,12,"{""receptions"": 70, ""rec_yards"": 689, ""rec_tds"": 8, ""yards_per_reception"": 11.8}",73.8
+195,62,2024,13,"{""receptions"": 53, ""rec_yards"": 736, ""rec_tds"": 4, ""yards_per_reception"": 11.7}",57.0
+196,62,2025,14,"{""receptions"": 42, ""rec_yards"": 679, ""rec_tds"": 5, ""yards_per_reception"": 13.3}",60.3
+197,62,2026,15,"{""receptions"": 55, ""rec_yards"": 842, ""rec_tds"": 5, ""yards_per_reception"": 11.5}",58.8
+198,63,2025,15,"{""receptions"": 38, ""rec_yards"": 538, ""rec_tds"": 5, ""yards_per_reception"": 13.0}",46.2
+199,63,2026,16,"{""receptions"": 66, ""rec_yards"": 742, ""rec_tds"": 6, ""yards_per_reception"": 11.3}",50.3
+200,64,2025,16,"{""receptions"": 64, ""rec_yards"": 879, ""rec_tds"": 6, ""yards_per_reception"": 14.0}",54.9
+201,64,2026,15,"{""receptions"": 66, ""rec_yards"": 962, ""rec_tds"": 4, ""yards_per_reception"": 12.1}",59.6
+202,65,2023,15,"{""receptions"": 55, ""rec_yards"": 675, ""rec_tds"": 6, ""yards_per_reception"": 15.2}",52.3
+203,65,2024,16,"{""receptions"": 51, ""rec_yards"": 905, ""rec_tds"": 6, ""yards_per_reception"": 13.1}",57.4
+204,65,2025,15,"{""receptions"": 63, ""rec_yards"": 434, ""rec_tds"": 7, ""yards_per_reception"": 12.6}",54.7
+205,65,2026,12,"{""receptions"": 34, ""rec_yards"": 577, ""rec_tds"": 5, ""yards_per_reception"": 12.2}",50.8
+206,66,2025,16,"{""receptions"": 34, ""rec_yards"": 679, ""rec_tds"": 4, ""yards_per_reception"": 12.7}",42.4
+207,66,2026,13,"{""receptions"": 36, ""rec_yards"": 700, ""rec_tds"": 5, ""yards_per_reception"": 11.2}",43.2
+208,67,2023,15,"{""receptions"": 50, ""rec_yards"": 526, ""rec_tds"": 3}",58.3
+209,67,2024,15,"{""receptions"": 39, ""rec_yards"": 363, ""rec_tds"": 4}",56.2
+210,67,2025,15,"{""receptions"": 39, ""rec_yards"": 391, ""rec_tds"": 2}",57.8
+211,67,2026,16,"{""receptions"": 31, ""rec_yards"": 390, ""rec_tds"": 2}",51.1
+212,68,2025,14,"{""receptions"": 18, ""rec_yards"": 201, ""rec_tds"": 2}",41.6
+213,68,2026,16,"{""receptions"": 29, ""rec_yards"": 589, ""rec_tds"": 1}",44.7
+214,69,2023,15,"{""receptions"": 32, ""rec_yards"": 206, ""rec_tds"": 4}",55.4
+215,69,2024,13,"{""receptions"": 31, ""rec_yards"": 297, ""rec_tds"": 3}",54.2
+216,69,2025,12,"{""receptions"": 32, ""rec_yards"": 201, ""rec_tds"": 3}",52.8
+217,69,2026,17,"{""receptions"": 36, ""rec_yards"": 303, ""rec_tds"": 3}",45.9
+218,70,2023,12,"{""pressures_allowed"": 16, ""sacks_allowed"": 2, ""run_block_win_rate"": 73.6}",72.5
+219,70,2024,17,"{""pressures_allowed"": 25, ""sacks_allowed"": 2, ""run_block_win_rate"": 75.6}",73.2
+220,70,2025,14,"{""pressures_allowed"": 20, ""sacks_allowed"": 2, ""run_block_win_rate"": 76.6}",74.4
+221,70,2026,14,"{""pressures_allowed"": 15, ""sacks_allowed"": 2, ""run_block_win_rate"": 77.5}",77.7
+222,71,2025,13,"{""pressures_allowed"": 25, ""sacks_allowed"": 3, ""run_block_win_rate"": 67.4}",38.3
+223,71,2026,17,"{""pressures_allowed"": 31, ""sacks_allowed"": 6, ""run_block_win_rate"": 61.2}",43.0
+224,72,2025,10,"{""pressures_allowed"": 17, ""sacks_allowed"": 4, ""run_block_win_rate"": 67.3}",36.4
+225,72,2026,11,"{""pressures_allowed"": 23, ""sacks_allowed"": 5, ""run_block_win_rate"": 58.9}",35.5
+226,73,2024,16,"{""pressures_allowed"": 33, ""sacks_allowed"": 5, ""run_block_win_rate"": 62.3}",25.2
+227,73,2025,16,"{""pressures_allowed"": 34, ""sacks_allowed"": 6, ""run_block_win_rate"": 65.0}",25.7
+228,73,2026,11,"{""pressures_allowed"": 24, ""sacks_allowed"": 4, ""run_block_win_rate"": 62.8}",28.5
+229,74,2023,16,"{""pressures_allowed"": 23, ""sacks_allowed"": 5, ""run_block_win_rate"": 71.5}",57.9
+230,74,2024,13,"{""pressures_allowed"": 21, ""sacks_allowed"": 4, ""run_block_win_rate"": 68.4}",51.2
+231,74,2025,16,"{""pressures_allowed"": 31, ""sacks_allowed"": 5, ""run_block_win_rate"": 68.1}",49.3
+232,74,2026,17,"{""pressures_allowed"": 27, ""sacks_allowed"": 5, ""run_block_win_rate"": 66.6}",47.5
+233,75,2023,16,"{""pressures_allowed"": 34, ""sacks_allowed"": 7, ""run_block_win_rate"": 62.4}",23.0
+234,75,2024,15,"{""pressures_allowed"": 38, ""sacks_allowed"": 6, ""run_block_win_rate"": 56.9}",25.5
+235,75,2025,13,"{""pressures_allowed"": 34, ""sacks_allowed"": 6, ""run_block_win_rate"": 62.1}",25.1
+236,75,2026,15,"{""pressures_allowed"": 36, ""sacks_allowed"": 5, ""run_block_win_rate"": 62.0}",26.6
+237,76,2024,17,"{""pressures_allowed"": 43, ""sacks_allowed"": 6, ""run_block_win_rate"": 62.7}",26.8
+238,76,2025,16,"{""pressures_allowed"": 29, ""sacks_allowed"": 6, ""run_block_win_rate"": 57.9}",31.2
+239,76,2026,17,"{""pressures_allowed"": 32, ""sacks_allowed"": 5, ""run_block_win_rate"": 56.3}",30.5
+240,77,2023,17,"{""pressures_allowed"": 38, ""sacks_allowed"": 6, ""run_block_win_rate"": 65.2}",31.6
+241,77,2024,15,"{""pressures_allowed"": 31, ""sacks_allowed"": 5, ""run_block_win_rate"": 64.8}",32.9
+242,77,2025,16,"{""pressures_allowed"": 35, ""sacks_allowed"": 2, ""run_block_win_rate"": 67.3}",30.2
+243,77,2026,14,"{""pressures_allowed"": 33, ""sacks_allowed"": 5, ""run_block_win_rate"": 59.4}",33.7
+244,78,2023,17,"{""pressures_allowed"": 35, ""sacks_allowed"": 3, ""run_block_win_rate"": 65.4}",45.0
+245,78,2024,17,"{""pressures_allowed"": 25, ""sacks_allowed"": 7, ""run_block_win_rate"": 65.6}",41.2
+246,78,2025,14,"{""pressures_allowed"": 24, ""sacks_allowed"": 3, ""run_block_win_rate"": 65.1}",37.4
+247,78,2026,10,"{""pressures_allowed"": 19, ""sacks_allowed"": 2, ""run_block_win_rate"": 61.6}",34.0
+248,79,2023,13,"{""tackles"": 45, ""sacks"": 5.5, ""tackles_for_loss"": 10.0}",74.4
+249,79,2024,15,"{""tackles"": 45, ""sacks"": 6.8, ""tackles_for_loss"": 10.2}",75.4
+250,79,2025,16,"{""tackles"": 53, ""sacks"": 7.1, ""tackles_for_loss"": 9.9}",78.9
+251,79,2026,14,"{""tackles"": 44, ""sacks"": 7.4, ""tackles_for_loss"": 14.3}",76.6
+252,80,2024,13,"{""tackles"": 32, ""sacks"": 5.5, ""tackles_for_loss"": 6.8}",51.7
+253,80,2025,12,"{""tackles"": 33, ""sacks"": 6.0, ""tackles_for_loss"": 8.9}",55.4
+254,80,2026,15,"{""tackles"": 42, ""sacks"": 5.8, ""tackles_for_loss"": 8.3}",54.1
+255,81,2025,17,"{""tackles"": 51, ""sacks"": 5.1, ""tackles_for_loss"": 12.3}",70.5
+256,81,2026,12,"{""tackles"": 44, ""sacks"": 7.5, ""tackles_for_loss"": 10.1}",73.4
+257,82,2024,15,"{""tackles"": 27, ""sacks"": 2.3, ""tackles_for_loss"": 8.2}",36.6
+258,82,2025,15,"{""tackles"": 32, ""sacks"": 6.0, ""tackles_for_loss"": 6.1}",42.3
+259,82,2026,14,"{""tackles"": 33, ""sacks"": 5.3, ""tackles_for_loss"": 6.3}",43.6
+260,83,2023,13,"{""tackles"": 31, ""sacks"": 4.5, ""tackles_for_loss"": 6.7}",33.7
+261,83,2024,17,"{""tackles"": 29, ""sacks"": 5.4, ""tackles_for_loss"": 12.3}",36.6
+262,83,2025,16,"{""tackles"": 32, ""sacks"": 1.6, ""tackles_for_loss"": 5.5}",35.1
+263,83,2026,12,"{""tackles"": 33, ""sacks"": 4.3, ""tackles_for_loss"": 7.5}",36.9
+264,84,2023,12,"{""tackles"": 20, ""sacks"": 4.3, ""tackles_for_loss"": 7.7}",43.6
+265,84,2024,15,"{""tackles"": 36, ""sacks"": 1.9, ""tackles_for_loss"": 5.8}",46.7
+266,84,2025,16,"{""tackles"": 31, ""sacks"": 4.7, ""tackles_for_loss"": 9.5}",45.4
+267,84,2026,15,"{""tackles"": 32, ""sacks"": 3.5, ""tackles_for_loss"": 8.1}",41.7
+268,85,2023,17,"{""sacks"": 11.9, ""pressures"": 39, ""tackles"": 36}",84.5
+269,85,2024,14,"{""sacks"": 10.9, ""pressures"": 48, ""tackles"": 29}",83.5
+270,85,2025,15,"{""sacks"": 12.4, ""pressures"": 47, ""tackles"": 40}",86.3
+271,85,2026,16,"{""sacks"": 11.6, ""pressures"": 48, ""tackles"": 39}",87.3
+272,86,2024,16,"{""sacks"": 9.2, ""pressures"": 34, ""tackles"": 40}",50.6
+273,86,2025,16,"{""sacks"": 6.6, ""pressures"": 31, ""tackles"": 30}",53.4
+274,86,2026,16,"{""sacks"": 9.8, ""pressures"": 33, ""tackles"": 28}",57.2
+275,87,2023,15,"{""sacks"": 8.1, ""pressures"": 37, ""tackles"": 24}",54.2
+276,87,2024,15,"{""sacks"": 9.2, ""pressures"": 35, ""tackles"": 25}",57.8
+277,87,2025,13,"{""sacks"": 7.6, ""pressures"": 25, ""tackles"": 30}",58.6
+278,87,2026,16,"{""sacks"": 10.4, ""pressures"": 52, ""tackles"": 23}",57.2
+279,88,2025,16,"{""sacks"": 6.7, ""pressures"": 24, ""tackles"": 34}",36.0
+280,88,2026,11,"{""sacks"": 4.4, ""pressures"": 12, ""tackles"": 17}",36.2
+281,89,2023,11,"{""tackles"": 62, ""sacks"": 3.8, ""interceptions"": 2, ""pass_deflections"": 6}",82.2
+282,89,2024,15,"{""tackles"": 87, ""sacks"": 4.3, ""interceptions"": 3, ""pass_deflections"": 7}",83.4
+283,89,2025,16,"{""tackles"": 96, ""sacks"": 3.4, ""interceptions"": 3, ""pass_deflections"": 8}",82.8
+284,89,2026,17,"{""tackles"": 83, ""sacks"": 3.5, ""interceptions"": 2, ""pass_deflections"": 6}",74.9
+285,90,2023,16,"{""tackles"": 86, ""sacks"": 2.5, ""interceptions"": 2, ""pass_deflections"": 3}",43.6
+286,90,2024,17,"{""tackles"": 60, ""sacks"": 1.5, ""interceptions"": 1, ""pass_deflections"": 4}",44.9
+287,90,2025,14,"{""tackles"": 68, ""sacks"": 1.7, ""interceptions"": 1, ""pass_deflections"": 5}",47.7
+288,90,2026,14,"{""tackles"": 45, ""sacks"": 1.8, ""interceptions"": 1, ""pass_deflections"": 6}",46.0
+289,91,2025,16,"{""tackles"": 28, ""sacks"": 0.9, ""interceptions"": 1, ""pass_deflections"": 2}",25.4
+290,91,2026,17,"{""tackles"": 60, ""sacks"": 1.3, ""interceptions"": 0, ""pass_deflections"": 2}",25.8
+291,92,2025,11,"{""tackles"": 57, ""sacks"": 2.7, ""interceptions"": 2, ""pass_deflections"": 5}",55.7
+292,92,2026,16,"{""tackles"": 79, ""sacks"": 4.6, ""interceptions"": 2, ""pass_deflections"": 3}",56.8
+293,93,2023,14,"{""tackles"": 45, ""sacks"": 0, ""interceptions"": 1, ""pass_deflections"": 4}",37.0
+294,93,2024,17,"{""tackles"": 61, ""sacks"": 2.9, ""interceptions"": 1, ""pass_deflections"": 4}",34.5
+295,93,2025,17,"{""tackles"": 58, ""sacks"": 2.1, ""interceptions"": 1, ""pass_deflections"": 3}",30.8
+296,93,2026,17,"{""tackles"": 52, ""sacks"": 1.9, ""interceptions"": 1, ""pass_deflections"": 4}",26.0
+297,94,2025,13,"{""pass_deflections"": 10, ""interceptions"": 4, ""tackles"": 38, ""targets_allowed_comp_pct"": 53.4}",75.9
+298,94,2026,17,"{""pass_deflections"": 17, ""interceptions"": 5, ""tackles"": 56, ""targets_allowed_comp_pct"": 59.0}",77.0
+299,95,2023,16,"{""pass_deflections"": 13, ""interceptions"": 3, ""tackles"": 36, ""targets_allowed_comp_pct"": 50.6}",64.4
+300,95,2024,16,"{""pass_deflections"": 16, ""interceptions"": 5, ""tackles"": 52, ""targets_allowed_comp_pct"": 54.0}",64.4
+301,95,2025,16,"{""pass_deflections"": 19, ""interceptions"": 4, ""tackles"": 48, ""targets_allowed_comp_pct"": 56.5}",60.4
+302,95,2026,17,"{""pass_deflections"": 9, ""interceptions"": 3, ""tackles"": 42, ""targets_allowed_comp_pct"": 63.4}",56.1
+303,96,2023,14,"{""pass_deflections"": 12, ""interceptions"": 2, ""tackles"": 24, ""targets_allowed_comp_pct"": 62.9}",47.4
+304,96,2024,15,"{""pass_deflections"": 5, ""interceptions"": 3, ""tackles"": 25, ""targets_allowed_comp_pct"": 61.7}",45.0
+305,96,2025,12,"{""pass_deflections"": 8, ""interceptions"": 2, ""tackles"": 24, ""targets_allowed_comp_pct"": 63.0}",43.3
+306,96,2026,17,"{""pass_deflections"": 10, ""interceptions"": 1, ""tackles"": 31, ""targets_allowed_comp_pct"": 57.0}",40.8
+307,97,2023,13,"{""pass_deflections"": 8, ""interceptions"": 3, ""tackles"": 18, ""targets_allowed_comp_pct"": 55.6}",43.7
+308,97,2024,17,"{""pass_deflections"": 9, ""interceptions"": 2, ""tackles"": 45, ""targets_allowed_comp_pct"": 67.3}",44.0
+309,97,2025,15,"{""pass_deflections"": 14, ""interceptions"": 1, ""tackles"": 39, ""targets_allowed_comp_pct"": 57.8}",45.7
+310,97,2026,14,"{""pass_deflections"": 8, ""interceptions"": 2, ""tackles"": 33, ""targets_allowed_comp_pct"": 63.8}",45.9
+311,98,2024,17,"{""pass_deflections"": 11, ""interceptions"": 1, ""tackles"": 32, ""targets_allowed_comp_pct"": 64.2}",35.7
+312,98,2025,14,"{""pass_deflections"": 9, ""interceptions"": 3, ""tackles"": 26, ""targets_allowed_comp_pct"": 56.9}",34.8
+313,98,2026,12,"{""pass_deflections"": 5, ""interceptions"": 2, ""tackles"": 20, ""targets_allowed_comp_pct"": 60.2}",37.1
+314,99,2024,16,"{""pass_deflections"": 7, ""interceptions"": 2, ""tackles"": 23, ""targets_allowed_comp_pct"": 62.5}",41.7
+315,99,2025,14,"{""pass_deflections"": 14, ""interceptions"": 1, ""tackles"": 31, ""targets_allowed_comp_pct"": 61.6}",41.2
+316,99,2026,15,"{""pass_deflections"": 10, ""interceptions"": 3, ""tackles"": 40, ""targets_allowed_comp_pct"": 61.6}",43.2
+317,100,2023,15,"{""tackles"": 48, ""interceptions"": 2, ""pass_deflections"": 10}",70.3
+318,100,2024,16,"{""tackles"": 76, ""interceptions"": 3, ""pass_deflections"": 10}",71.7
+319,100,2025,17,"{""tackles"": 73, ""interceptions"": 3, ""pass_deflections"": 8}",66.7
+320,100,2026,17,"{""tackles"": 70, ""interceptions"": 3, ""pass_deflections"": 8}",62.6
+321,101,2023,11,"{""tackles"": 53, ""interceptions"": 3, ""pass_deflections"": 7}",60.8
+322,101,2024,17,"{""tackles"": 63, ""interceptions"": 3, ""pass_deflections"": 8}",62.5
+323,101,2025,15,"{""tackles"": 57, ""interceptions"": 3, ""pass_deflections"": 6}",57.3
+324,101,2026,16,"{""tackles"": 65, ""interceptions"": 3, ""pass_deflections"": 8}",55.6
+325,102,2025,15,"{""tackles"": 49, ""interceptions"": 0, ""pass_deflections"": 7}",47.9
+326,102,2026,10,"{""tackles"": 39, ""interceptions"": 3, ""pass_deflections"": 9}",50.0
+327,103,2023,16,"{""tackles"": 37, ""interceptions"": 2, ""pass_deflections"": 9}",40.5
+328,103,2024,17,"{""tackles"": 52, ""interceptions"": 1, ""pass_deflections"": 6}",33.8
+329,103,2025,13,"{""tackles"": 44, ""interceptions"": 2, ""pass_deflections"": 3}",31.5
+330,103,2026,15,"{""tackles"": 42, ""interceptions"": 1, ""pass_deflections"": 6}",25.0
+331,104,2023,13,"{""field_goal_pct"": 91.8, ""punt_avg"": 44.6, ""kicking_rating"": 74.6}",78.4
+332,104,2024,14,"{""field_goal_pct"": 92.7, ""punt_avg"": 44.1, ""kicking_rating"": 83.9}",80.2
+333,104,2025,13,"{""field_goal_pct"": 86.0, ""punt_avg"": 44.1, ""kicking_rating"": 87.2}",77.9
+334,104,2026,11,"{""field_goal_pct"": 91.9, ""punt_avg"": 43.6, ""kicking_rating"": 83.1}",78.5
+335,105,2023,15,"{""field_goal_pct"": 80.1, ""punt_avg"": 42.2, ""kicking_rating"": 76.1}",58.0
+336,105,2024,13,"{""field_goal_pct"": 80.7, ""punt_avg"": 42.4, ""kicking_rating"": 65.1}",52.8
+337,105,2025,15,"{""field_goal_pct"": 83.3, ""punt_avg"": 43.8, ""kicking_rating"": 66.0}",49.4
+338,105,2026,16,"{""field_goal_pct"": 77.2, ""punt_avg"": 42.6, ""kicking_rating"": 65.2}",45.0
+339,106,2025,11,"{""field_goal_pct"": 82.5, ""punt_avg"": 40.4, ""kicking_rating"": 64.9}",44.5
+340,106,2026,16,"{""field_goal_pct"": 76.1, ""punt_avg"": 41.4, ""kicking_rating"": 67.3}",44.9
+341,107,2023,14,"{""pass_yards"": 3186, ""pass_tds"": 26, ""interceptions"": 7, ""completion_pct"": 65.6, ""qbr"": 65.4}",58.1
+342,107,2024,17,"{""pass_yards"": 3851, ""pass_tds"": 22, ""interceptions"": 10, ""completion_pct"": 67.3, ""qbr"": 66.1}",60.1
+343,107,2025,13,"{""pass_yards"": 2584, ""pass_tds"": 22, ""interceptions"": 4, ""completion_pct"": 64.5, ""qbr"": 74.2}",56.8
+344,107,2026,12,"{""pass_yards"": 2483, ""pass_tds"": 20, ""interceptions"": 6, ""completion_pct"": 67.9, ""qbr"": 73.1}",61.4
+345,108,2023,15,"{""pass_yards"": 3243, ""pass_tds"": 15, ""interceptions"": 9, ""completion_pct"": 63.7, ""qbr"": 63.8}",53.9
+346,108,2024,15,"{""pass_yards"": 2822, ""pass_tds"": 22, ""interceptions"": 9, ""completion_pct"": 63.6, ""qbr"": 63.0}",50.9
+347,108,2025,13,"{""pass_yards"": 2620, ""pass_tds"": 21, ""interceptions"": 5, ""completion_pct"": 63.2, ""qbr"": 57.1}",44.9
+348,108,2026,13,"{""pass_yards"": 2472, ""pass_tds"": 21, ""interceptions"": 6, ""completion_pct"": 59.9, ""qbr"": 51.2}",43.9
+349,109,2023,16,"{""pass_yards"": 3073, ""pass_tds"": 18, ""interceptions"": 11, ""completion_pct"": 65.7, ""qbr"": 67.2}",48.3
+350,109,2024,15,"{""pass_yards"": 3244, ""pass_tds"": 23, ""interceptions"": 8, ""completion_pct"": 60.2, ""qbr"": 62.8}",51.2
+351,109,2025,12,"{""pass_yards"": 2550, ""pass_tds"": 18, ""interceptions"": 8, ""completion_pct"": 65.0, ""qbr"": 58.0}",45.8
+352,109,2026,14,"{""pass_yards"": 2980, ""pass_tds"": 18, ""interceptions"": 7, ""completion_pct"": 59.3, ""qbr"": 69.1}",47.3
+353,110,2024,14,"{""rush_yards"": 1028, ""rush_tds"": 8, ""yards_per_carry"": 5.3, ""receptions"": 32}",81.5
+354,110,2025,17,"{""rush_yards"": 1252, ""rush_tds"": 9, ""yards_per_carry"": 4.8, ""receptions"": 44}",81.2
+355,110,2026,14,"{""rush_yards"": 1178, ""rush_tds"": 9, ""yards_per_carry"": 4.6, ""receptions"": 34}",85.0
+356,111,2025,17,"{""rush_yards"": 1067, ""rush_tds"": 5, ""yards_per_carry"": 4.1, ""receptions"": 36}",62.3
+357,111,2026,11,"{""rush_yards"": 641, ""rush_tds"": 5, ""yards_per_carry"": 4.2, ""receptions"": 21}",60.1
+358,112,2025,17,"{""rush_yards"": 530, ""rush_tds"": 6, ""yards_per_carry"": 4.3, ""receptions"": 20}",44.5
+359,112,2026,15,"{""rush_yards"": 924, ""rush_tds"": 8, ""yards_per_carry"": 3.6, ""receptions"": 43}",43.9
+360,113,2025,15,"{""rush_yards"": 758, ""rush_tds"": 6, ""yards_per_carry"": 4.2, ""receptions"": 18}",37.1
+361,113,2026,14,"{""rush_yards"": 501, ""rush_tds"": 6, ""yards_per_carry"": 4.3, ""receptions"": 20}",41.5
+362,114,2023,15,"{""receptions"": 77, ""rec_yards"": 1024, ""rec_tds"": 7, ""yards_per_reception"": 15.0}",87.9
+363,114,2024,17,"{""receptions"": 81, ""rec_yards"": 1124, ""rec_tds"": 9, ""yards_per_reception"": 16.0}",90.7
+364,114,2025,16,"{""receptions"": 70, ""rec_yards"": 1155, ""rec_tds"": 7, ""yards_per_reception"": 12.6}",92.1
+365,114,2026,10,"{""receptions"": 48, ""rec_yards"": 743, ""rec_tds"": 8, ""yards_per_reception"": 15.0}",93.5
+366,115,2023,13,"{""receptions"": 48, ""rec_yards"": 612, ""rec_tds"": 4, ""yards_per_reception"": 11.4}",48.9
+367,115,2024,17,"{""receptions"": 60, ""rec_yards"": 697, ""rec_tds"": 6, ""yards_per_reception"": 11.5}",49.6
+368,115,2025,17,"{""receptions"": 54, ""rec_yards"": 777, ""rec_tds"": 5, ""yards_per_reception"": 13.3}",52.7
+369,115,2026,12,"{""receptions"": 47, ""rec_yards"": 549, ""rec_tds"": 8, ""yards_per_reception"": 12.2}",50.3
+370,116,2023,15,"{""receptions"": 43, ""rec_yards"": 675, ""rec_tds"": 5, ""yards_per_reception"": 13.2}",55.7
+371,116,2024,16,"{""receptions"": 46, ""rec_yards"": 778, ""rec_tds"": 5, ""yards_per_reception"": 13.2}",57.2
+372,116,2025,17,"{""receptions"": 55, ""rec_yards"": 474, ""rec_tds"": 3, ""yards_per_reception"": 13.8}",55.8
+373,116,2026,13,"{""receptions"": 61, ""rec_yards"": 830, ""rec_tds"": 6, ""yards_per_reception"": 12.1}",57.0
+374,117,2023,9,"{""receptions"": 17, ""rec_yards"": 315, ""rec_tds"": 5, ""yards_per_reception"": 11.8}",45.7
+375,117,2024,17,"{""receptions"": 36, ""rec_yards"": 677, ""rec_tds"": 4, ""yards_per_reception"": 10.7}",40.1
+376,117,2025,11,"{""receptions"": 38, ""rec_yards"": 327, ""rec_tds"": 6, ""yards_per_reception"": 11.0}",35.8
+377,117,2026,15,"{""receptions"": 34, ""rec_yards"": 390, ""rec_tds"": 3, ""yards_per_reception"": 11.0}",26.8
+378,118,2023,17,"{""receptions"": 68, ""rec_yards"": 1172, ""rec_tds"": 6, ""yards_per_reception"": 14.0}",61.3
+379,118,2024,17,"{""receptions"": 60, ""rec_yards"": 1205, ""rec_tds"": 5, ""yards_per_reception"": 11.4}",51.5
+380,118,2025,17,"{""receptions"": 62, ""rec_yards"": 699, ""rec_tds"": 6, ""yards_per_reception"": 12.4}",48.5
+381,118,2026,12,"{""receptions"": 31, ""rec_yards"": 407, ""rec_tds"": 1, ""yards_per_reception"": 12.3}",36.8
+382,119,2023,17,"{""receptions"": 56, ""rec_yards"": 425, ""rec_tds"": 3, ""yards_per_reception"": 13.1}",44.7
+383,119,2024,13,"{""receptions"": 38, ""rec_yards"": 542, ""rec_tds"": 5, ""yards_per_reception"": 10.2}",40.9
+384,119,2025,16,"{""receptions"": 44, ""rec_yards"": 710, ""rec_tds"": 3, ""yards_per_reception"": 11.7}",40.7
+385,119,2026,16,"{""receptions"": 44, ""rec_yards"": 572, ""rec_tds"": 3, ""yards_per_reception"": 11.0}",37.3
+386,120,2023,17,"{""receptions"": 56, ""rec_yards"": 458, ""rec_tds"": 4}",69.4
+387,120,2024,14,"{""receptions"": 33, ""rec_yards"": 424, ""rec_tds"": 4}",69.6
+388,120,2025,14,"{""receptions"": 48, ""rec_yards"": 483, ""rec_tds"": 7}",72.0
+389,120,2026,14,"{""receptions"": 41, ""rec_yards"": 492, ""rec_tds"": 5}",75.7
+390,121,2023,11,"{""receptions"": 19, ""rec_yards"": 353, ""rec_tds"": 3}",50.7
+391,121,2024,16,"{""receptions"": 30, ""rec_yards"": 344, ""rec_tds"": 4}",46.3
+392,121,2025,13,"{""receptions"": 27, ""rec_yards"": 365, ""rec_tds"": 4}",42.1
+393,121,2026,17,"{""receptions"": 25, ""rec_yards"": 528, ""rec_tds"": 1}",39.8
+394,122,2023,17,"{""receptions"": 43, ""rec_yards"": 353, ""rec_tds"": 3}",59.2
+395,122,2024,17,"{""receptions"": 56, ""rec_yards"": 567, ""rec_tds"": 4}",60.9
+396,122,2025,14,"{""receptions"": 35, ""rec_yards"": 338, ""rec_tds"": 3}",61.0
+397,122,2026,15,"{""receptions"": 42, ""rec_yards"": 470, ""rec_tds"": 4}",58.9
+398,123,2023,14,"{""pressures_allowed"": 18, ""sacks_allowed"": 2, ""run_block_win_rate"": 75.8}",69.7
+399,123,2024,16,"{""pressures_allowed"": 32, ""sacks_allowed"": 3, ""run_block_win_rate"": 81.4}",68.8
+400,123,2025,16,"{""pressures_allowed"": 21, ""sacks_allowed"": 4, ""run_block_win_rate"": 75.0}",69.8
+401,123,2026,17,"{""pressures_allowed"": 26, ""sacks_allowed"": 4, ""run_block_win_rate"": 69.3}",68.5
+402,124,2024,16,"{""pressures_allowed"": 34, ""sacks_allowed"": 4, ""run_block_win_rate"": 66.6}",40.8
+403,124,2025,14,"{""pressures_allowed"": 23, ""sacks_allowed"": 3, ""run_block_win_rate"": 68.9}",44.0
+404,124,2026,17,"{""pressures_allowed"": 32, ""sacks_allowed"": 6, ""run_block_win_rate"": 60.7}",45.1
+405,125,2024,16,"{""pressures_allowed"": 31, ""sacks_allowed"": 3, ""run_block_win_rate"": 64.7}",49.6
+406,125,2025,14,"{""pressures_allowed"": 19, ""sacks_allowed"": 3, ""run_block_win_rate"": 65.5}",51.8
+407,125,2026,12,"{""pressures_allowed"": 20, ""sacks_allowed"": 4, ""run_block_win_rate"": 64.3}",52.3
+408,126,2023,14,"{""pressures_allowed"": 24, ""sacks_allowed"": 4, ""run_block_win_rate"": 73.2}",59.8
+409,126,2024,15,"{""pressures_allowed"": 23, ""sacks_allowed"": 5, ""run_block_win_rate"": 67.3}",63.1
+410,126,2025,16,"{""pressures_allowed"": 19, ""sacks_allowed"": 5, ""run_block_win_rate"": 77.3}",64.0
+411,126,2026,17,"{""pressures_allowed"": 26, ""sacks_allowed"": 2, ""run_block_win_rate"": 65.3}",63.7
+412,127,2023,17,"{""pressures_allowed"": 32, ""sacks_allowed"": 6, ""run_block_win_rate"": 67.3}",37.3
+413,127,2024,17,"{""pressures_allowed"": 28, ""sacks_allowed"": 7, ""run_block_win_rate"": 61.7}",37.3
+414,127,2025,16,"{""pressures_allowed"": 34, ""sacks_allowed"": 6, ""run_block_win_rate"": 61.9}",35.6
+415,127,2026,17,"{""pressures_allowed"": 34, ""sacks_allowed"": 7, ""run_block_win_rate"": 64.4}",36.1
+416,128,2023,14,"{""pressures_allowed"": 25, ""sacks_allowed"": 3, ""run_block_win_rate"": 69.0}",54.5
+417,128,2024,14,"{""pressures_allowed"": 26, ""sacks_allowed"": 1, ""run_block_win_rate"": 68.2}",52.6
+418,128,2025,13,"{""pressures_allowed"": 26, ""sacks_allowed"": 3, ""run_block_win_rate"": 68.0}",53.6
+419,128,2026,11,"{""pressures_allowed"": 15, ""sacks_allowed"": 4, ""run_block_win_rate"": 62.5}",54.0
+420,129,2023,12,"{""pressures_allowed"": 28, ""sacks_allowed"": 4, ""run_block_win_rate"": 61.3}",37.4
+421,129,2024,16,"{""pressures_allowed"": 29, ""sacks_allowed"": 6, ""run_block_win_rate"": 62.9}",39.4
+422,129,2025,16,"{""pressures_allowed"": 31, ""sacks_allowed"": 5, ""run_block_win_rate"": 65.2}",40.0
+423,129,2026,17,"{""pressures_allowed"": 38, ""sacks_allowed"": 7, ""run_block_win_rate"": 74.2}",40.6
+424,130,2025,17,"{""pressures_allowed"": 41, ""sacks_allowed"": 6, ""run_block_win_rate"": 60.3}",30.9
+425,130,2026,17,"{""pressures_allowed"": 28, ""sacks_allowed"": 6, ""run_block_win_rate"": 62.9}",31.0
+426,131,2023,11,"{""pressures_allowed"": 19, ""sacks_allowed"": 3, ""run_block_win_rate"": 65.4}",44.8
+427,131,2024,16,"{""pressures_allowed"": 25, ""sacks_allowed"": 3, ""run_block_win_rate"": 64.9}",44.9
+428,131,2025,17,"{""pressures_allowed"": 36, ""sacks_allowed"": 4, ""run_block_win_rate"": 64.7}",42.1
+429,131,2026,15,"{""pressures_allowed"": 32, ""sacks_allowed"": 4, ""run_block_win_rate"": 65.0}",39.8
+430,132,2025,13,"{""tackles"": 39, ""sacks"": 6.2, ""tackles_for_loss"": 5.1}",66.2
+431,132,2026,13,"{""tackles"": 41, ""sacks"": 4.7, ""tackles_for_loss"": 9.8}",66.8
+432,133,2024,16,"{""tackles"": 38, ""sacks"": 3.7, ""tackles_for_loss"": 7.4}",49.5
+433,133,2025,16,"{""tackles"": 51, ""sacks"": 4.1, ""tackles_for_loss"": 7.9}",50.7
+434,133,2026,15,"{""tackles"": 35, ""sacks"": 3.1, ""tackles_for_loss"": 7.1}",49.3
+435,134,2025,14,"{""tackles"": 19, ""sacks"": 2.8, ""tackles_for_loss"": 6.9}",32.3
+436,134,2026,13,"{""tackles"": 31, ""sacks"": 1.6, ""tackles_for_loss"": 3.7}",32.8
+437,135,2024,14,"{""tackles"": 34, ""sacks"": 6.1, ""tackles_for_loss"": 9.5}",63.9
+438,135,2025,15,"{""tackles"": 49, ""sacks"": 6.1, ""tackles_for_loss"": 9.1}",65.3
+439,135,2026,13,"{""tackles"": 51, ""sacks"": 6.7, ""tackles_for_loss"": 10.3}",65.8
+440,136,2023,14,"{""tackles"": 33, ""sacks"": 4.1, ""tackles_for_loss"": 11.2}",46.4
+441,136,2024,15,"{""tackles"": 33, ""sacks"": 3.6, ""tackles_for_loss"": 9.0}",37.6
+442,136,2025,14,"{""tackles"": 33, ""sacks"": 2.9, ""tackles_for_loss"": 6.2}",30.0
+443,136,2026,17,"{""tackles"": 43, ""sacks"": 4.0, ""tackles_for_loss"": 8.5}",25.0
+444,137,2023,17,"{""tackles"": 43, ""sacks"": 1.2, ""tackles_for_loss"": 9.2}",35.2
+445,137,2024,12,"{""tackles"": 23, ""sacks"": 4.9, ""tackles_for_loss"": 7.2}",29.0
+446,137,2025,16,"{""tackles"": 19, ""sacks"": 2.9, ""tackles_for_loss"": 8.1}",27.9
+447,137,2026,14,"{""tackles"": 30, ""sacks"": 4.2, ""tackles_for_loss"": 8.1}",25.7
+448,138,2023,14,"{""sacks"": 11.2, ""pressures"": 46, ""tackles"": 31}",79.0
+449,138,2024,17,"{""sacks"": 10.6, ""pressures"": 51, ""tackles"": 37}",80.7
+450,138,2025,16,"{""sacks"": 9.3, ""pressures"": 46, ""tackles"": 44}",79.7
+451,138,2026,16,"{""sacks"": 12.0, ""pressures"": 40, ""tackles"": 39}",78.8
+452,139,2024,15,"{""sacks"": 7.5, ""pressures"": 24, ""tackles"": 24}",56.6
+453,139,2025,16,"{""sacks"": 6.2, ""pressures"": 26, ""tackles"": 29}",57.7
+454,139,2026,15,"{""sacks"": 10.2, ""pressures"": 35, ""tackles"": 30}",54.4
+455,140,2024,15,"{""sacks"": 9.2, ""pressures"": 33, ""tackles"": 26}",61.8
+456,140,2025,17,"{""sacks"": 7.6, ""pressures"": 43, ""tackles"": 29}",58.7
+457,140,2026,17,"{""sacks"": 6.3, ""pressures"": 45, ""tackles"": 32}",61.3
+458,141,2023,17,"{""sacks"": 10.5, ""pressures"": 41, ""tackles"": 25}",54.8
+459,141,2024,17,"{""sacks"": 9.2, ""pressures"": 41, ""tackles"": 33}",54.9
+460,141,2025,14,"{""sacks"": 5.4, ""pressures"": 32, ""tackles"": 27}",56.7
+461,141,2026,12,"{""sacks"": 9.2, ""pressures"": 35, ""tackles"": 23}",56.4
+462,142,2023,17,"{""tackles"": 101, ""sacks"": 3.4, ""interceptions"": 2, ""pass_deflections"": 8}",63.3
+463,142,2024,14,"{""tackles"": 54, ""sacks"": 4.2, ""interceptions"": 2, ""pass_deflections"": 8}",62.9
+464,142,2025,17,"{""tackles"": 85, ""sacks"": 3.8, ""interceptions"": 1, ""pass_deflections"": 7}",67.1
+465,142,2026,15,"{""tackles"": 81, ""sacks"": 2.6, ""interceptions"": 2, ""pass_deflections"": 5}",64.0
+466,143,2025,15,"{""tackles"": 78, ""sacks"": 2.3, ""interceptions"": 1, ""pass_deflections"": 6}",44.7
+467,143,2026,17,"{""tackles"": 80, ""sacks"": 1.8, ""interceptions"": 1, ""pass_deflections"": 4}",42.7
+468,144,2023,15,"{""tackles"": 59, ""sacks"": 2.3, ""interceptions"": 1, ""pass_deflections"": 6}",50.5
+469,144,2024,17,"{""tackles"": 72, ""sacks"": 3.6, ""interceptions"": 2, ""pass_deflections"": 5}",50.2
+470,144,2025,16,"{""tackles"": 69, ""sacks"": 2.2, ""interceptions"": 2, ""pass_deflections"": 3}",46.2
+471,144,2026,15,"{""tackles"": 63, ""sacks"": 1.9, ""interceptions"": 1, ""pass_deflections"": 4}",40.2
+472,145,2025,12,"{""tackles"": 55, ""sacks"": 0.9, ""interceptions"": 1, ""pass_deflections"": 2}",30.5
+473,145,2026,14,"{""tackles"": 53, ""sacks"": 1.8, ""interceptions"": 1, ""pass_deflections"": 2}",31.4
+474,146,2023,12,"{""tackles"": 50, ""sacks"": 1.1, ""interceptions"": 1, ""pass_deflections"": 3}",28.9
+475,146,2024,12,"{""tackles"": 39, ""sacks"": 0.9, ""interceptions"": 0, ""pass_deflections"": 2}",28.4
+476,146,2025,14,"{""tackles"": 42, ""sacks"": 2.0, ""interceptions"": 1, ""pass_deflections"": 2}",25.1
+477,146,2026,16,"{""tackles"": 46, ""sacks"": 1.4, ""interceptions"": 0, ""pass_deflections"": 1}",22.2
+478,147,2023,15,"{""pass_deflections"": 18, ""interceptions"": 4, ""tackles"": 48, ""targets_allowed_comp_pct"": 55.3}",78.0
+479,147,2024,13,"{""pass_deflections"": 17, ""interceptions"": 6, ""tackles"": 38, ""targets_allowed_comp_pct"": 54.4}",78.3
+480,147,2025,14,"{""pass_deflections"": 19, ""interceptions"": 3, ""tackles"": 41, ""targets_allowed_comp_pct"": 49.2}",79.0
+481,147,2026,11,"{""pass_deflections"": 17, ""interceptions"": 6, ""tackles"": 33, ""targets_allowed_comp_pct"": 48.8}",82.4
+482,148,2023,15,"{""pass_deflections"": 8, ""interceptions"": 3, ""tackles"": 27, ""targets_allowed_comp_pct"": 58.2}",53.4
+483,148,2024,16,"{""pass_deflections"": 12, ""interceptions"": 3, ""tackles"": 45, ""targets_allowed_comp_pct"": 62.2}",53.6
+484,148,2025,17,"{""pass_deflections"": 12, ""interceptions"": 2, ""tackles"": 32, ""targets_allowed_comp_pct"": 61.2}",51.1
+485,148,2026,17,"{""pass_deflections"": 8, ""interceptions"": 2, ""tackles"": 41, ""targets_allowed_comp_pct"": 60.6}",43.3
+486,149,2023,14,"{""pass_deflections"": 8, ""interceptions"": 3, ""tackles"": 28, ""targets_allowed_comp_pct"": 63.8}",39.5
+487,149,2024,15,"{""pass_deflections"": 5, ""interceptions"": 1, ""tackles"": 37, ""targets_allowed_comp_pct"": 61.4}",42.0
+488,149,2025,13,"{""pass_deflections"": 9, ""interceptions"": 2, ""tackles"": 33, ""targets_allowed_comp_pct"": 53.5}",41.8
+489,149,2026,15,"{""pass_deflections"": 9, ""interceptions"": 3, ""tackles"": 34, ""targets_allowed_comp_pct"": 60.4}",42.8
+490,150,2023,17,"{""pass_deflections"": 13, ""interceptions"": 2, ""tackles"": 37, ""targets_allowed_comp_pct"": 59.7}",46.4
+491,150,2024,17,"{""pass_deflections"": 11, ""interceptions"": 3, ""tackles"": 32, ""targets_allowed_comp_pct"": 57.6}",50.6
+492,150,2025,15,"{""pass_deflections"": 8, ""interceptions"": 3, ""tackles"": 35, ""targets_allowed_comp_pct"": 62.7}",44.8
+493,150,2026,14,"{""pass_deflections"": 9, ""interceptions"": 1, ""tackles"": 30, ""targets_allowed_comp_pct"": 62.6}",44.1
+494,151,2023,14,"{""pass_deflections"": 10, ""interceptions"": 1, ""tackles"": 26, ""targets_allowed_comp_pct"": 61.0}",44.6
+495,151,2024,16,"{""pass_deflections"": 7, ""interceptions"": 3, ""tackles"": 29, ""targets_allowed_comp_pct"": 65.7}",43.5
+496,151,2025,13,"{""pass_deflections"": 11, ""interceptions"": 4, ""tackles"": 31, ""targets_allowed_comp_pct"": 62.3}",46.9
+497,151,2026,13,"{""pass_deflections"": 9, ""interceptions"": 1, ""tackles"": 24, ""targets_allowed_comp_pct"": 61.7}",46.0
+498,152,2023,13,"{""pass_deflections"": 10, ""interceptions"": 2, ""tackles"": 28, ""targets_allowed_comp_pct"": 59.4}",47.9
+499,152,2024,12,"{""pass_deflections"": 6, ""interceptions"": 0, ""tackles"": 22, ""targets_allowed_comp_pct"": 62.9}",42.6
+500,152,2025,12,"{""pass_deflections"": 14, ""interceptions"": 1, ""tackles"": 27, ""targets_allowed_comp_pct"": 63.9}",41.2
+501,152,2026,12,"{""pass_deflections"": 8, ""interceptions"": 0, ""tackles"": 34, ""targets_allowed_comp_pct"": 58.3}",33.2
+502,153,2023,14,"{""tackles"": 57, ""interceptions"": 2, ""pass_deflections"": 9}",70.5
+503,153,2024,16,"{""tackles"": 61, ""interceptions"": 2, ""pass_deflections"": 9}",61.9
+504,153,2025,17,"{""tackles"": 68, ""interceptions"": 1, ""pass_deflections"": 5}",52.1
+505,153,2026,13,"{""tackles"": 48, ""interceptions"": 2, ""pass_deflections"": 8}",44.7
+506,154,2023,17,"{""tackles"": 74, ""interceptions"": 2, ""pass_deflections"": 9}",53.5
+507,154,2024,15,"{""tackles"": 57, ""interceptions"": 2, ""pass_deflections"": 11}",57.5
+508,154,2025,14,"{""tackles"": 54, ""interceptions"": 1, ""pass_deflections"": 6}",60.0
+509,154,2026,14,"{""tackles"": 49, ""interceptions"": 3, ""pass_deflections"": 9}",60.3
+510,155,2025,13,"{""tackles"": 33, ""interceptions"": 2, ""pass_deflections"": 6}",46.0
+511,155,2026,14,"{""tackles"": 49, ""interceptions"": 2, ""pass_deflections"": 6}",45.5
+512,156,2025,16,"{""tackles"": 66, ""interceptions"": 1, ""pass_deflections"": 7}",48.8
+513,156,2026,14,"{""tackles"": 46, ""interceptions"": 2, ""pass_deflections"": 6}",52.9
+514,157,2023,17,"{""field_goal_pct"": 89.8, ""punt_avg"": 43.0, ""kicking_rating"": 76.2}",68.9
+515,157,2024,13,"{""field_goal_pct"": 89.4, ""punt_avg"": 44.1, ""kicking_rating"": 79.3}",70.6
+516,157,2025,17,"{""field_goal_pct"": 86.8, ""punt_avg"": 43.5, ""kicking_rating"": 85.0}",72.3
+517,157,2026,14,"{""field_goal_pct"": 86.6, ""punt_avg"": 44.1, ""kicking_rating"": 81.1}",70.1
+518,158,2023,16,"{""field_goal_pct"": 79.8, ""punt_avg"": 40.4, ""kicking_rating"": 64.5}",46.6
+519,158,2024,15,"{""field_goal_pct"": 75.5, ""punt_avg"": 41.1, ""kicking_rating"": 63.4}",41.6
+520,158,2025,15,"{""field_goal_pct"": 72.7, ""punt_avg"": 39.8, ""kicking_rating"": 61.4}",39.8
+521,158,2026,14,"{""field_goal_pct"": 75.9, ""punt_avg"": 41.1, ""kicking_rating"": 64.6}",38.1
+522,159,2024,16,"{""field_goal_pct"": 77.5, ""punt_avg"": 41.8, ""kicking_rating"": 67.7}",41.7
+523,159,2025,14,"{""field_goal_pct"": 78.6, ""punt_avg"": 42.1, ""kicking_rating"": 60.6}",43.4
+524,159,2026,15,"{""field_goal_pct"": 71.7, ""punt_avg"": 41.2, ""kicking_rating"": 63.8}",44.1
+525,160,2023,14,"{""pass_yards"": 3485, ""pass_tds"": 31, ""interceptions"": 7, ""completion_pct"": 68.6, ""qbr"": 78.8}",84.6
+526,160,2024,15,"{""pass_yards"": 3705, ""pass_tds"": 27, ""interceptions"": 5, ""completion_pct"": 70.2, ""qbr"": 93.0}",84.9
+527,160,2025,13,"{""pass_yards"": 3174, ""pass_tds"": 29, ""interceptions"": 2, ""completion_pct"": 70.1, ""qbr"": 86.6}",87.1
+528,160,2026,15,"{""pass_yards"": 4086, ""pass_tds"": 33, ""interceptions"": 4, ""completion_pct"": 72.9, ""qbr"": 81.7}",89.2
+529,161,2023,17,"{""pass_yards"": 3743, ""pass_tds"": 23, ""interceptions"": 8, ""completion_pct"": 62.2, ""qbr"": 66.2}",48.5
+530,161,2024,16,"{""pass_yards"": 3495, ""pass_tds"": 24, ""interceptions"": 11, ""completion_pct"": 63.0, ""qbr"": 62.0}",49.6
+531,161,2025,17,"{""pass_yards"": 3361, ""pass_tds"": 27, ""interceptions"": 9, ""completion_pct"": 61.7, ""qbr"": 60.6}",54.1
+532,161,2026,15,"{""pass_yards"": 2934, ""pass_tds"": 24, ""interceptions"": 8, ""completion_pct"": 70.9, ""qbr"": 65.6}",52.4
+533,162,2023,17,"{""pass_yards"": 3867, ""pass_tds"": 26, ""interceptions"": 7, ""completion_pct"": 64.0, ""qbr"": 70.1}",62.5
+534,162,2024,17,"{""pass_yards"": 3921, ""pass_tds"": 25, ""interceptions"": 6, ""completion_pct"": 66.3, ""qbr"": 62.3}",61.5
+535,162,2025,16,"{""pass_yards"": 3346, ""pass_tds"": 24, ""interceptions"": 8, ""completion_pct"": 66.5, ""qbr"": 75.0}",64.0
+536,162,2026,15,"{""pass_yards"": 3252, ""pass_tds"": 23, ""interceptions"": 6, ""completion_pct"": 66.5, ""qbr"": 72.0}",61.2
+537,163,2023,16,"{""rush_yards"": 1042, ""rush_tds"": 7, ""yards_per_carry"": 4.4, ""receptions"": 53}",70.9
+538,163,2024,17,"{""rush_yards"": 1082, ""rush_tds"": 6, ""yards_per_carry"": 4.9, ""receptions"": 30}",65.3
+539,163,2025,11,"{""rush_yards"": 394, ""rush_tds"": 7, ""yards_per_carry"": 4.1, ""receptions"": 12}",58.7
+540,163,2026,17,"{""rush_yards"": 1028, ""rush_tds"": 6, ""yards_per_carry"": 4.2, ""receptions"": 37}",51.2
+541,164,2023,17,"{""rush_yards"": 932, ""rush_tds"": 9, ""yards_per_carry"": 4.1, ""receptions"": 45}",53.9
+542,164,2024,17,"{""rush_yards"": 692, ""rush_tds"": 5, ""yards_per_carry"": 4.4, ""receptions"": 35}",56.9
+543,164,2025,14,"{""rush_yards"": 837, ""rush_tds"": 8, ""yards_per_carry"": 4.5, ""receptions"": 21}",57.0
+544,164,2026,17,"{""rush_yards"": 980, ""rush_tds"": 7, ""yards_per_carry"": 4.4, ""receptions"": 32}",56.7
+545,165,2025,15,"{""rush_yards"": 726, ""rush_tds"": 6, ""yards_per_carry"": 4.4, ""receptions"": 23}",52.4
+546,165,2026,14,"{""rush_yards"": 637, ""rush_tds"": 7, ""yards_per_carry"": 3.7, ""receptions"": 20}",52.6
+547,166,2024,17,"{""rush_yards"": 892, ""rush_tds"": 7, ""yards_per_carry"": 4.3, ""receptions"": 40}",66.3
+548,166,2025,15,"{""rush_yards"": 719, ""rush_tds"": 6, ""yards_per_carry"": 4.6, ""receptions"": 46}",66.3
+549,166,2026,14,"{""rush_yards"": 933, ""rush_tds"": 7, ""yards_per_carry"": 4.4, ""receptions"": 25}",68.9
+550,167,2023,15,"{""receptions"": 54, ""rec_yards"": 646, ""rec_tds"": 3, ""yards_per_reception"": 11.1}",51.4
+551,167,2024,15,"{""receptions"": 55, ""rec_yards"": 676, ""rec_tds"": 4, ""yards_per_reception"": 13.7}",49.8
+552,167,2025,14,"{""receptions"": 55, ""rec_yards"": 551, ""rec_tds"": 4, ""yards_per_reception"": 11.9}",47.8
+553,167,2026,16,"{""receptions"": 69, ""rec_yards"": 738, ""rec_tds"": 2, ""yards_per_reception"": 12.0}",44.4
+554,168,2024,17,"{""receptions"": 52, ""rec_yards"": 846, ""rec_tds"": 3, ""yards_per_reception"": 12.2}",50.7
+555,168,2025,14,"{""receptions"": 58, ""rec_yards"": 754, ""rec_tds"": 6, ""yards_per_reception"": 10.4}",55.9
+556,168,2026,12,"{""receptions"": 54, ""rec_yards"": 714, ""rec_tds"": 6, ""yards_per_reception"": 11.4}",54.4
+557,169,2023,16,"{""receptions"": 44, ""rec_yards"": 408, ""rec_tds"": 5, ""yards_per_reception"": 12.4}",47.0
+558,169,2024,12,"{""receptions"": 40, ""rec_yards"": 397, ""rec_tds"": 4, ""yards_per_reception"": 11.1}",49.5
+559,169,2025,14,"{""receptions"": 43, ""rec_yards"": 895, ""rec_tds"": 5, ""yards_per_reception"": 12.3}",48.5
+560,169,2026,14,"{""receptions"": 29, ""rec_yards"": 781, ""rec_tds"": 6, ""yards_per_reception"": 11.8}",49.7
+561,170,2023,14,"{""receptions"": 31, ""rec_yards"": 829, ""rec_tds"": 5, ""yards_per_reception"": 12.0}",41.8
+562,170,2024,17,"{""receptions"": 48, ""rec_yards"": 682, ""rec_tds"": 5, ""yards_per_reception"": 10.0}",46.0
+563,170,2025,15,"{""receptions"": 58, ""rec_yards"": 505, ""rec_tds"": 3, ""yards_per_reception"": 10.5}",44.7
+564,170,2026,15,"{""receptions"": 43, ""rec_yards"": 521, ""rec_tds"": 3, ""yards_per_reception"": 11.6}",44.3
+565,171,2025,17,"{""receptions"": 51, ""rec_yards"": 837, ""rec_tds"": 4, ""yards_per_reception"": 11.4}",42.3
+566,171,2026,17,"{""receptions"": 56, ""rec_yards"": 791, ""rec_tds"": 6, ""yards_per_reception"": 12.8}",45.6
+567,172,2025,15,"{""receptions"": 24, ""rec_yards"": 605, ""rec_tds"": 4, ""yards_per_reception"": 13.0}",35.4
+568,172,2026,14,"{""receptions"": 43, ""rec_yards"": 334, ""rec_tds"": 2, ""yards_per_reception"": 11.4}",31.5
+569,173,2023,17,"{""receptions"": 48, ""rec_yards"": 471, ""rec_tds"": 4}",66.8
+570,173,2024,16,"{""receptions"": 50, ""rec_yards"": 756, ""rec_tds"": 4}",69.9
+571,173,2025,14,"{""receptions"": 42, ""rec_yards"": 497, ""rec_tds"": 5}",73.3
+572,173,2026,14,"{""receptions"": 48, ""rec_yards"": 517, ""rec_tds"": 5}",72.5
+573,174,2023,14,"{""receptions"": 48, ""rec_yards"": 529, ""rec_tds"": 5}",80.5
+574,174,2024,16,"{""receptions"": 49, ""rec_yards"": 544, ""rec_tds"": 5}",74.6
+575,174,2025,15,"{""receptions"": 37, ""rec_yards"": 628, ""rec_tds"": 3}",68.8
+576,174,2026,14,"{""receptions"": 48, ""rec_yards"": 336, ""rec_tds"": 3}",59.7
+577,175,2023,12,"{""receptions"": 30, ""rec_yards"": 245, ""rec_tds"": 5}",49.9
+578,175,2024,13,"{""receptions"": 22, ""rec_yards"": 355, ""rec_tds"": 3}",46.5
+579,175,2025,17,"{""receptions"": 28, ""rec_yards"": 394, ""rec_tds"": 4}",45.0
+580,175,2026,15,"{""receptions"": 26, ""rec_yards"": 165, ""rec_tds"": 2}",40.6
+581,176,2023,17,"{""pressures_allowed"": 26, ""sacks_allowed"": 4, ""run_block_win_rate"": 80.2}",77.1
+582,176,2024,15,"{""pressures_allowed"": 20, ""sacks_allowed"": 2, ""run_block_win_rate"": 76.2}",79.3
+583,176,2025,17,"{""pressures_allowed"": 26, ""sacks_allowed"": 3, ""run_block_win_rate"": 70.1}",81.2
+584,176,2026,16,"{""pressures_allowed"": 19, ""sacks_allowed"": 0, ""run_block_win_rate"": 79.8}",84.4
+585,177,2025,16,"{""pressures_allowed"": 34, ""sacks_allowed"": 4, ""run_block_win_rate"": 67.4}",40.6
+586,177,2026,16,"{""pressures_allowed"": 29, ""sacks_allowed"": 6, ""run_block_win_rate"": 66.0}",38.0
+587,178,2024,12,"{""pressures_allowed"": 22, ""sacks_allowed"": 4, ""run_block_win_rate"": 70.8}",51.2
+588,178,2025,13,"{""pressures_allowed"": 13, ""sacks_allowed"": 3, ""run_block_win_rate"": 70.2}",51.2
+589,178,2026,17,"{""pressures_allowed"": 30, ""sacks_allowed"": 6, ""run_block_win_rate"": 67.3}",53.4
+590,179,2025,17,"{""pressures_allowed"": 31, ""sacks_allowed"": 5, ""run_block_win_rate"": 70.0}",52.4
+591,179,2026,14,"{""pressures_allowed"": 26, ""sacks_allowed"": 5, ""run_block_win_rate"": 73.7}",53.3
+592,180,2024,14,"{""pressures_allowed"": 25, ""sacks_allowed"": 6, ""run_block_win_rate"": 66.4}",49.8
+593,180,2025,14,"{""pressures_allowed"": 31, ""sacks_allowed"": 1, ""run_block_win_rate"": 65.0}",55.9
+594,180,2026,16,"{""pressures_allowed"": 22, ""sacks_allowed"": 4, ""run_block_win_rate"": 68.4}",54.1
+595,181,2023,12,"{""pressures_allowed"": 15, ""sacks_allowed"": 2, ""run_block_win_rate"": 72.5}",64.6
+596,181,2024,8,"{""pressures_allowed"": 9, ""sacks_allowed"": 2, ""run_block_win_rate"": 70.0}",69.7
+597,181,2025,14,"{""pressures_allowed"": 24, ""sacks_allowed"": 3, ""run_block_win_rate"": 71.9}",67.0
+598,181,2026,15,"{""pressures_allowed"": 19, ""sacks_allowed"": 4, ""run_block_win_rate"": 70.8}",64.8
+599,182,2024,13,"{""pressures_allowed"": 20, ""sacks_allowed"": 4, ""run_block_win_rate"": 65.8}",35.4
+600,182,2025,17,"{""pressures_allowed"": 38, ""sacks_allowed"": 7, ""run_block_win_rate"": 66.7}",40.0
+601,182,2026,13,"{""pressures_allowed"": 16, ""sacks_allowed"": 4, ""run_block_win_rate"": 66.2}",38.2
+602,183,2023,15,"{""pressures_allowed"": 25, ""sacks_allowed"": 4, ""run_block_win_rate"": 64.5}",44.6
+603,183,2024,12,"{""pressures_allowed"": 17, ""sacks_allowed"": 4, ""run_block_win_rate"": 64.1}",45.1
+604,183,2025,16,"{""pressures_allowed"": 32, ""sacks_allowed"": 4, ""run_block_win_rate"": 64.8}",41.4
+605,183,2026,17,"{""pressures_allowed"": 33, ""sacks_allowed"": 7, ""run_block_win_rate"": 64.5}",39.1
+606,184,2023,16,"{""pressures_allowed"": 33, ""sacks_allowed"": 5, ""run_block_win_rate"": 68.7}",40.2
+607,184,2024,14,"{""pressures_allowed"": 34, ""sacks_allowed"": 6, ""run_block_win_rate"": 63.7}",39.4
+608,184,2025,15,"{""pressures_allowed"": 18, ""sacks_allowed"": 4, ""run_block_win_rate"": 63.9}",35.7
+609,184,2026,16,"{""pressures_allowed"": 38, ""sacks_allowed"": 5, ""run_block_win_rate"": 60.1}",33.6
+610,185,2023,13,"{""tackles"": 38, ""sacks"": 6.5, ""tackles_for_loss"": 8.4}",54.9
+611,185,2024,15,"{""tackles"": 36, ""sacks"": 4.8, ""tackles_for_loss"": 7.5}",48.9
+612,185,2025,17,"{""tackles"": 31, ""sacks"": 2.9, ""tackles_for_loss"": 3.6}",42.5
+613,185,2026,16,"{""tackles"": 36, ""sacks"": 1.8, ""tackles_for_loss"": 9.9}",32.5
+614,186,2023,16,"{""tackles"": 32, ""sacks"": 6.0, ""tackles_for_loss"": 4.5}",47.5
+615,186,2024,15,"{""tackles"": 21, ""sacks"": 4.0, ""tackles_for_loss"": 8.6}",43.0
+616,186,2025,17,"{""tackles"": 33, ""sacks"": 2.5, ""tackles_for_loss"": 6.9}",40.6
+617,186,2026,14,"{""tackles"": 36, ""sacks"": 2.9, ""tackles_for_loss"": 7.3}",37.3
+618,187,2024,15,"{""tackles"": 44, ""sacks"": 3.9, ""tackles_for_loss"": 8.7}",51.3
+619,187,2025,14,"{""tackles"": 33, ""sacks"": 5.1, ""tackles_for_loss"": 9.2}",50.9
+620,187,2026,17,"{""tackles"": 41, ""sacks"": 3.4, ""tackles_for_loss"": 12.1}",50.9
+621,188,2023,10,"{""tackles"": 31, ""sacks"": 4.5, ""tackles_for_loss"": 8.7}",43.7
+622,188,2024,14,"{""tackles"": 29, ""sacks"": 6.4, ""tackles_for_loss"": 6.2}",45.1
+623,188,2025,14,"{""tackles"": 29, ""sacks"": 4.0, ""tackles_for_loss"": 9.7}",38.2
+624,188,2026,12,"{""tackles"": 18, ""sacks"": 2.6, ""tackles_for_loss"": 5.1}",35.3
+625,189,2023,12,"{""tackles"": 22, ""sacks"": 4.2, ""tackles_for_loss"": 7.4}",26.7
+626,189,2024,13,"{""tackles"": 24, ""sacks"": 2.7, ""tackles_for_loss"": 5.2}",29.2
+627,189,2025,11,"{""tackles"": 20, ""sacks"": 4.7, ""tackles_for_loss"": 2.7}",25.7
+628,189,2026,14,"{""tackles"": 25, ""sacks"": 1.1, ""tackles_for_loss"": 6.9}",28.1
+629,190,2025,15,"{""tackles"": 28, ""sacks"": 3.0, ""tackles_for_loss"": 5.4}",43.7
+630,190,2026,17,"{""tackles"": 44, ""sacks"": 5.3, ""tackles_for_loss"": 5.3}",44.4
+631,191,2024,17,"{""sacks"": 10.2, ""pressures"": 53, ""tackles"": 40}",72.6
+632,191,2025,13,"{""sacks"": 9.4, ""pressures"": 31, ""tackles"": 29}",77.1
+633,191,2026,17,"{""sacks"": 11.3, ""pressures"": 44, ""tackles"": 28}",77.7
+634,192,2023,14,"{""sacks"": 6.3, ""pressures"": 21, ""tackles"": 25}",41.5
+635,192,2024,13,"{""sacks"": 7.6, ""pressures"": 22, ""tackles"": 13}",35.4
+636,192,2025,16,"{""sacks"": 6.5, ""pressures"": 22, ""tackles"": 26}",30.0
+637,192,2026,12,"{""sacks"": 2.2, ""pressures"": 21, ""tackles"": 20}",24.1
+638,193,2023,11,"{""sacks"": 9.5, ""pressures"": 21, ""tackles"": 22}",57.1
+639,193,2024,14,"{""sacks"": 7.4, ""pressures"": 31, ""tackles"": 35}",61.0
+640,193,2025,16,"{""sacks"": 8.6, ""pressures"": 41, ""tackles"": 36}",58.6
+641,193,2026,15,"{""sacks"": 6.1, ""pressures"": 41, ""tackles"": 38}",60.9
+642,194,2023,15,"{""sacks"": 5.5, ""pressures"": 20, ""tackles"": 22}",38.6
+643,194,2024,15,"{""sacks"": 4.0, ""pressures"": 31, ""tackles"": 11}",38.2
+644,194,2025,14,"{""sacks"": 6.5, ""pressures"": 27, ""tackles"": 27}",38.5
+645,194,2026,16,"{""sacks"": 6.6, ""pressures"": 19, ""tackles"": 34}",38.1
+646,195,2023,15,"{""tackles"": 79, ""sacks"": 3.2, ""interceptions"": 3, ""pass_deflections"": 8}",79.9
+647,195,2024,17,"{""tackles"": 97, ""sacks"": 3.1, ""interceptions"": 2, ""pass_deflections"": 6}",80.6
+648,195,2025,16,"{""tackles"": 93, ""sacks"": 2.5, ""interceptions"": 2, ""pass_deflections"": 7}",81.4
+649,195,2026,16,"{""tackles"": 96, ""sacks"": 2.7, ""interceptions"": 2, ""pass_deflections"": 9}",80.0
+650,196,2023,13,"{""tackles"": 48, ""sacks"": 0.1, ""interceptions"": 1, ""pass_deflections"": 4}",43.2
+651,196,2024,11,"{""tackles"": 49, ""sacks"": 2.7, ""interceptions"": 2, ""pass_deflections"": 4}",39.5
+652,196,2025,12,"{""tackles"": 48, ""sacks"": 1.2, ""interceptions"": 0, ""pass_deflections"": 2}",33.6
+653,196,2026,13,"{""tackles"": 46, ""sacks"": 0.2, ""interceptions"": 0, ""pass_deflections"": 5}",30.2
+654,197,2025,14,"{""tackles"": 63, ""sacks"": 3.0, ""interceptions"": 2, ""pass_deflections"": 4}",61.4
+655,197,2026,13,"{""tackles"": 60, ""sacks"": 2.7, ""interceptions"": 2, ""pass_deflections"": 3}",62.7
+656,198,2024,17,"{""tackles"": 65, ""sacks"": 2.4, ""interceptions"": 1, ""pass_deflections"": 5}",38.5
+657,198,2025,13,"{""tackles"": 45, ""sacks"": 2.2, ""interceptions"": 1, ""pass_deflections"": 5}",42.3
+658,198,2026,13,"{""tackles"": 45, ""sacks"": 1.0, ""interceptions"": 2, ""pass_deflections"": 4}",41.9
+659,199,2023,13,"{""tackles"": 69, ""sacks"": 3.4, ""interceptions"": 1, ""pass_deflections"": 5}",50.1
+660,199,2024,17,"{""tackles"": 70, ""sacks"": 2.4, ""interceptions"": 2, ""pass_deflections"": 4}",52.0
+661,199,2025,15,"{""tackles"": 73, ""sacks"": 3.9, ""interceptions"": 2, ""pass_deflections"": 6}",52.9
+662,199,2026,13,"{""tackles"": 63, ""sacks"": 2.8, ""interceptions"": 1, ""pass_deflections"": 4}",54.0
+663,200,2023,15,"{""pass_deflections"": 11, ""interceptions"": 4, ""tackles"": 44, ""targets_allowed_comp_pct"": 55.4}",79.8
+664,200,2024,14,"{""pass_deflections"": 15, ""interceptions"": 3, ""tackles"": 26, ""targets_allowed_comp_pct"": 54.0}",74.3
+665,200,2025,11,"{""pass_deflections"": 13, ""interceptions"": 5, ""tackles"": 27, ""targets_allowed_comp_pct"": 57.0}",63.0
+666,200,2026,17,"{""pass_deflections"": 11, ""interceptions"": 3, ""tackles"": 51, ""targets_allowed_comp_pct"": 60.7}",54.9
+667,201,2023,13,"{""pass_deflections"": 9, ""interceptions"": 1, ""tackles"": 25, ""targets_allowed_comp_pct"": 63.3}",51.9
+668,201,2024,17,"{""pass_deflections"": 10, ""interceptions"": 2, ""tackles"": 34, ""targets_allowed_comp_pct"": 66.4}",48.9
+669,201,2025,17,"{""pass_deflections"": 13, ""interceptions"": 1, ""tackles"": 35, ""targets_allowed_comp_pct"": 58.7}",46.6
+670,201,2026,15,"{""pass_deflections"": 17, ""interceptions"": 1, ""tackles"": 34, ""targets_allowed_comp_pct"": 63.3}",42.9
+671,202,2024,14,"{""pass_deflections"": 10, ""interceptions"": 3, ""tackles"": 31, ""targets_allowed_comp_pct"": 57.0}",49.2
+672,202,2025,11,"{""pass_deflections"": 10, ""interceptions"": 1, ""tackles"": 22, ""targets_allowed_comp_pct"": 58.4}",49.9
+673,202,2026,16,"{""pass_deflections"": 13, ""interceptions"": 2, ""tackles"": 36, ""targets_allowed_comp_pct"": 61.0}",51.8
+674,203,2023,17,"{""pass_deflections"": 9, ""interceptions"": 3, ""tackles"": 36, ""targets_allowed_comp_pct"": 63.4}",33.4
+675,203,2024,16,"{""pass_deflections"": 7, ""interceptions"": 2, ""tackles"": 21, ""targets_allowed_comp_pct"": 62.5}",32.4
+676,203,2025,14,"{""pass_deflections"": 6, ""interceptions"": 1, ""tackles"": 26, ""targets_allowed_comp_pct"": 62.9}",24.1
+677,203,2026,17,"{""pass_deflections"": 4, ""interceptions"": 2, ""tackles"": 33, ""targets_allowed_comp_pct"": 69.4}",19.2
+678,204,2023,17,"{""pass_deflections"": 9, ""interceptions"": 3, ""tackles"": 36, ""targets_allowed_comp_pct"": 53.9}",58.3
+679,204,2024,16,"{""pass_deflections"": 14, ""interceptions"": 3, ""tackles"": 44, ""targets_allowed_comp_pct"": 55.2}",58.8
+680,204,2025,12,"{""pass_deflections"": 7, ""interceptions"": 4, ""tackles"": 28, ""targets_allowed_comp_pct"": 60.6}",61.6
+681,204,2026,14,"{""pass_deflections"": 14, ""interceptions"": 3, ""tackles"": 27, ""targets_allowed_comp_pct"": 58.2}",60.2
+682,205,2025,13,"{""pass_deflections"": 5, ""interceptions"": 2, ""tackles"": 32, ""targets_allowed_comp_pct"": 65.8}",26.9
+683,205,2026,16,"{""pass_deflections"": 13, ""interceptions"": 2, ""tackles"": 38, ""targets_allowed_comp_pct"": 62.0}",28.8
+684,206,2024,17,"{""tackles"": 70, ""interceptions"": 2, ""pass_deflections"": 10}",65.3
+685,206,2025,13,"{""tackles"": 47, ""interceptions"": 3, ""pass_deflections"": 8}",65.4
+686,206,2026,17,"{""tackles"": 76, ""interceptions"": 4, ""pass_deflections"": 5}",67.0
+687,207,2025,17,"{""tackles"": 57, ""interceptions"": 3, ""pass_deflections"": 8}",57.1
+688,207,2026,16,"{""tackles"": 63, ""interceptions"": 3, ""pass_deflections"": 9}",56.1
+689,208,2023,15,"{""tackles"": 52, ""interceptions"": 1, ""pass_deflections"": 9}",58.2
+690,208,2024,15,"{""tackles"": 52, ""interceptions"": 2, ""pass_deflections"": 8}",54.0
+691,208,2025,15,"{""tackles"": 60, ""interceptions"": 1, ""pass_deflections"": 7}",51.3
+692,208,2026,15,"{""tackles"": 48, ""interceptions"": 2, ""pass_deflections"": 9}",47.4
+693,209,2023,14,"{""tackles"": 48, ""interceptions"": 2, ""pass_deflections"": 6}",45.5
+694,209,2024,14,"{""tackles"": 53, ""interceptions"": 3, ""pass_deflections"": 5}",43.2
+695,209,2025,16,"{""tackles"": 63, ""interceptions"": 2, ""pass_deflections"": 4}",41.1
+696,209,2026,13,"{""tackles"": 39, ""interceptions"": 3, ""pass_deflections"": 3}",35.8
+697,210,2023,17,"{""field_goal_pct"": 88.8, ""punt_avg"": 45.7, ""kicking_rating"": 80.1}",82.6
+698,210,2024,16,"{""field_goal_pct"": 93.6, ""punt_avg"": 42.3, ""kicking_rating"": 86.2}",82.2
+699,210,2025,16,"{""field_goal_pct"": 92.8, ""punt_avg"": 46.7, ""kicking_rating"": 84.5}",86.2
+700,210,2026,17,"{""field_goal_pct"": 85.1, ""punt_avg"": 45.6, ""kicking_rating"": 89.6}",82.9
+701,211,2023,17,"{""field_goal_pct"": 84.5, ""punt_avg"": 39.1, ""kicking_rating"": 64.5}",40.7
+702,211,2024,17,"{""field_goal_pct"": 75.0, ""punt_avg"": 40.4, ""kicking_rating"": 61.2}",42.7
+703,211,2025,16,"{""field_goal_pct"": 79.1, ""punt_avg"": 41.4, ""kicking_rating"": 57.8}",43.1
+704,211,2026,15,"{""field_goal_pct"": 80.7, ""punt_avg"": 40.2, ""kicking_rating"": 56.1}",40.8
+705,212,2025,16,"{""field_goal_pct"": 74.0, ""punt_avg"": 43.8, ""kicking_rating"": 69.1}",49.8
+706,212,2026,16,"{""field_goal_pct"": 79.4, ""punt_avg"": 40.4, ""kicking_rating"": 66.7}",48.0
+707,213,2023,16,"{""pass_yards"": 4224, ""pass_tds"": 36, ""interceptions"": 3, ""completion_pct"": 68.0, ""qbr"": 88.6}",93.1
+708,213,2024,13,"{""pass_yards"": 3662, ""pass_tds"": 28, ""interceptions"": 4, ""completion_pct"": 72.8, ""qbr"": 90.3}",94.3
+709,213,2025,17,"{""pass_yards"": 4474, ""pass_tds"": 35, ""interceptions"": 4, ""completion_pct"": 69.6, ""qbr"": 75.1}",93.9
+710,213,2026,14,"{""pass_yards"": 3935, ""pass_tds"": 32, ""interceptions"": 4, ""completion_pct"": 70.9, ""qbr"": 89.0}",90.5
+711,214,2025,16,"{""pass_yards"": 3090, ""pass_tds"": 17, ""interceptions"": 8, ""completion_pct"": 61.4, ""qbr"": 55.8}",41.7
+712,214,2026,17,"{""pass_yards"": 3507, ""pass_tds"": 20, ""interceptions"": 12, ""completion_pct"": 63.6, ""qbr"": 54.3}",43.7
+713,215,2023,13,"{""pass_yards"": 2808, ""pass_tds"": 19, ""interceptions"": 7, ""completion_pct"": 64.3, ""qbr"": 57.2}",49.4
+714,215,2024,10,"{""pass_yards"": 2119, ""pass_tds"": 12, ""interceptions"": 6, ""completion_pct"": 64.0, ""qbr"": 64.7}",46.7
+715,215,2025,15,"{""pass_yards"": 3360, ""pass_tds"": 25, ""interceptions"": 10, ""completion_pct"": 63.5, ""qbr"": 55.2}",46.9
+716,215,2026,15,"{""pass_yards"": 3045, ""pass_tds"": 18, ""interceptions"": 9, ""completion_pct"": 62.7, ""qbr"": 59.7}",43.5
+717,216,2023,17,"{""rush_yards"": 855, ""rush_tds"": 8, ""yards_per_carry"": 4.6, ""receptions"": 46}",67.9
+718,216,2024,12,"{""rush_yards"": 692, ""rush_tds"": 8, ""yards_per_carry"": 4.3, ""receptions"": 26}",54.7
+719,216,2025,13,"{""rush_yards"": 671, ""rush_tds"": 6, ""yards_per_carry"": 4.2, ""receptions"": 29}",39.6
+720,216,2026,14,"{""rush_yards"": 470, ""rush_tds"": 3, ""yards_per_carry"": 4.0, ""receptions"": 15}",24.4
+721,217,2023,16,"{""rush_yards"": 859, ""rush_tds"": 10, ""yards_per_carry"": 4.8, ""receptions"": 39}",62.5
+722,217,2024,15,"{""rush_yards"": 615, ""rush_tds"": 6, ""yards_per_carry"": 4.3, ""receptions"": 31}",56.0
+723,217,2025,17,"{""rush_yards"": 690, ""rush_tds"": 5, ""yards_per_carry"": 4.6, ""receptions"": 35}",46.7
+724,217,2026,15,"{""rush_yards"": 595, ""rush_tds"": 5, ""yards_per_carry"": 4.1, ""receptions"": 40}",38.6
+725,218,2024,17,"{""rush_yards"": 477, ""rush_tds"": 8, ""yards_per_carry"": 3.3, ""receptions"": 36}",45.8
+726,218,2025,10,"{""rush_yards"": 502, ""rush_tds"": 7, ""yards_per_carry"": 4.2, ""receptions"": 20}",46.0
+727,218,2026,11,"{""rush_yards"": 581, ""rush_tds"": 8, ""yards_per_carry"": 4.5, ""receptions"": 9}",45.1
+728,219,2023,16,"{""rush_yards"": 620, ""rush_tds"": 5, ""yards_per_carry"": 3.5, ""receptions"": 23}",42.7
+729,219,2024,15,"{""rush_yards"": 676, ""rush_tds"": 5, ""yards_per_carry"": 3.9, ""receptions"": 25}",41.4
+730,219,2025,15,"{""rush_yards"": 624, ""rush_tds"": 4, ""yards_per_carry"": 3.7, ""receptions"": 25}",34.8
+731,219,2026,16,"{""rush_yards"": 569, ""rush_tds"": 4, ""yards_per_carry"": 3.7, ""receptions"": 17}",28.0
+732,220,2023,17,"{""receptions"": 97, ""rec_yards"": 1279, ""rec_tds"": 7, ""yards_per_reception"": 15.7}",80.1
+733,220,2024,14,"{""receptions"": 82, ""rec_yards"": 1076, ""rec_tds"": 11, ""yards_per_reception"": 14.2}",81.6
+734,220,2025,14,"{""receptions"": 56, ""rec_yards"": 975, ""rec_tds"": 9, ""yards_per_reception"": 14.6}",83.7
+735,220,2026,13,"{""receptions"": 68, ""rec_yards"": 1067, ""rec_tds"": 9, ""yards_per_reception"": 14.3}",83.8
+736,221,2023,16,"{""receptions"": 82, ""rec_yards"": 1262, ""rec_tds"": 8, ""yards_per_reception"": 17.2}",83.5
+737,221,2024,15,"{""receptions"": 61, ""rec_yards"": 1016, ""rec_tds"": 9, ""yards_per_reception"": 12.7}",81.0
+738,221,2025,15,"{""receptions"": 86, ""rec_yards"": 1052, ""rec_tds"": 7, ""yards_per_reception"": 12.0}",81.2
+739,221,2026,16,"{""receptions"": 57, ""rec_yards"": 1207, ""rec_tds"": 8, ""yards_per_reception"": 14.6}",75.5
+740,222,2023,17,"{""receptions"": 55, ""rec_yards"": 935, ""rec_tds"": 5, ""yards_per_reception"": 12.3}",58.0
+741,222,2024,8,"{""receptions"": 42, ""rec_yards"": 470, ""rec_tds"": 5, ""yards_per_reception"": 14.4}",58.2
+742,222,2025,15,"{""receptions"": 54, ""rec_yards"": 1037, ""rec_tds"": 6, ""yards_per_reception"": 12.7}",61.6
+743,222,2026,16,"{""receptions"": 62, ""rec_yards"": 1042, ""rec_tds"": 9, ""yards_per_reception"": 13.0}",61.0
+744,223,2025,14,"{""receptions"": 45, ""rec_yards"": 859, ""rec_tds"": 5, ""yards_per_reception"": 11.0}",46.7
+745,223,2026,17,"{""receptions"": 68, ""rec_yards"": 794, ""rec_tds"": 4, ""yards_per_reception"": 13.1}",47.3
+746,224,2025,17,"{""receptions"": 62, ""rec_yards"": 658, ""rec_tds"": 4, ""yards_per_reception"": 10.6}",41.7
+747,224,2026,14,"{""receptions"": 34, ""rec_yards"": 823, ""rec_tds"": 5, ""yards_per_reception"": 12.1}",44.1
+748,225,2023,15,"{""receptions"": 48, ""rec_yards"": 446, ""rec_tds"": 5, ""yards_per_reception"": 12.9}",52.5
+749,225,2024,14,"{""receptions"": 40, ""rec_yards"": 476, ""rec_tds"": 5, ""yards_per_reception"": 11.9}",43.9
+750,225,2025,15,"{""receptions"": 26, ""rec_yards"": 732, ""rec_tds"": 3, ""yards_per_reception"": 11.4}",38.7
+751,225,2026,14,"{""receptions"": 35, ""rec_yards"": 518, ""rec_tds"": 4, ""yards_per_reception"": 12.6}",37.2
+752,226,2023,14,"{""receptions"": 49, ""rec_yards"": 505, ""rec_tds"": 6}",81.3
+753,226,2024,17,"{""receptions"": 64, ""rec_yards"": 521, ""rec_tds"": 6}",79.8
+754,226,2025,11,"{""receptions"": 34, ""rec_yards"": 495, ""rec_tds"": 6}",85.0
+755,226,2026,15,"{""receptions"": 67, ""rec_yards"": 581, ""rec_tds"": 5}",81.3
+756,227,2023,15,"{""receptions"": 34, ""rec_yards"": 456, ""rec_tds"": 3}",43.2
+757,227,2024,17,"{""receptions"": 28, ""rec_yards"": 418, ""rec_tds"": 4}",39.2
+758,227,2025,17,"{""receptions"": 28, ""rec_yards"": 284, ""rec_tds"": 3}",34.2
+759,227,2026,16,"{""receptions"": 27, ""rec_yards"": 264, ""rec_tds"": 2}",26.7
+760,228,2025,16,"{""receptions"": 32, ""rec_yards"": 423, ""rec_tds"": 3}",45.7
+761,228,2026,15,"{""receptions"": 35, ""rec_yards"": 329, ""rec_tds"": 3}",49.1
+762,229,2023,17,"{""pressures_allowed"": 22, ""sacks_allowed"": 3, ""run_block_win_rate"": 77.9}",84.2
+763,229,2024,14,"{""pressures_allowed"": 15, ""sacks_allowed"": 1, ""run_block_win_rate"": 73.3}",85.3
+764,229,2025,17,"{""pressures_allowed"": 20, ""sacks_allowed"": 3, ""run_block_win_rate"": 71.6}",86.4
+765,229,2026,16,"{""pressures_allowed"": 4, ""sacks_allowed"": 4, ""run_block_win_rate"": 72.1}",91.6
+766,230,2023,16,"{""pressures_allowed"": 29, ""sacks_allowed"": 5, ""run_block_win_rate"": 63.3}",45.4
+767,230,2024,12,"{""pressures_allowed"": 27, ""sacks_allowed"": 3, ""run_block_win_rate"": 62.0}",47.4
+768,230,2025,15,"{""pressures_allowed"": 36, ""sacks_allowed"": 6, ""run_block_win_rate"": 64.0}",45.5
+769,230,2026,15,"{""pressures_allowed"": 34, ""sacks_allowed"": 5, ""run_block_win_rate"": 67.1}",45.9
+770,231,2025,17,"{""pressures_allowed"": 25, ""sacks_allowed"": 5, ""run_block_win_rate"": 63.0}",62.8
+771,231,2026,15,"{""pressures_allowed"": 21, ""sacks_allowed"": 4, ""run_block_win_rate"": 69.3}",59.9
+772,232,2024,17,"{""pressures_allowed"": 29, ""sacks_allowed"": 3, ""run_block_win_rate"": 69.5}",55.1
+773,232,2025,17,"{""pressures_allowed"": 31, ""sacks_allowed"": 1, ""run_block_win_rate"": 70.7}",54.8
+774,232,2026,12,"{""pressures_allowed"": 19, ""sacks_allowed"": 4, ""run_block_win_rate"": 64.4}",58.5
+775,233,2025,15,"{""pressures_allowed"": 26, ""sacks_allowed"": 3, ""run_block_win_rate"": 67.5}",52.7
+776,233,2026,12,"{""pressures_allowed"": 22, ""sacks_allowed"": 3, ""run_block_win_rate"": 66.3}",54.2
+777,234,2023,14,"{""pressures_allowed"": 31, ""sacks_allowed"": 6, ""run_block_win_rate"": 57.0}",18.6
+778,234,2024,17,"{""pressures_allowed"": 40, ""sacks_allowed"": 5, ""run_block_win_rate"": 54.9}",16.9
+779,234,2025,15,"{""pressures_allowed"": 40, ""sacks_allowed"": 6, ""run_block_win_rate"": 61.0}",13.7
+780,234,2026,13,"{""pressures_allowed"": 30, ""sacks_allowed"": 4, ""run_block_win_rate"": 64.0}",11.8
+781,235,2025,15,"{""pressures_allowed"": 29, ""sacks_allowed"": 6, ""run_block_win_rate"": 67.8}",48.1
+782,235,2026,17,"{""pressures_allowed"": 25, ""sacks_allowed"": 4, ""run_block_win_rate"": 63.8}",46.1
+783,236,2024,13,"{""pressures_allowed"": 15, ""sacks_allowed"": 4, ""run_block_win_rate"": 63.6}",46.2
+784,236,2025,12,"{""pressures_allowed"": 24, ""sacks_allowed"": 4, ""run_block_win_rate"": 72.6}",47.7
+785,236,2026,15,"{""pressures_allowed"": 21, ""sacks_allowed"": 4, ""run_block_win_rate"": 65.9}",50.3
+786,237,2023,14,"{""pressures_allowed"": 32, ""sacks_allowed"": 4, ""run_block_win_rate"": 68.3}",50.5
+787,237,2024,17,"{""pressures_allowed"": 36, ""sacks_allowed"": 4, ""run_block_win_rate"": 67.1}",51.4
+788,237,2025,15,"{""pressures_allowed"": 23, ""sacks_allowed"": 5, ""run_block_win_rate"": 72.5}",50.6
+789,237,2026,13,"{""pressures_allowed"": 20, ""sacks_allowed"": 3, ""run_block_win_rate"": 74.3}",54.7
+790,238,2024,16,"{""tackles"": 46, ""sacks"": 6.1, ""tackles_for_loss"": 10.0}",67.8
+791,238,2025,12,"{""tackles"": 39, ""sacks"": 6.4, ""tackles_for_loss"": 7.7}",64.7
+792,238,2026,15,"{""tackles"": 53, ""sacks"": 8.7, ""tackles_for_loss"": 10.6}",72.1
+793,239,2023,14,"{""tackles"": 31, ""sacks"": 3.9, ""tackles_for_loss"": 5.5}",48.6
+794,239,2024,17,"{""tackles"": 55, ""sacks"": 2.8, ""tackles_for_loss"": 7.3}",48.1
+795,239,2025,17,"{""tackles"": 44, ""sacks"": 4.2, ""tackles_for_loss"": 8.2}",49.7
+796,239,2026,17,"{""tackles"": 46, ""sacks"": 6.0, ""tackles_for_loss"": 2.8}",50.9
+797,240,2025,16,"{""tackles"": 27, ""sacks"": 3.4, ""tackles_for_loss"": 0.8}",28.3
+798,240,2026,15,"{""tackles"": 34, ""sacks"": 0.9, ""tackles_for_loss"": 5.3}",32.0
+799,241,2024,15,"{""tackles"": 34, ""sacks"": 4.6, ""tackles_for_loss"": 9.4}",47.6
+800,241,2025,13,"{""tackles"": 32, ""sacks"": 6.8, ""tackles_for_loss"": 6.1}",48.0
+801,241,2026,15,"{""tackles"": 37, ""sacks"": 2.8, ""tackles_for_loss"": 10.7}",47.5
+802,242,2023,14,"{""tackles"": 34, ""sacks"": 2.9, ""tackles_for_loss"": 9.5}",35.0
+803,242,2024,15,"{""tackles"": 34, ""sacks"": 3.6, ""tackles_for_loss"": 5.6}",31.9
+804,242,2025,17,"{""tackles"": 29, ""sacks"": 3.1, ""tackles_for_loss"": 5.8}",29.3
+805,242,2026,15,"{""tackles"": 37, ""sacks"": 2.7, ""tackles_for_loss"": 4.9}",23.5
+806,243,2024,17,"{""tackles"": 32, ""sacks"": 3.3, ""tackles_for_loss"": 10.4}",37.8
+807,243,2025,14,"{""tackles"": 34, ""sacks"": 5.4, ""tackles_for_loss"": 5.7}",38.5
+808,243,2026,17,"{""tackles"": 31, ""sacks"": 4.1, ""tackles_for_loss"": 4.7}",37.5
+809,244,2024,15,"{""sacks"": 9.4, ""pressures"": 40, ""tackles"": 22}",69.6
+810,244,2025,17,"{""sacks"": 9.7, ""pressures"": 43, ""tackles"": 40}",72.5
+811,244,2026,17,"{""sacks"": 6.8, ""pressures"": 47, ""tackles"": 49}",72.2
+812,245,2025,13,"{""sacks"": 5.3, ""pressures"": 29, ""tackles"": 21}",37.6
+813,245,2026,12,"{""sacks"": 3.4, ""pressures"": 16, ""tackles"": 19}",40.7
+814,246,2025,17,"{""sacks"": 3.8, ""pressures"": 28, ""tackles"": 34}",38.8
+815,246,2026,16,"{""sacks"": 8.3, ""pressures"": 29, ""tackles"": 28}",44.4
+816,247,2023,16,"{""sacks"": 9.9, ""pressures"": 27, ""tackles"": 23}",39.1
+817,247,2024,16,"{""sacks"": 7.7, ""pressures"": 26, ""tackles"": 22}",30.9
+818,247,2025,11,"{""sacks"": 2.2, ""pressures"": 18, ""tackles"": 11}",31.0
+819,247,2026,15,"{""sacks"": 4.1, ""pressures"": 16, ""tackles"": 22}",23.2
+820,248,2023,13,"{""tackles"": 87, ""sacks"": 3.1, ""interceptions"": 3, ""pass_deflections"": 6}",78.3
+821,248,2024,17,"{""tackles"": 105, ""sacks"": 3.0, ""interceptions"": 3, ""pass_deflections"": 9}",78.0
+822,248,2025,15,"{""tackles"": 79, ""sacks"": 3.4, ""interceptions"": 3, ""pass_deflections"": 5}",78.3
+823,248,2026,17,"{""tackles"": 102, ""sacks"": 5.4, ""interceptions"": 2, ""pass_deflections"": 7}",79.9
+824,249,2025,16,"{""tackles"": 93, ""sacks"": 4.0, ""interceptions"": 1, ""pass_deflections"": 4}",58.2
+825,249,2026,15,"{""tackles"": 57, ""sacks"": 3.2, ""interceptions"": 2, ""pass_deflections"": 7}",58.3
+826,250,2025,15,"{""tackles"": 58, ""sacks"": 2.7, ""interceptions"": 2, ""pass_deflections"": 5}",59.0
+827,250,2026,13,"{""tackles"": 57, ""sacks"": 4.3, ""interceptions"": 2, ""pass_deflections"": 4}",60.1
+828,251,2023,9,"{""tackles"": 45, ""sacks"": 3.0, ""interceptions"": 3, ""pass_deflections"": 7}",61.3
+829,251,2024,17,"{""tackles"": 80, ""sacks"": 2.3, ""interceptions"": 2, ""pass_deflections"": 5}",66.4
+830,251,2025,16,"{""tackles"": 81, ""sacks"": 3.8, ""interceptions"": 3, ""pass_deflections"": 7}",67.3
+831,251,2026,16,"{""tackles"": 81, ""sacks"": 4.1, ""interceptions"": 2, ""pass_deflections"": 6}",68.7
+832,252,2023,15,"{""tackles"": 52, ""sacks"": 2.2, ""interceptions"": 1, ""pass_deflections"": 3}",42.0
+833,252,2024,17,"{""tackles"": 73, ""sacks"": 1.8, ""interceptions"": 2, ""pass_deflections"": 4}",35.6
+834,252,2025,16,"{""tackles"": 58, ""sacks"": 3.9, ""interceptions"": 2, ""pass_deflections"": 4}",34.3
+835,252,2026,15,"{""tackles"": 42, ""sacks"": 0.3, ""interceptions"": 0, ""pass_deflections"": 3}",26.8
+836,253,2024,14,"{""pass_deflections"": 13, ""interceptions"": 3, ""tackles"": 36, ""targets_allowed_comp_pct"": 53.7}",71.4
+837,253,2025,14,"{""pass_deflections"": 11, ""interceptions"": 4, ""tackles"": 40, ""targets_allowed_comp_pct"": 49.8}",71.1
+838,253,2026,17,"{""pass_deflections"": 15, ""interceptions"": 5, ""tackles"": 56, ""targets_allowed_comp_pct"": 59.9}",76.6
+839,254,2024,14,"{""pass_deflections"": 10, ""interceptions"": 3, ""tackles"": 36, ""targets_allowed_comp_pct"": 52.1}",58.4
+840,254,2025,12,"{""pass_deflections"": 10, ""interceptions"": 3, ""tackles"": 32, ""targets_allowed_comp_pct"": 60.9}",62.7
+841,254,2026,17,"{""pass_deflections"": 14, ""interceptions"": 3, ""tackles"": 52, ""targets_allowed_comp_pct"": 60.2}",63.2
+842,255,2024,12,"{""pass_deflections"": 16, ""interceptions"": 2, ""tackles"": 27, ""targets_allowed_comp_pct"": 57.0}",61.1
+843,255,2025,12,"{""pass_deflections"": 14, ""interceptions"": 4, ""tackles"": 36, ""targets_allowed_comp_pct"": 56.1}",62.7
+844,255,2026,15,"{""pass_deflections"": 17, ""interceptions"": 1, ""tackles"": 35, ""targets_allowed_comp_pct"": 57.2}",62.3
+845,256,2023,15,"{""pass_deflections"": 5, ""interceptions"": 2, ""tackles"": 30, ""targets_allowed_comp_pct"": 65.5}",42.2
+846,256,2024,17,"{""pass_deflections"": 7, ""interceptions"": 2, ""tackles"": 29, ""targets_allowed_comp_pct"": 59.5}",44.0
+847,256,2025,17,"{""pass_deflections"": 7, ""interceptions"": 2, ""tackles"": 37, ""targets_allowed_comp_pct"": 63.2}",40.2
+848,256,2026,11,"{""pass_deflections"": 11, ""interceptions"": 1, ""tackles"": 22, ""targets_allowed_comp_pct"": 61.8}",44.2
+849,257,2023,17,"{""pass_deflections"": 11, ""interceptions"": 3, ""tackles"": 33, ""targets_allowed_comp_pct"": 60.0}",41.9
+850,257,2024,15,"{""pass_deflections"": 6, ""interceptions"": 3, ""tackles"": 36, ""targets_allowed_comp_pct"": 61.5}",38.7
+851,257,2025,15,"{""pass_deflections"": 10, ""interceptions"": 1, ""tackles"": 28, ""targets_allowed_comp_pct"": 63.3}",33.6
+852,257,2026,14,"{""pass_deflections"": 1, ""interceptions"": 0, ""tackles"": 25, ""targets_allowed_comp_pct"": 64.8}",29.7
+853,258,2025,17,"{""pass_deflections"": 10, ""interceptions"": 2, ""tackles"": 37, ""targets_allowed_comp_pct"": 62.9}",42.8
+854,258,2026,14,"{""pass_deflections"": 8, ""interceptions"": 2, ""tackles"": 29, ""targets_allowed_comp_pct"": 59.8}",42.0
+855,259,2023,14,"{""tackles"": 56, ""interceptions"": 2, ""pass_deflections"": 8}",71.3
+856,259,2024,13,"{""tackles"": 57, ""interceptions"": 2, ""pass_deflections"": 6}",73.7
+857,259,2025,14,"{""tackles"": 56, ""interceptions"": 2, ""pass_deflections"": 9}",75.6
+858,259,2026,14,"{""tackles"": 60, ""interceptions"": 4, ""pass_deflections"": 6}",77.4
+859,260,2023,15,"{""tackles"": 59, ""interceptions"": 1, ""pass_deflections"": 4}",57.3
+860,260,2024,14,"{""tackles"": 51, ""interceptions"": 2, ""pass_deflections"": 8}",57.6
+861,260,2025,16,"{""tackles"": 47, ""interceptions"": 1, ""pass_deflections"": 6}",52.4
+862,260,2026,11,"{""tackles"": 43, ""interceptions"": 1, ""pass_deflections"": 9}",52.3
+863,261,2025,14,"{""tackles"": 49, ""interceptions"": 1, ""pass_deflections"": 8}",34.7
+864,261,2026,17,"{""tackles"": 44, ""interceptions"": 1, ""pass_deflections"": 5}",36.8
+865,262,2023,12,"{""tackles"": 42, ""interceptions"": 2, ""pass_deflections"": 4}",56.1
+866,262,2024,17,"{""tackles"": 73, ""interceptions"": 2, ""pass_deflections"": 5}",57.9
+867,262,2025,10,"{""tackles"": 43, ""interceptions"": 2, ""pass_deflections"": 10}",55.6
+868,262,2026,17,"{""tackles"": 65, ""interceptions"": 2, ""pass_deflections"": 5}",60.1
+869,263,2023,12,"{""field_goal_pct"": 93.9, ""punt_avg"": 43.4, ""kicking_rating"": 90.8}",82.3
+870,263,2024,16,"{""field_goal_pct"": 87.7, ""punt_avg"": 45.3, ""kicking_rating"": 83.2}",78.1
+871,263,2025,17,"{""field_goal_pct"": 87.2, ""punt_avg"": 42.8, ""kicking_rating"": 83.9}",75.3
+872,263,2026,16,"{""field_goal_pct"": 85.2, ""punt_avg"": 41.9, ""kicking_rating"": 86.5}",74.3
+873,264,2023,12,"{""field_goal_pct"": 81.9, ""punt_avg"": 45.2, ""kicking_rating"": 68.3}",50.9
+874,264,2024,12,"{""field_goal_pct"": 83.9, ""punt_avg"": 41.0, ""kicking_rating"": 68.3}",50.2
+875,264,2025,17,"{""field_goal_pct"": 84.3, ""punt_avg"": 42.2, ""kicking_rating"": 64.4}",55.0
+876,264,2026,14,"{""field_goal_pct"": 77.2, ""punt_avg"": 39.5, ""kicking_rating"": 65.9}",49.6
+877,265,2025,14,"{""field_goal_pct"": 79.2, ""punt_avg"": 39.1, ""kicking_rating"": 69.9}",42.6
+878,265,2026,17,"{""field_goal_pct"": 77.9, ""punt_avg"": 42.5, ""kicking_rating"": 67.0}",43.6
+879,266,2023,15,"{""pass_yards"": 3575, ""pass_tds"": 31, ""interceptions"": 6, ""completion_pct"": 67.1, ""qbr"": 79.6}",81.7
+880,266,2024,14,"{""pass_yards"": 3565, ""pass_tds"": 26, ""interceptions"": 9, ""completion_pct"": 70.6, ""qbr"": 82.1}",84.9
+881,266,2025,11,"{""pass_yards"": 2435, ""pass_tds"": 22, ""interceptions"": 2, ""completion_pct"": 68.2, ""qbr"": 82.6}",86.1
+882,266,2026,12,"{""pass_yards"": 3205, ""pass_tds"": 25, ""interceptions"": 5, ""completion_pct"": 67.9, ""qbr"": 89.3}",86.0
+883,267,2023,17,"{""pass_yards"": 3785, ""pass_tds"": 30, ""interceptions"": 10, ""completion_pct"": 60.8, ""qbr"": 59.9}",49.1
+884,267,2024,13,"{""pass_yards"": 2994, ""pass_tds"": 24, ""interceptions"": 8, ""completion_pct"": 63.5, ""qbr"": 56.1}",52.4
+885,267,2025,15,"{""pass_yards"": 3050, ""pass_tds"": 24, ""interceptions"": 7, ""completion_pct"": 64.0, ""qbr"": 55.9}",52.7
+886,267,2026,15,"{""pass_yards"": 3391, ""pass_tds"": 22, ""interceptions"": 8, ""completion_pct"": 61.4, ""qbr"": 67.4}",50.8
+887,268,2023,15,"{""pass_yards"": 2947, ""pass_tds"": 20, ""interceptions"": 7, ""completion_pct"": 62.3, ""qbr"": 63.2}",40.7
+888,268,2024,14,"{""pass_yards"": 2452, ""pass_tds"": 21, ""interceptions"": 8, ""completion_pct"": 60.8, ""qbr"": 59.2}",41.4
+889,268,2025,13,"{""pass_yards"": 2279, ""pass_tds"": 15, ""interceptions"": 10, ""completion_pct"": 61.1, ""qbr"": 61.6}",42.8
+890,268,2026,17,"{""pass_yards"": 3112, ""pass_tds"": 24, ""interceptions"": 10, ""completion_pct"": 67.4, ""qbr"": 62.9}",44.0
+891,269,2023,14,"{""rush_yards"": 743, ""rush_tds"": 5, ""yards_per_carry"": 4.8, ""receptions"": 20}",60.7
+892,269,2024,17,"{""rush_yards"": 814, ""rush_tds"": 4, ""yards_per_carry"": 3.8, ""receptions"": 28}",48.3
+893,269,2025,15,"{""rush_yards"": 408, ""rush_tds"": 6, ""yards_per_carry"": 4.0, ""receptions"": 23}",38.9
+894,269,2026,14,"{""rush_yards"": 335, ""rush_tds"": 2, ""yards_per_carry"": 3.6, ""receptions"": 15}",21.8
+895,270,2023,17,"{""rush_yards"": 1188, ""rush_tds"": 8, ""yards_per_carry"": 4.6, ""receptions"": 32}",57.4
+896,270,2024,14,"{""rush_yards"": 835, ""rush_tds"": 6, ""yards_per_carry"": 4.3, ""receptions"": 13}",60.9
+897,270,2025,15,"{""rush_yards"": 882, ""rush_tds"": 9, ""yards_per_carry"": 4.5, ""receptions"": 41}",57.4
+898,270,2026,17,"{""rush_yards"": 1103, ""rush_tds"": 7, ""yards_per_carry"": 4.8, ""receptions"": 26}",59.5
+899,271,2023,17,"{""rush_yards"": 918, ""rush_tds"": 7, ""yards_per_carry"": 4.1, ""receptions"": 29}",65.9
+900,271,2024,13,"{""rush_yards"": 789, ""rush_tds"": 6, ""yards_per_carry"": 4.0, ""receptions"": 23}",58.8
+901,271,2025,14,"{""rush_yards"": 682, ""rush_tds"": 7, ""yards_per_carry"": 4.5, ""receptions"": 23}",48.3
+902,271,2026,15,"{""rush_yards"": 693, ""rush_tds"": 3, ""yards_per_carry"": 3.7, ""receptions"": 18}",40.1
+903,272,2024,14,"{""rush_yards"": 458, ""rush_tds"": 4, ""yards_per_carry"": 3.6, ""receptions"": 28}",32.5
+904,272,2025,13,"{""rush_yards"": 486, ""rush_tds"": 4, ""yards_per_carry"": 4.2, ""receptions"": 14}",33.5
+905,272,2026,15,"{""rush_yards"": 752, ""rush_tds"": 6, ""yards_per_carry"": 3.9, ""receptions"": 18}",33.6
+906,273,2023,17,"{""receptions"": 64, ""rec_yards"": 1110, ""rec_tds"": 8, ""yards_per_reception"": 11.2}",75.9
+907,273,2024,14,"{""receptions"": 65, ""rec_yards"": 983, ""rec_tds"": 8, ""yards_per_reception"": 13.7}",75.7
+908,273,2025,16,"{""receptions"": 91, ""rec_yards"": 1132, ""rec_tds"": 10, ""yards_per_reception"": 14.4}",72.8
+909,273,2026,17,"{""receptions"": 75, ""rec_yards"": 1364, ""rec_tds"": 7, ""yards_per_reception"": 14.7}",75.7
+910,274,2023,15,"{""receptions"": 61, ""rec_yards"": 841, ""rec_tds"": 7, ""yards_per_reception"": 12.2}",59.2
+911,274,2024,17,"{""receptions"": 43, ""rec_yards"": 1021, ""rec_tds"": 6, ""yards_per_reception"": 11.7}",60.7
+912,274,2025,17,"{""receptions"": 77, ""rec_yards"": 925, ""rec_tds"": 7, ""yards_per_reception"": 13.5}",61.1
+913,274,2026,13,"{""receptions"": 47, ""rec_yards"": 828, ""rec_tds"": 6, ""yards_per_reception"": 11.7}",59.6
+914,275,2025,17,"{""receptions"": 45, ""rec_yards"": 905, ""rec_tds"": 6, ""yards_per_reception"": 11.9}",50.9
+915,275,2026,16,"{""receptions"": 59, ""rec_yards"": 866, ""rec_tds"": 6, ""yards_per_reception"": 11.2}",53.7
+916,276,2024,16,"{""receptions"": 41, ""rec_yards"": 316, ""rec_tds"": 4, ""yards_per_reception"": 10.9}",33.0
+917,276,2025,14,"{""receptions"": 29, ""rec_yards"": 391, ""rec_tds"": 3, ""yards_per_reception"": 11.0}",33.1
+918,276,2026,15,"{""receptions"": 35, ""rec_yards"": 481, ""rec_tds"": 7, ""yards_per_reception"": 10.2}",32.6
+919,277,2023,17,"{""receptions"": 88, ""rec_yards"": 1322, ""rec_tds"": 8, ""yards_per_reception"": 13.3}",80.6
+920,277,2024,17,"{""receptions"": 85, ""rec_yards"": 1464, ""rec_tds"": 9, ""yards_per_reception"": 14.1}",81.5
+921,277,2025,15,"{""receptions"": 64, ""rec_yards"": 1058, ""rec_tds"": 8, ""yards_per_reception"": 13.5}",83.1
+922,277,2026,15,"{""receptions"": 83, ""rec_yards"": 1172, ""rec_tds"": 8, ""yards_per_reception"": 12.7}",86.6
+923,278,2024,16,"{""receptions"": 46, ""rec_yards"": 742, ""rec_tds"": 4, ""yards_per_reception"": 11.3}",41.7
+924,278,2025,14,"{""receptions"": 44, ""rec_yards"": 606, ""rec_tds"": 5, ""yards_per_reception"": 10.9}",43.1
+925,278,2026,13,"{""receptions"": 35, ""rec_yards"": 487, ""rec_tds"": 3, ""yards_per_reception"": 12.6}",41.4
+926,279,2023,17,"{""receptions"": 51, ""rec_yards"": 546, ""rec_tds"": 4}",66.3
+927,279,2024,17,"{""receptions"": 54, ""rec_yards"": 477, ""rec_tds"": 4}",68.2
+928,279,2025,13,"{""receptions"": 38, ""rec_yards"": 392, ""rec_tds"": 4}",67.6
+929,279,2026,12,"{""receptions"": 32, ""rec_yards"": 390, ""rec_tds"": 4}",71.8
+930,280,2023,14,"{""receptions"": 37, ""rec_yards"": 246, ""rec_tds"": 2}",48.5
+931,280,2024,17,"{""receptions"": 50, ""rec_yards"": 422, ""rec_tds"": 5}",48.5
+932,280,2025,17,"{""receptions"": 30, ""rec_yards"": 466, ""rec_tds"": 1}",48.2
+933,280,2026,16,"{""receptions"": 26, ""rec_yards"": 445, ""rec_tds"": 4}",50.0
+934,281,2023,17,"{""receptions"": 27, ""rec_yards"": 504, ""rec_tds"": 2}",40.9
+935,281,2024,17,"{""receptions"": 42, ""rec_yards"": 328, ""rec_tds"": 3}",42.1
+936,281,2025,14,"{""receptions"": 31, ""rec_yards"": 462, ""rec_tds"": 3}",43.0
+937,281,2026,16,"{""receptions"": 21, ""rec_yards"": 399, ""rec_tds"": 2}",41.9
+938,282,2023,12,"{""pressures_allowed"": 19, ""sacks_allowed"": 2, ""run_block_win_rate"": 77.1}",68.9
+939,282,2024,17,"{""pressures_allowed"": 34, ""sacks_allowed"": 3, ""run_block_win_rate"": 71.4}",68.3
+940,282,2025,13,"{""pressures_allowed"": 21, ""sacks_allowed"": 3, ""run_block_win_rate"": 70.4}",64.6
+941,282,2026,15,"{""pressures_allowed"": 24, ""sacks_allowed"": 3, ""run_block_win_rate"": 68.5}",60.4
+942,283,2025,13,"{""pressures_allowed"": 30, ""sacks_allowed"": 4, ""run_block_win_rate"": 66.9}",44.7
+943,283,2026,15,"{""pressures_allowed"": 22, ""sacks_allowed"": 4, ""run_block_win_rate"": 63.8}",45.9
+944,284,2023,13,"{""pressures_allowed"": 34, ""sacks_allowed"": 5, ""run_block_win_rate"": 67.2}",18.5
+945,284,2024,17,"{""pressures_allowed"": 39, ""sacks_allowed"": 9, ""run_block_win_rate"": 64.4}",15.6
+946,284,2025,14,"{""pressures_allowed"": 29, ""sacks_allowed"": 5, ""run_block_win_rate"": 60.8}",14.8
+947,284,2026,15,"{""pressures_allowed"": 39, ""sacks_allowed"": 4, ""run_block_win_rate"": 62.1}",12.5
+948,285,2025,14,"{""pressures_allowed"": 17, ""sacks_allowed"": 4, ""run_block_win_rate"": 68.2}",58.9
+949,285,2026,14,"{""pressures_allowed"": 27, ""sacks_allowed"": 4, ""run_block_win_rate"": 70.4}",60.1
+950,286,2023,13,"{""pressures_allowed"": 22, ""sacks_allowed"": 3, ""run_block_win_rate"": 64.3}",47.1
+951,286,2024,12,"{""pressures_allowed"": 20, ""sacks_allowed"": 3, ""run_block_win_rate"": 65.3}",51.0
+952,286,2025,14,"{""pressures_allowed"": 29, ""sacks_allowed"": 4, ""run_block_win_rate"": 70.0}",52.1
+953,286,2026,12,"{""pressures_allowed"": 20, ""sacks_allowed"": 2, ""run_block_win_rate"": 67.9}",51.6
+954,287,2023,12,"{""pressures_allowed"": 19, ""sacks_allowed"": 6, ""run_block_win_rate"": 65.1}",40.8
+955,287,2024,14,"{""pressures_allowed"": 15, ""sacks_allowed"": 5, ""run_block_win_rate"": 68.6}",43.1
+956,287,2025,14,"{""pressures_allowed"": 30, ""sacks_allowed"": 3, ""run_block_win_rate"": 62.4}",45.0
+957,287,2026,13,"{""pressures_allowed"": 23, ""sacks_allowed"": 3, ""run_block_win_rate"": 67.2}",45.9
+958,288,2023,17,"{""pressures_allowed"": 38, ""sacks_allowed"": 6, ""run_block_win_rate"": 63.8}",43.5
+959,288,2024,17,"{""pressures_allowed"": 32, ""sacks_allowed"": 4, ""run_block_win_rate"": 69.7}",43.3
+960,288,2025,14,"{""pressures_allowed"": 29, ""sacks_allowed"": 3, ""run_block_win_rate"": 65.1}",43.5
+961,288,2026,15,"{""pressures_allowed"": 35, ""sacks_allowed"": 6, ""run_block_win_rate"": 64.7}",35.4
+962,289,2023,15,"{""pressures_allowed"": 38, ""sacks_allowed"": 5, ""run_block_win_rate"": 61.3}",24.6
+963,289,2024,14,"{""pressures_allowed"": 34, ""sacks_allowed"": 6, ""run_block_win_rate"": 63.5}",24.7
+964,289,2025,16,"{""pressures_allowed"": 32, ""sacks_allowed"": 5, ""run_block_win_rate"": 64.9}",25.8
+965,289,2026,13,"{""pressures_allowed"": 29, ""sacks_allowed"": 3, ""run_block_win_rate"": 59.6}",26.8
+966,290,2025,17,"{""pressures_allowed"": 33, ""sacks_allowed"": 6, ""run_block_win_rate"": 60.0}",35.7
+967,290,2026,12,"{""pressures_allowed"": 17, ""sacks_allowed"": 3, ""run_block_win_rate"": 68.7}",36.4
+968,291,2023,14,"{""tackles"": 45, ""sacks"": 6.0, ""tackles_for_loss"": 6.8}",73.1
+969,291,2024,13,"{""tackles"": 38, ""sacks"": 8.3, ""tackles_for_loss"": 8.1}",76.1
+970,291,2025,15,"{""tackles"": 53, ""sacks"": 7.0, ""tackles_for_loss"": 12.3}",76.7
+971,291,2026,16,"{""tackles"": 43, ""sacks"": 3.8, ""tackles_for_loss"": 11.6}",78.9
+972,292,2023,14,"{""tackles"": 34, ""sacks"": 3.6, ""tackles_for_loss"": 11.8}",57.2
+973,292,2024,16,"{""tackles"": 61, ""sacks"": 6.0, ""tackles_for_loss"": 6.2}",57.3
+974,292,2025,13,"{""tackles"": 34, ""sacks"": 5.2, ""tackles_for_loss"": 7.7}",56.5
+975,292,2026,17,"{""tackles"": 49, ""sacks"": 5.5, ""tackles_for_loss"": 10.5}",60.3
+976,293,2024,16,"{""tackles"": 37, ""sacks"": 4.0, ""tackles_for_loss"": 7.4}",50.5
+977,293,2025,12,"{""tackles"": 28, ""sacks"": 5.5, ""tackles_for_loss"": 10.8}",53.0
+978,293,2026,9,"{""tackles"": 25, ""sacks"": 4.5, ""tackles_for_loss"": 9.2}",53.1
+979,294,2023,17,"{""tackles"": 46, ""sacks"": 2.6, ""tackles_for_loss"": 10.2}",48.6
+980,294,2024,17,"{""tackles"": 37, ""sacks"": 3.4, ""tackles_for_loss"": 11.9}",48.4
+981,294,2025,17,"{""tackles"": 42, ""sacks"": 4.3, ""tackles_for_loss"": 7.7}",45.9
+982,294,2026,15,"{""tackles"": 30, ""sacks"": 4.1, ""tackles_for_loss"": 9.3}",45.2
+983,295,2024,15,"{""tackles"": 34, ""sacks"": 6.2, ""tackles_for_loss"": 6.6}",43.8
+984,295,2025,14,"{""tackles"": 40, ""sacks"": 5.8, ""tackles_for_loss"": 7.2}",49.0
+985,295,2026,17,"{""tackles"": 40, ""sacks"": 4.6, ""tackles_for_loss"": 8.4}",46.6
+986,296,2025,14,"{""tackles"": 37, ""sacks"": 4.4, ""tackles_for_loss"": 10.9}",43.6
+987,296,2026,14,"{""tackles"": 34, ""sacks"": 4.0, ""tackles_for_loss"": 9.1}",41.5
+988,297,2025,8,"{""sacks"": 8.9, ""pressures"": 23, ""tackles"": 18}",82.1
+989,297,2026,14,"{""sacks"": 9.8, ""pressures"": 39, ""tackles"": 33}",83.2
+990,298,2023,17,"{""sacks"": 10.5, ""pressures"": 35, ""tackles"": 36}",49.4
+991,298,2024,14,"{""sacks"": 7.4, ""pressures"": 22, ""tackles"": 24}",47.6
+992,298,2025,14,"{""sacks"": 6.3, ""pressures"": 27, ""tackles"": 27}",49.0
+993,298,2026,11,"{""sacks"": 6.0, ""pressures"": 16, ""tackles"": 20}",47.9
+994,299,2025,17,"{""sacks"": 6.8, ""pressures"": 39, ""tackles"": 28}",50.0
+995,299,2026,10,"{""sacks"": 7.2, ""pressures"": 21, ""tackles"": 17}",54.0
+996,300,2023,12,"{""sacks"": 8.1, ""pressures"": 26, ""tackles"": 18}",36.7
+997,300,2024,12,"{""sacks"": 6.5, ""pressures"": 23, ""tackles"": 12}",39.1
+998,300,2025,17,"{""sacks"": 6.0, ""pressures"": 39, ""tackles"": 30}",38.6
+999,300,2026,14,"{""sacks"": 6.2, ""pressures"": 20, ""tackles"": 18}",43.2
+1000,301,2023,10,"{""tackles"": 54, ""sacks"": 1.3, ""interceptions"": 2, ""pass_deflections"": 7}",69.8
+1001,301,2024,12,"{""tackles"": 54, ""sacks"": 2.8, ""interceptions"": 2, ""pass_deflections"": 3}",70.1
+1002,301,2025,16,"{""tackles"": 81, ""sacks"": 3.8, ""interceptions"": 2, ""pass_deflections"": 5}",68.3
+1003,301,2026,15,"{""tackles"": 70, ""sacks"": 2.9, ""interceptions"": 2, ""pass_deflections"": 8}",72.3
+1004,302,2023,17,"{""tackles"": 65, ""sacks"": 2.6, ""interceptions"": 2, ""pass_deflections"": 5}",53.9
+1005,302,2024,15,"{""tackles"": 65, ""sacks"": 1.8, ""interceptions"": 3, ""pass_deflections"": 5}",56.1
+1006,302,2025,14,"{""tackles"": 61, ""sacks"": 2.4, ""interceptions"": 1, ""pass_deflections"": 5}",55.6
+1007,302,2026,17,"{""tackles"": 66, ""sacks"": 2.3, ""interceptions"": 1, ""pass_deflections"": 7}",55.8
+1008,303,2024,12,"{""tackles"": 56, ""sacks"": 2.7, ""interceptions"": 2, ""pass_deflections"": 5}",52.0
+1009,303,2025,13,"{""tackles"": 63, ""sacks"": 2.2, ""interceptions"": 0, ""pass_deflections"": 6}",53.0
+1010,303,2026,16,"{""tackles"": 85, ""sacks"": 2.7, ""interceptions"": 2, ""pass_deflections"": 5}",58.0
+1011,304,2023,16,"{""tackles"": 77, ""sacks"": 3.6, ""interceptions"": 1, ""pass_deflections"": 3}",56.8
+1012,304,2024,16,"{""tackles"": 70, ""sacks"": 2.7, ""interceptions"": 0, ""pass_deflections"": 5}",54.8
+1013,304,2025,17,"{""tackles"": 88, ""sacks"": 3.2, ""interceptions"": 2, ""pass_deflections"": 3}",57.8
+1014,304,2026,16,"{""tackles"": 85, ""sacks"": 4.5, ""interceptions"": 1, ""pass_deflections"": 5}",56.7
+1015,305,2023,15,"{""tackles"": 59, ""sacks"": 1.7, ""interceptions"": 2, ""pass_deflections"": 4}",46.2
+1016,305,2024,15,"{""tackles"": 61, ""sacks"": 1.9, ""interceptions"": 1, ""pass_deflections"": 5}",44.8
+1017,305,2025,16,"{""tackles"": 58, ""sacks"": 3.0, ""interceptions"": 1, ""pass_deflections"": 5}",46.3
+1018,305,2026,17,"{""tackles"": 59, ""sacks"": 1.2, ""interceptions"": 1, ""pass_deflections"": 3}",44.8
+1019,306,2024,12,"{""pass_deflections"": 15, ""interceptions"": 3, ""tackles"": 42, ""targets_allowed_comp_pct"": 54.7}",69.7
+1020,306,2025,17,"{""pass_deflections"": 12, ""interceptions"": 3, ""tackles"": 52, ""targets_allowed_comp_pct"": 57.8}",67.5
+1021,306,2026,13,"{""pass_deflections"": 7, ""interceptions"": 4, ""tackles"": 36, ""targets_allowed_comp_pct"": 55.4}",68.2
+1022,307,2023,17,"{""pass_deflections"": 7, ""interceptions"": 1, ""tackles"": 35, ""targets_allowed_comp_pct"": 56.8}",42.1
+1023,307,2024,13,"{""pass_deflections"": 5, ""interceptions"": 4, ""tackles"": 26, ""targets_allowed_comp_pct"": 56.5}",44.1
+1024,307,2025,13,"{""pass_deflections"": 12, ""interceptions"": 2, ""tackles"": 26, ""targets_allowed_comp_pct"": 62.4}",44.3
+1025,307,2026,17,"{""pass_deflections"": 9, ""interceptions"": 3, ""tackles"": 42, ""targets_allowed_comp_pct"": 61.8}",43.7
+1026,308,2024,15,"{""pass_deflections"": 12, ""interceptions"": 2, ""tackles"": 28, ""targets_allowed_comp_pct"": 58.6}",55.4
+1027,308,2025,16,"{""pass_deflections"": 11, ""interceptions"": 1, ""tackles"": 31, ""targets_allowed_comp_pct"": 65.0}",54.3
+1028,308,2026,17,"{""pass_deflections"": 9, ""interceptions"": 3, ""tackles"": 47, ""targets_allowed_comp_pct"": 56.1}",59.4
+1029,309,2023,16,"{""pass_deflections"": 5, ""interceptions"": 2, ""tackles"": 31, ""targets_allowed_comp_pct"": 60.8}",33.7
+1030,309,2024,15,"{""pass_deflections"": 7, ""interceptions"": 1, ""tackles"": 27, ""targets_allowed_comp_pct"": 63.4}",27.7
+1031,309,2025,14,"{""pass_deflections"": 13, ""interceptions"": 0, ""tackles"": 21, ""targets_allowed_comp_pct"": 64.2}",24.6
+1032,309,2026,12,"{""pass_deflections"": 6, ""interceptions"": 1, ""tackles"": 20, ""targets_allowed_comp_pct"": 70.7}",17.0
+1033,310,2025,11,"{""pass_deflections"": 7, ""interceptions"": 0, ""tackles"": 17, ""targets_allowed_comp_pct"": 68.1}",27.6
+1034,310,2026,17,"{""pass_deflections"": 11, ""interceptions"": 1, ""tackles"": 40, ""targets_allowed_comp_pct"": 60.2}",28.4
+1035,311,2024,16,"{""pass_deflections"": 12, ""interceptions"": 3, ""tackles"": 43, ""targets_allowed_comp_pct"": 54.8}",51.3
+1036,311,2025,12,"{""pass_deflections"": 12, ""interceptions"": 4, ""tackles"": 27, ""targets_allowed_comp_pct"": 59.9}",53.6
+1037,311,2026,10,"{""pass_deflections"": 10, ""interceptions"": 3, ""tackles"": 14, ""targets_allowed_comp_pct"": 56.4}",55.0
+1038,312,2023,17,"{""tackles"": 94, ""interceptions"": 4, ""pass_deflections"": 9}",85.2
+1039,312,2024,17,"{""tackles"": 87, ""interceptions"": 4, ""pass_deflections"": 9}",88.6
+1040,312,2025,13,"{""tackles"": 68, ""interceptions"": 5, ""pass_deflections"": 12}",90.1
+1041,312,2026,12,"{""tackles"": 59, ""interceptions"": 5, ""pass_deflections"": 8}",85.6
+1042,313,2023,16,"{""tackles"": 57, ""interceptions"": 1, ""pass_deflections"": 8}",50.3
+1043,313,2024,17,"{""tackles"": 58, ""interceptions"": 1, ""pass_deflections"": 5}",44.8
+1044,313,2025,14,"{""tackles"": 47, ""interceptions"": 3, ""pass_deflections"": 8}",45.7
+1045,313,2026,12,"{""tackles"": 48, ""interceptions"": 2, ""pass_deflections"": 4}",47.7
+1046,314,2023,16,"{""tackles"": 43, ""interceptions"": 1, ""pass_deflections"": 7}",41.0
+1047,314,2024,17,"{""tackles"": 48, ""interceptions"": 1, ""pass_deflections"": 7}",35.1
+1048,314,2025,17,"{""tackles"": 61, ""interceptions"": 2, ""pass_deflections"": 4}",32.6
+1049,314,2026,15,"{""tackles"": 33, ""interceptions"": 1, ""pass_deflections"": 6}",30.9
+1050,315,2023,15,"{""tackles"": 55, ""interceptions"": 2, ""pass_deflections"": 8}",55.8
+1051,315,2024,16,"{""tackles"": 56, ""interceptions"": 2, ""pass_deflections"": 8}",52.0
+1052,315,2025,13,"{""tackles"": 44, ""interceptions"": 1, ""pass_deflections"": 6}",47.2
+1053,315,2026,14,"{""tackles"": 56, ""interceptions"": 1, ""pass_deflections"": 7}",46.2
+1054,316,2023,16,"{""field_goal_pct"": 78.4, ""punt_avg"": 41.5, ""kicking_rating"": 70.7}",56.6
+1055,316,2024,17,"{""field_goal_pct"": 83.1, ""punt_avg"": 40.2, ""kicking_rating"": 73.7}",59.0
+1056,316,2025,15,"{""field_goal_pct"": 79.2, ""punt_avg"": 45.4, ""kicking_rating"": 68.4}",60.3
+1057,316,2026,15,"{""field_goal_pct"": 85.0, ""punt_avg"": 45.4, ""kicking_rating"": 75.5}",59.7
+1058,317,2024,16,"{""field_goal_pct"": 78.0, ""punt_avg"": 43.6, ""kicking_rating"": 70.0}",62.4
+1059,317,2025,14,"{""field_goal_pct"": 80.2, ""punt_avg"": 43.1, ""kicking_rating"": 70.3}",63.6
+1060,317,2026,15,"{""field_goal_pct"": 83.4, ""punt_avg"": 43.9, ""kicking_rating"": 70.6}",61.0
+1061,318,2023,13,"{""field_goal_pct"": 86.8, ""punt_avg"": 43.8, ""kicking_rating"": 68.6}",55.9
+1062,318,2024,12,"{""field_goal_pct"": 79.8, ""punt_avg"": 42.6, ""kicking_rating"": 72.6}",55.9
+1063,318,2025,16,"{""field_goal_pct"": 82.3, ""punt_avg"": 42.3, ""kicking_rating"": 70.1}",56.3
+1064,318,2026,16,"{""field_goal_pct"": 83.6, ""punt_avg"": 42.9, ""kicking_rating"": 67.1}",56.3
+1065,319,2023,12,"{""pass_yards"": 3135, ""pass_tds"": 23, ""interceptions"": 4, ""completion_pct"": 66.7, ""qbr"": 72.8}",75.6
+1066,319,2024,15,"{""pass_yards"": 3695, ""pass_tds"": 30, ""interceptions"": 5, ""completion_pct"": 67.6, ""qbr"": 77.6}",72.6
+1067,319,2025,16,"{""pass_yards"": 3927, ""pass_tds"": 31, ""interceptions"": 7, ""completion_pct"": 68.0, ""qbr"": 83.6}",74.5
+1068,319,2026,14,"{""pass_yards"": 3610, ""pass_tds"": 29, ""interceptions"": 7, ""completion_pct"": 73.1, ""qbr"": 80.7}",79.3
+1069,320,2023,17,"{""pass_yards"": 3597, ""pass_tds"": 21, ""interceptions"": 11, ""completion_pct"": 61.5, ""qbr"": 62.5}",45.4
+1070,320,2024,17,"{""pass_yards"": 3308, ""pass_tds"": 25, ""interceptions"": 11, ""completion_pct"": 61.2, ""qbr"": 60.3}",46.2
+1071,320,2025,14,"{""pass_yards"": 2740, ""pass_tds"": 23, ""interceptions"": 7, ""completion_pct"": 64.3, ""qbr"": 62.7}",45.5
+1072,320,2026,16,"{""pass_yards"": 2926, ""pass_tds"": 25, ""interceptions"": 8, ""completion_pct"": 63.3, ""qbr"": 55.2}",48.7
+1073,321,2023,16,"{""pass_yards"": 3739, ""pass_tds"": 26, ""interceptions"": 4, ""completion_pct"": 66.6, ""qbr"": 66.0}",62.3
+1074,321,2024,15,"{""pass_yards"": 3427, ""pass_tds"": 23, ""interceptions"": 9, ""completion_pct"": 63.0, ""qbr"": 80.6}",65.8
+1075,321,2025,17,"{""pass_yards"": 4168, ""pass_tds"": 29, ""interceptions"": 11, ""completion_pct"": 65.3, ""qbr"": 62.1}",65.7
+1076,321,2026,17,"{""pass_yards"": 3861, ""pass_tds"": 26, ""interceptions"": 7, ""completion_pct"": 62.0, ""qbr"": 75.0}",61.8
+1077,322,2023,13,"{""rush_yards"": 442, ""rush_tds"": 4, ""yards_per_carry"": 4.9, ""receptions"": 39}",59.8
+1078,322,2024,13,"{""rush_yards"": 690, ""rush_tds"": 8, ""yards_per_carry"": 4.3, ""receptions"": 28}",60.6
+1079,322,2025,14,"{""rush_yards"": 724, ""rush_tds"": 8, ""yards_per_carry"": 4.1, ""receptions"": 32}",60.9
+1080,322,2026,15,"{""rush_yards"": 1036, ""rush_tds"": 7, ""yards_per_carry"": 4.7, ""receptions"": 19}",61.6
+1081,323,2025,16,"{""rush_yards"": 824, ""rush_tds"": 9, ""yards_per_carry"": 4.4, ""receptions"": 40}",51.5
+1082,323,2026,13,"{""rush_yards"": 631, ""rush_tds"": 5, ""yards_per_carry"": 4.4, ""receptions"": 22}",52.0
+1083,324,2023,17,"{""rush_yards"": 954, ""rush_tds"": 4, ""yards_per_carry"": 4.7, ""receptions"": 34}",61.0
+1084,324,2024,17,"{""rush_yards"": 833, ""rush_tds"": 6, ""yards_per_carry"": 4.6, ""receptions"": 33}",62.2
+1085,324,2025,15,"{""rush_yards"": 982, ""rush_tds"": 8, ""yards_per_carry"": 4.5, ""receptions"": 29}",62.1
+1086,324,2026,17,"{""rush_yards"": 960, ""rush_tds"": 8, ""yards_per_carry"": 4.5, ""receptions"": 37}",65.1
+1087,325,2025,17,"{""rush_yards"": 645, ""rush_tds"": 7, ""yards_per_carry"": 4.2, ""receptions"": 22}",50.8
+1088,325,2026,17,"{""rush_yards"": 862, ""rush_tds"": 7, ""yards_per_carry"": 4.4, ""receptions"": 42}",50.8
+1089,326,2023,17,"{""receptions"": 80, ""rec_yards"": 1048, ""rec_tds"": 8, ""yards_per_reception"": 13.4}",83.1
+1090,326,2024,12,"{""receptions"": 59, ""rec_yards"": 948, ""rec_tds"": 9, ""yards_per_reception"": 13.3}",82.7
+1091,326,2025,15,"{""receptions"": 83, ""rec_yards"": 1160, ""rec_tds"": 8, ""yards_per_reception"": 14.5}",88.2
+1092,326,2026,15,"{""receptions"": 64, ""rec_yards"": 1149, ""rec_tds"": 11, ""yards_per_reception"": 13.0}",87.4
+1093,327,2023,11,"{""receptions"": 46, ""rec_yards"": 828, ""rec_tds"": 7, ""yards_per_reception"": 13.5}",62.7
+1094,327,2024,14,"{""receptions"": 66, ""rec_yards"": 1060, ""rec_tds"": 8, ""yards_per_reception"": 13.7}",64.5
+1095,327,2025,15,"{""receptions"": 56, ""rec_yards"": 691, ""rec_tds"": 5, ""yards_per_reception"": 13.0}",65.2
+1096,327,2026,12,"{""receptions"": 50, ""rec_yards"": 682, ""rec_tds"": 5, ""yards_per_reception"": 12.6}",66.2
+1097,328,2025,14,"{""receptions"": 35, ""rec_yards"": 596, ""rec_tds"": 4, ""yards_per_reception"": 13.2}",43.1
+1098,328,2026,15,"{""receptions"": 68, ""rec_yards"": 623, ""rec_tds"": 5, ""yards_per_reception"": 12.3}",45.5
+1099,329,2023,17,"{""receptions"": 65, ""rec_yards"": 998, ""rec_tds"": 4, ""yards_per_reception"": 12.1}",56.6
+1100,329,2024,17,"{""receptions"": 52, ""rec_yards"": 766, ""rec_tds"": 8, ""yards_per_reception"": 12.3}",55.4
+1101,329,2025,15,"{""receptions"": 52, ""rec_yards"": 657, ""rec_tds"": 6, ""yards_per_reception"": 13.3}",47.3
+1102,329,2026,14,"{""receptions"": 51, ""rec_yards"": 588, ""rec_tds"": 4, ""yards_per_reception"": 12.7}",45.9
+1103,330,2023,16,"{""receptions"": 25, ""rec_yards"": 458, ""rec_tds"": 2, ""yards_per_reception"": 11.6}",34.0
+1104,330,2024,15,"{""receptions"": 54, ""rec_yards"": 767, ""rec_tds"": 1, ""yards_per_reception"": 11.4}",33.6
+1105,330,2025,12,"{""receptions"": 29, ""rec_yards"": 544, ""rec_tds"": 4, ""yards_per_reception"": 10.2}",33.6
+1106,330,2026,10,"{""receptions"": 19, ""rec_yards"": 250, ""rec_tds"": 3, ""yards_per_reception"": 10.6}",29.2
+1107,331,2023,13,"{""receptions"": 60, ""rec_yards"": 493, ""rec_tds"": 5, ""yards_per_reception"": 11.2}",56.6
+1108,331,2024,14,"{""receptions"": 46, ""rec_yards"": 658, ""rec_tds"": 5, ""yards_per_reception"": 11.9}",53.7
+1109,331,2025,7,"{""receptions"": 24, ""rec_yards"": 340, ""rec_tds"": 6, ""yards_per_reception"": 13.4}",51.2
+1110,331,2026,17,"{""receptions"": 45, ""rec_yards"": 892, ""rec_tds"": 4, ""yards_per_reception"": 10.7}",47.5
+1111,332,2023,15,"{""receptions"": 55, ""rec_yards"": 601, ""rec_tds"": 5}",86.9
+1112,332,2024,17,"{""receptions"": 53, ""rec_yards"": 484, ""rec_tds"": 6}",86.7
+1113,332,2025,15,"{""receptions"": 56, ""rec_yards"": 558, ""rec_tds"": 5}",88.7
+1114,332,2026,17,"{""receptions"": 60, ""rec_yards"": 564, ""rec_tds"": 5}",90.7
+1115,333,2023,15,"{""receptions"": 34, ""rec_yards"": 457, ""rec_tds"": 3}",56.4
+1116,333,2024,17,"{""receptions"": 42, ""rec_yards"": 625, ""rec_tds"": 5}",57.4
+1117,333,2025,15,"{""receptions"": 17, ""rec_yards"": 396, ""rec_tds"": 2}",59.0
+1118,333,2026,15,"{""receptions"": 43, ""rec_yards"": 554, ""rec_tds"": 4}",63.2
+1119,334,2025,14,"{""receptions"": 30, ""rec_yards"": 314, ""rec_tds"": 4}",51.2
+1120,334,2026,17,"{""receptions"": 36, ""rec_yards"": 553, ""rec_tds"": 2}",49.1
+1121,335,2023,14,"{""pressures_allowed"": 16, ""sacks_allowed"": 1, ""run_block_win_rate"": 72.8}",79.9
+1122,335,2024,15,"{""pressures_allowed"": 16, ""sacks_allowed"": 4, ""run_block_win_rate"": 72.2}",77.9
+1123,335,2025,17,"{""pressures_allowed"": 24, ""sacks_allowed"": 2, ""run_block_win_rate"": 79.9}",72.7
+1124,335,2026,14,"{""pressures_allowed"": 24, ""sacks_allowed"": 4, ""run_block_win_rate"": 75.9}",66.8
+1125,336,2023,13,"{""pressures_allowed"": 24, ""sacks_allowed"": 5, ""run_block_win_rate"": 67.7}",58.2
+1126,336,2024,16,"{""pressures_allowed"": 26, ""sacks_allowed"": 3, ""run_block_win_rate"": 65.7}",57.3
+1127,336,2025,10,"{""pressures_allowed"": 20, ""sacks_allowed"": 3, ""run_block_win_rate"": 69.8}",56.3
+1128,336,2026,11,"{""pressures_allowed"": 17, ""sacks_allowed"": 4, ""run_block_win_rate"": 68.1}",61.9
+1129,337,2023,13,"{""pressures_allowed"": 25, ""sacks_allowed"": 3, ""run_block_win_rate"": 72.4}",64.7
+1130,337,2024,14,"{""pressures_allowed"": 21, ""sacks_allowed"": 3, ""run_block_win_rate"": 74.3}",65.3
+1131,337,2025,12,"{""pressures_allowed"": 12, ""sacks_allowed"": 1, ""run_block_win_rate"": 73.5}",64.8
+1132,337,2026,16,"{""pressures_allowed"": 24, ""sacks_allowed"": 4, ""run_block_win_rate"": 73.2}",67.6
+1133,338,2023,17,"{""pressures_allowed"": 34, ""sacks_allowed"": 6, ""run_block_win_rate"": 69.6}",43.6
+1134,338,2024,17,"{""pressures_allowed"": 36, ""sacks_allowed"": 5, ""run_block_win_rate"": 66.7}",38.8
+1135,338,2025,15,"{""pressures_allowed"": 29, ""sacks_allowed"": 7, ""run_block_win_rate"": 68.3}",32.0
+1136,338,2026,14,"{""pressures_allowed"": 31, ""sacks_allowed"": 6, ""run_block_win_rate"": 60.6}",31.3
+1137,339,2025,17,"{""pressures_allowed"": 28, ""sacks_allowed"": 4, ""run_block_win_rate"": 70.4}",64.0
+1138,339,2026,13,"{""pressures_allowed"": 20, ""sacks_allowed"": 4, ""run_block_win_rate"": 65.7}",65.1
+1139,340,2025,15,"{""pressures_allowed"": 31, ""sacks_allowed"": 4, ""run_block_win_rate"": 63.1}",23.3
+1140,340,2026,13,"{""pressures_allowed"": 26, ""sacks_allowed"": 6, ""run_block_win_rate"": 65.6}",28.5
+1141,341,2023,17,"{""pressures_allowed"": 31, ""sacks_allowed"": 4, ""run_block_win_rate"": 69.7}",41.2
+1142,341,2024,14,"{""pressures_allowed"": 23, ""sacks_allowed"": 7, ""run_block_win_rate"": 64.2}",39.1
+1143,341,2025,17,"{""pressures_allowed"": 32, ""sacks_allowed"": 5, ""run_block_win_rate"": 67.7}",35.5
+1144,341,2026,11,"{""pressures_allowed"": 25, ""sacks_allowed"": 4, ""run_block_win_rate"": 59.3}",29.8
+1145,342,2023,17,"{""pressures_allowed"": 34, ""sacks_allowed"": 5, ""run_block_win_rate"": 69.0}",33.9
+1146,342,2024,15,"{""pressures_allowed"": 34, ""sacks_allowed"": 4, ""run_block_win_rate"": 65.9}",36.1
+1147,342,2025,17,"{""pressures_allowed"": 39, ""sacks_allowed"": 8, ""run_block_win_rate"": 63.2}",32.9
+1148,342,2026,17,"{""pressures_allowed"": 28, ""sacks_allowed"": 4, ""run_block_win_rate"": 64.8}",35.0
+1149,343,2023,16,"{""pressures_allowed"": 42, ""sacks_allowed"": 6, ""run_block_win_rate"": 61.2}",18.6
+1150,343,2024,15,"{""pressures_allowed"": 30, ""sacks_allowed"": 7, ""run_block_win_rate"": 61.4}",19.5
+1151,343,2025,16,"{""pressures_allowed"": 32, ""sacks_allowed"": 7, ""run_block_win_rate"": 59.6}",17.8
+1152,343,2026,14,"{""pressures_allowed"": 30, ""sacks_allowed"": 7, ""run_block_win_rate"": 55.5}",17.4
+1153,344,2023,9,"{""tackles"": 26, ""sacks"": 7.8, ""tackles_for_loss"": 12.9}",65.5
+1154,344,2024,17,"{""tackles"": 34, ""sacks"": 5.4, ""tackles_for_loss"": 8.3}",63.0
+1155,344,2025,17,"{""tackles"": 50, ""sacks"": 3.6, ""tackles_for_loss"": 10.2}",55.8
+1156,344,2026,11,"{""tackles"": 19, ""sacks"": 6.2, ""tackles_for_loss"": 7.5}",46.3
+1157,345,2023,16,"{""tackles"": 30, ""sacks"": 4.7, ""tackles_for_loss"": 4.4}",40.7
+1158,345,2024,12,"{""tackles"": 21, ""sacks"": 6.0, ""tackles_for_loss"": 6.7}",36.0
+1159,345,2025,11,"{""tackles"": 19, ""sacks"": 4.0, ""tackles_for_loss"": 6.4}",27.1
+1160,345,2026,15,"{""tackles"": 29, ""sacks"": 4.6, ""tackles_for_loss"": 4.2}",21.2
+1161,346,2024,11,"{""tackles"": 35, ""sacks"": 5.5, ""tackles_for_loss"": 8.7}",53.4
+1162,346,2025,15,"{""tackles"": 34, ""sacks"": 7.0, ""tackles_for_loss"": 14.1}",57.0
+1163,346,2026,14,"{""tackles"": 25, ""sacks"": 3.4, ""tackles_for_loss"": 11.8}",55.8
+1164,347,2023,15,"{""tackles"": 55, ""sacks"": 6.9, ""tackles_for_loss"": 12.0}",64.9
+1165,347,2024,16,"{""tackles"": 43, ""sacks"": 6.9, ""tackles_for_loss"": 11.1}",67.6
+1166,347,2025,17,"{""tackles"": 59, ""sacks"": 8.0, ""tackles_for_loss"": 11.4}",71.0
+1167,347,2026,12,"{""tackles"": 41, ""sacks"": 5.0, ""tackles_for_loss"": 8.4}",66.4
+1168,348,2023,13,"{""tackles"": 24, ""sacks"": 4.1, ""tackles_for_loss"": 5.5}",44.5
+1169,348,2024,16,"{""tackles"": 35, ""sacks"": 7.1, ""tackles_for_loss"": 6.0}",44.2
+1170,348,2025,16,"{""tackles"": 42, ""sacks"": 6.1, ""tackles_for_loss"": 8.1}",44.2
+1171,348,2026,14,"{""tackles"": 36, ""sacks"": 5.4, ""tackles_for_loss"": 10.0}",37.3
+1172,349,2023,14,"{""tackles"": 20, ""sacks"": 1.5, ""tackles_for_loss"": 4.3}",18.0
+1173,349,2024,17,"{""tackles"": 26, ""sacks"": 3.0, ""tackles_for_loss"": 3.7}",17.9
+1174,349,2025,11,"{""tackles"": 12, ""sacks"": 1.0, ""tackles_for_loss"": 5.3}",20.8
+1175,349,2026,11,"{""tackles"": 16, ""sacks"": 0.8, ""tackles_for_loss"": 4.4}",21.1
+1176,350,2023,16,"{""sacks"": 13.3, ""pressures"": 42, ""tackles"": 41}",91.3
+1177,350,2024,16,"{""sacks"": 13.9, ""pressures"": 53, ""tackles"": 39}",94.3
+1178,350,2025,13,"{""sacks"": 10.8, ""pressures"": 27, ""tackles"": 33}",92.8
+1179,350,2026,16,"{""sacks"": 9.4, ""pressures"": 46, ""tackles"": 42}",88.5
+1180,351,2024,15,"{""sacks"": 7.7, ""pressures"": 33, ""tackles"": 24}",53.9
+1181,351,2025,16,"{""sacks"": 9.9, ""pressures"": 26, ""tackles"": 32}",59.4
+1182,351,2026,16,"{""sacks"": 7.9, ""pressures"": 31, ""tackles"": 31}",59.2
+1183,352,2025,15,"{""sacks"": 9.9, ""pressures"": 27, ""tackles"": 32}",47.8
+1184,352,2026,17,"{""sacks"": 9.3, ""pressures"": 33, ""tackles"": 38}",50.6
+1185,353,2023,16,"{""sacks"": 8.7, ""pressures"": 44, ""tackles"": 30}",62.2
+1186,353,2024,11,"{""sacks"": 8.2, ""pressures"": 30, ""tackles"": 27}",60.6
+1187,353,2025,13,"{""sacks"": 9.9, ""pressures"": 28, ""tackles"": 25}",64.1
+1188,353,2026,14,"{""sacks"": 6.2, ""pressures"": 27, ""tackles"": 28}",60.9
+1189,354,2023,13,"{""tackles"": 70, ""sacks"": 5.1, ""interceptions"": 2, ""pass_deflections"": 6}",78.5
+1190,354,2024,17,"{""tackles"": 57, ""sacks"": 3.0, ""interceptions"": 2, ""pass_deflections"": 5}",73.6
+1191,354,2025,17,"{""tackles"": 69, ""sacks"": 4.7, ""interceptions"": 1, ""pass_deflections"": 7}",64.2
+1192,354,2026,14,"{""tackles"": 59, ""sacks"": 2.7, ""interceptions"": 2, ""pass_deflections"": 4}",54.7
+1193,355,2023,17,"{""tackles"": 76, ""sacks"": 2.2, ""interceptions"": 1, ""pass_deflections"": 3}",46.7
+1194,355,2024,11,"{""tackles"": 50, ""sacks"": 2.3, ""interceptions"": 1, ""pass_deflections"": 4}",46.2
+1195,355,2025,17,"{""tackles"": 103, ""sacks"": 3.4, ""interceptions"": 1, ""pass_deflections"": 5}",48.0
+1196,355,2026,13,"{""tackles"": 43, ""sacks"": 2.3, ""interceptions"": 2, ""pass_deflections"": 2}",44.1
+1197,356,2023,15,"{""tackles"": 69, ""sacks"": 2.7, ""interceptions"": 1, ""pass_deflections"": 6}",57.5
+1198,356,2024,17,"{""tackles"": 72, ""sacks"": 1.8, ""interceptions"": 1, ""pass_deflections"": 4}",50.5
+1199,356,2025,12,"{""tackles"": 53, ""sacks"": 0.9, ""interceptions"": 2, ""pass_deflections"": 4}",46.3
+1200,356,2026,13,"{""tackles"": 55, ""sacks"": 2.1, ""interceptions"": 1, ""pass_deflections"": 4}",37.4
+1201,357,2023,13,"{""tackles"": 59, ""sacks"": 2.5, ""interceptions"": 1, ""pass_deflections"": 5}",51.4
+1202,357,2024,15,"{""tackles"": 62, ""sacks"": 1.6, ""interceptions"": 2, ""pass_deflections"": 4}",51.0
+1203,357,2025,14,"{""tackles"": 68, ""sacks"": 2.8, ""interceptions"": 1, ""pass_deflections"": 4}",54.4
+1204,357,2026,10,"{""tackles"": 49, ""sacks"": 1.2, ""interceptions"": 1, ""pass_deflections"": 4}",57.6
+1205,358,2024,17,"{""tackles"": 52, ""sacks"": 2.5, ""interceptions"": 1, ""pass_deflections"": 4}",49.3
+1206,358,2025,13,"{""tackles"": 57, ""sacks"": 2.3, ""interceptions"": 1, ""pass_deflections"": 4}",49.6
+1207,358,2026,13,"{""tackles"": 56, ""sacks"": 2.3, ""interceptions"": 1, ""pass_deflections"": 6}",51.4
+1208,359,2023,12,"{""pass_deflections"": 15, ""interceptions"": 3, ""tackles"": 33, ""targets_allowed_comp_pct"": 54.2}",75.1
+1209,359,2024,14,"{""pass_deflections"": 9, ""interceptions"": 2, ""tackles"": 44, ""targets_allowed_comp_pct"": 59.6}",70.8
+1210,359,2025,17,"{""pass_deflections"": 16, ""interceptions"": 3, ""tackles"": 48, ""targets_allowed_comp_pct"": 56.0}",74.2
+1211,359,2026,16,"{""pass_deflections"": 12, ""interceptions"": 4, ""tackles"": 58, ""targets_allowed_comp_pct"": 56.0}",75.1
+1212,360,2024,14,"{""pass_deflections"": 18, ""interceptions"": 1, ""tackles"": 39, ""targets_allowed_comp_pct"": 56.6}",54.0
+1213,360,2025,17,"{""pass_deflections"": 9, ""interceptions"": 2, ""tackles"": 42, ""targets_allowed_comp_pct"": 56.5}",56.1
+1214,360,2026,14,"{""pass_deflections"": 13, ""interceptions"": 2, ""tackles"": 26, ""targets_allowed_comp_pct"": 58.2}",53.3
+1215,361,2025,17,"{""pass_deflections"": 10, ""interceptions"": 3, ""tackles"": 44, ""targets_allowed_comp_pct"": 59.3}",64.7
+1216,361,2026,13,"{""pass_deflections"": 12, ""interceptions"": 3, ""tackles"": 39, ""targets_allowed_comp_pct"": 53.4}",68.3
+1217,362,2025,12,"{""pass_deflections"": 6, ""interceptions"": 2, ""tackles"": 21, ""targets_allowed_comp_pct"": 60.2}",35.0
+1218,362,2026,17,"{""pass_deflections"": 9, ""interceptions"": 2, ""tackles"": 26, ""targets_allowed_comp_pct"": 59.3}",34.3
+1219,363,2023,17,"{""pass_deflections"": 14, ""interceptions"": 4, ""tackles"": 45, ""targets_allowed_comp_pct"": 58.5}",52.1
+1220,363,2024,14,"{""pass_deflections"": 15, ""interceptions"": 3, ""tackles"": 35, ""targets_allowed_comp_pct"": 60.0}",54.6
+1221,363,2025,12,"{""pass_deflections"": 15, ""interceptions"": 2, ""tackles"": 23, ""targets_allowed_comp_pct"": 57.2}",50.2
+1222,363,2026,16,"{""pass_deflections"": 8, ""interceptions"": 3, ""tackles"": 44, ""targets_allowed_comp_pct"": 58.0}",49.6
+1223,364,2023,13,"{""pass_deflections"": 12, ""interceptions"": 4, ""tackles"": 33, ""targets_allowed_comp_pct"": 57.1}",75.4
+1224,364,2024,11,"{""pass_deflections"": 15, ""interceptions"": 2, ""tackles"": 35, ""targets_allowed_comp_pct"": 54.0}",79.1
+1225,364,2025,17,"{""pass_deflections"": 11, ""interceptions"": 2, ""tackles"": 44, ""targets_allowed_comp_pct"": 51.8}",75.2
+1226,364,2026,15,"{""pass_deflections"": 15, ""interceptions"": 3, ""tackles"": 40, ""targets_allowed_comp_pct"": 56.6}",68.2
+1227,365,2023,15,"{""tackles"": 75, ""interceptions"": 3, ""pass_deflections"": 9}",89.6
+1228,365,2024,16,"{""tackles"": 85, ""interceptions"": 4, ""pass_deflections"": 12}",91.7
+1229,365,2025,14,"{""tackles"": 72, ""interceptions"": 3, ""pass_deflections"": 11}",91.0
+1230,365,2026,13,"{""tackles"": 54, ""interceptions"": 4, ""pass_deflections"": 13}",94.5
+1231,366,2025,11,"{""tackles"": 32, ""interceptions"": 1, ""pass_deflections"": 7}",45.7
+1232,366,2026,17,"{""tackles"": 53, ""interceptions"": 1, ""pass_deflections"": 7}",43.7
+1233,367,2025,15,"{""tackles"": 42, ""interceptions"": 2, ""pass_deflections"": 3}",44.7
+1234,367,2026,16,"{""tackles"": 53, ""interceptions"": 3, ""pass_deflections"": 3}",47.1
+1235,368,2023,17,"{""tackles"": 51, ""interceptions"": 3, ""pass_deflections"": 7}",57.5
+1236,368,2024,15,"{""tackles"": 57, ""interceptions"": 3, ""pass_deflections"": 6}",55.8
+1237,368,2025,16,"{""tackles"": 61, ""interceptions"": 2, ""pass_deflections"": 7}",60.2
+1238,368,2026,14,"{""tackles"": 51, ""interceptions"": 1, ""pass_deflections"": 7}",59.7
+1239,369,2023,15,"{""field_goal_pct"": 88.3, ""punt_avg"": 46.3, ""kicking_rating"": 93.1}",93.3
+1240,369,2024,17,"{""field_goal_pct"": 98.6, ""punt_avg"": 46.3, ""kicking_rating"": 91.8}",90.4
+1241,369,2025,16,"{""field_goal_pct"": 91.5, ""punt_avg"": 45.8, ""kicking_rating"": 91.8}",94.6
+1242,369,2026,15,"{""field_goal_pct"": 96.3, ""punt_avg"": 41.5, ""kicking_rating"": 93.0}",96.8
+1243,370,2023,13,"{""field_goal_pct"": 82.0, ""punt_avg"": 42.1, ""kicking_rating"": 66.8}",50.5
+1244,370,2024,16,"{""field_goal_pct"": 83.1, ""punt_avg"": 40.5, ""kicking_rating"": 63.7}",53.8
+1245,370,2025,12,"{""field_goal_pct"": 82.7, ""punt_avg"": 44.7, ""kicking_rating"": 75.9}",54.5
+1246,370,2026,17,"{""field_goal_pct"": 88.1, ""punt_avg"": 38.9, ""kicking_rating"": 68.1}",55.7
+1247,371,2025,13,"{""field_goal_pct"": 82.1, ""punt_avg"": 42.8, ""kicking_rating"": 70.5}",45.8
+1248,371,2026,11,"{""field_goal_pct"": 79.5, ""punt_avg"": 46.2, ""kicking_rating"": 71.8}",47.7
+1249,372,2023,17,"{""pass_yards"": 4135, ""pass_tds"": 29, ""interceptions"": 7, ""completion_pct"": 64.2, ""qbr"": 78.4}",83.5
+1250,372,2024,16,"{""pass_yards"": 4339, ""pass_tds"": 35, ""interceptions"": 11, ""completion_pct"": 67.2, ""qbr"": 82.5}",82.0
+1251,372,2025,17,"{""pass_yards"": 4274, ""pass_tds"": 39, ""interceptions"": 6, ""completion_pct"": 70.9, ""qbr"": 82.2}",80.3
+1252,372,2026,16,"{""pass_yards"": 4011, ""pass_tds"": 32, ""interceptions"": 6, ""completion_pct"": 66.1, ""qbr"": 75.5}",74.2
+1253,373,2023,17,"{""pass_yards"": 3232, ""pass_tds"": 18, ""interceptions"": 11, ""completion_pct"": 62.1, ""qbr"": 52.4}",47.3
+1254,373,2024,17,"{""pass_yards"": 3147, ""pass_tds"": 32, ""interceptions"": 8, ""completion_pct"": 63.5, ""qbr"": 55.6}",48.6
+1255,373,2025,15,"{""pass_yards"": 2748, ""pass_tds"": 29, ""interceptions"": 8, ""completion_pct"": 62.4, ""qbr"": 67.1}",52.2
+1256,373,2026,17,"{""pass_yards"": 3211, ""pass_tds"": 26, ""interceptions"": 6, ""completion_pct"": 65.4, ""qbr"": 54.6}",49.2
+1257,374,2024,17,"{""pass_yards"": 3218, ""pass_tds"": 29, ""interceptions"": 14, ""completion_pct"": 64.1, ""qbr"": 65.9}",42.3
+1258,374,2025,15,"{""pass_yards"": 3283, ""pass_tds"": 24, ""interceptions"": 6, ""completion_pct"": 62.6, ""qbr"": 48.7}",48.5
+1259,374,2026,11,"{""pass_yards"": 2429, ""pass_tds"": 18, ""interceptions"": 6, ""completion_pct"": 64.4, ""qbr"": 60.8}",49.2
+1260,375,2023,15,"{""rush_yards"": 902, ""rush_tds"": 6, ""yards_per_carry"": 5.0, ""receptions"": 33}",64.0
+1261,375,2024,15,"{""rush_yards"": 1009, ""rush_tds"": 8, ""yards_per_carry"": 4.6, ""receptions"": 38}",61.9
+1262,375,2025,11,"{""rush_yards"": 641, ""rush_tds"": 7, ""yards_per_carry"": 4.7, ""receptions"": 24}",66.3
+1263,375,2026,12,"{""rush_yards"": 672, ""rush_tds"": 5, ""yards_per_carry"": 4.5, ""receptions"": 14}",61.7
+1264,376,2025,15,"{""rush_yards"": 912, ""rush_tds"": 8, ""yards_per_carry"": 4.6, ""receptions"": 31}",60.4
+1265,376,2026,13,"{""rush_yards"": 686, ""rush_tds"": 5, ""yards_per_carry"": 4.2, ""receptions"": 28}",61.8
+1266,377,2025,12,"{""rush_yards"": 509, ""rush_tds"": 5, ""yards_per_carry"": 4.2, ""receptions"": 25}",49.2
+1267,377,2026,14,"{""rush_yards"": 471, ""rush_tds"": 7, ""yards_per_carry"": 4.0, ""receptions"": 30}",52.4
+1268,378,2024,16,"{""rush_yards"": 805, ""rush_tds"": 5, ""yards_per_carry"": 3.6, ""receptions"": 30}",45.0
+1269,378,2025,15,"{""rush_yards"": 717, ""rush_tds"": 3, ""yards_per_carry"": 4.2, ""receptions"": 29}",47.9
+1270,378,2026,15,"{""rush_yards"": 444, ""rush_tds"": 8, ""yards_per_carry"": 4.3, ""receptions"": 18}",46.6
+1271,379,2023,17,"{""receptions"": 97, ""rec_yards"": 1112, ""rec_tds"": 6, ""yards_per_reception"": 13.1}",72.5
+1272,379,2024,12,"{""receptions"": 50, ""rec_yards"": 920, ""rec_tds"": 6, ""yards_per_reception"": 12.6}",72.7
+1273,379,2025,16,"{""receptions"": 64, ""rec_yards"": 996, ""rec_tds"": 7, ""yards_per_reception"": 15.1}",69.2
+1274,379,2026,15,"{""receptions"": 75, ""rec_yards"": 795, ""rec_tds"": 5, ""yards_per_reception"": 13.1}",65.9
+1275,380,2025,13,"{""receptions"": 64, ""rec_yards"": 937, ""rec_tds"": 8, ""yards_per_reception"": 12.7}",75.8
+1276,380,2026,16,"{""receptions"": 73, ""rec_yards"": 1368, ""rec_tds"": 10, ""yards_per_reception"": 15.8}",78.4
+1277,381,2024,15,"{""receptions"": 41, ""rec_yards"": 858, ""rec_tds"": 5, ""yards_per_reception"": 12.8}",56.0
+1278,381,2025,15,"{""receptions"": 55, ""rec_yards"": 888, ""rec_tds"": 5, ""yards_per_reception"": 10.9}",57.6
+1279,381,2026,13,"{""receptions"": 39, ""rec_yards"": 572, ""rec_tds"": 6, ""yards_per_reception"": 12.4}",54.5
+1280,382,2025,9,"{""receptions"": 37, ""rec_yards"": 432, ""rec_tds"": 7, ""yards_per_reception"": 10.8}",40.6
+1281,382,2026,15,"{""receptions"": 44, ""rec_yards"": 732, ""rec_tds"": 6, ""yards_per_reception"": 11.6}",43.8
+1282,383,2023,10,"{""receptions"": 35, ""rec_yards"": 438, ""rec_tds"": 5, ""yards_per_reception"": 11.6}",54.2
+1283,383,2024,13,"{""receptions"": 37, ""rec_yards"": 804, ""rec_tds"": 4, ""yards_per_reception"": 12.3}",56.5
+1284,383,2025,17,"{""receptions"": 70, ""rec_yards"": 922, ""rec_tds"": 6, ""yards_per_reception"": 13.7}",56.4
+1285,383,2026,11,"{""receptions"": 36, ""rec_yards"": 615, ""rec_tds"": 5, ""yards_per_reception"": 13.8}",53.1
+1286,384,2023,12,"{""receptions"": 21, ""rec_yards"": 534, ""rec_tds"": 5, ""yards_per_reception"": 11.0}",37.5
+1287,384,2024,17,"{""receptions"": 35, ""rec_yards"": 481, ""rec_tds"": 4, ""yards_per_reception"": 11.9}",30.8
+1288,384,2025,15,"{""receptions"": 32, ""rec_yards"": 521, ""rec_tds"": 3, ""yards_per_reception"": 10.1}",29.7
+1289,384,2026,14,"{""receptions"": 26, ""rec_yards"": 186, ""rec_tds"": 2, ""yards_per_reception"": 10.9}",23.2
+1290,385,2023,13,"{""receptions"": 45, ""rec_yards"": 604, ""rec_tds"": 7}",87.7
+1291,385,2024,17,"{""receptions"": 56, ""rec_yards"": 513, ""rec_tds"": 7}",85.9
+1292,385,2025,13,"{""receptions"": 49, ""rec_yards"": 518, ""rec_tds"": 6}",88.6
+1293,385,2026,15,"{""receptions"": 61, ""rec_yards"": 617, ""rec_tds"": 5}",90.1
+1294,386,2025,17,"{""receptions"": 34, ""rec_yards"": 357, ""rec_tds"": 4}",58.2
+1295,386,2026,17,"{""receptions"": 42, ""rec_yards"": 499, ""rec_tds"": 2}",54.1
+1296,387,2023,11,"{""receptions"": 36, ""rec_yards"": 324, ""rec_tds"": 2}",61.5
+1297,387,2024,12,"{""receptions"": 31, ""rec_yards"": 379, ""rec_tds"": 4}",65.3
+1298,387,2025,15,"{""receptions"": 48, ""rec_yards"": 432, ""rec_tds"": 7}",64.5
+1299,387,2026,13,"{""receptions"": 29, ""rec_yards"": 391, ""rec_tds"": 3}",67.1
+1300,388,2023,17,"{""pressures_allowed"": 23, ""sacks_allowed"": 5, ""run_block_win_rate"": 66.5}",53.3
+1301,388,2024,13,"{""pressures_allowed"": 25, ""sacks_allowed"": 3, ""run_block_win_rate"": 75.6}",56.1
+1302,388,2025,13,"{""pressures_allowed"": 20, ""sacks_allowed"": 3, ""run_block_win_rate"": 71.5}",53.9
+1303,388,2026,12,"{""pressures_allowed"": 18, ""sacks_allowed"": 4, ""run_block_win_rate"": 73.0}",59.1
+1304,389,2025,15,"{""pressures_allowed"": 26, ""sacks_allowed"": 5, ""run_block_win_rate"": 71.9}",57.8
+1305,389,2026,14,"{""pressures_allowed"": 23, ""sacks_allowed"": 3, ""run_block_win_rate"": 69.1}",62.6
+1306,390,2023,17,"{""pressures_allowed"": 28, ""sacks_allowed"": 5, ""run_block_win_rate"": 65.5}",40.1
+1307,390,2024,17,"{""pressures_allowed"": 28, ""sacks_allowed"": 5, ""run_block_win_rate"": 64.4}",40.2
+1308,390,2025,14,"{""pressures_allowed"": 28, ""sacks_allowed"": 5, ""run_block_win_rate"": 63.0}",36.1
+1309,390,2026,17,"{""pressures_allowed"": 24, ""sacks_allowed"": 6, ""run_block_win_rate"": 62.1}",34.7
+1310,391,2023,12,"{""pressures_allowed"": 21, ""sacks_allowed"": 4, ""run_block_win_rate"": 66.2}",53.4
+1311,391,2024,14,"{""pressures_allowed"": 27, ""sacks_allowed"": 4, ""run_block_win_rate"": 68.3}",48.3
+1312,391,2025,14,"{""pressures_allowed"": 26, ""sacks_allowed"": 4, ""run_block_win_rate"": 62.6}",45.7
+1313,391,2026,14,"{""pressures_allowed"": 17, ""sacks_allowed"": 6, ""run_block_win_rate"": 62.8}",40.6
+1314,392,2025,14,"{""pressures_allowed"": 27, ""sacks_allowed"": 3, ""run_block_win_rate"": 67.1}",43.0
+1315,392,2026,17,"{""pressures_allowed"": 32, ""sacks_allowed"": 4, ""run_block_win_rate"": 65.8}",43.2
+1316,393,2024,16,"{""pressures_allowed"": 30, ""sacks_allowed"": 6, ""run_block_win_rate"": 66.4}",31.7
+1317,393,2025,17,"{""pressures_allowed"": 33, ""sacks_allowed"": 6, ""run_block_win_rate"": 62.5}",31.5
+1318,393,2026,17,"{""pressures_allowed"": 24, ""sacks_allowed"": 6, ""run_block_win_rate"": 62.8}",30.1
+1319,394,2024,15,"{""pressures_allowed"": 36, ""sacks_allowed"": 5, ""run_block_win_rate"": 64.6}",45.3
+1320,394,2025,16,"{""pressures_allowed"": 28, ""sacks_allowed"": 3, ""run_block_win_rate"": 68.4}",48.0
+1321,394,2026,16,"{""pressures_allowed"": 31, ""sacks_allowed"": 4, ""run_block_win_rate"": 69.2}",48.6
+1322,395,2023,14,"{""pressures_allowed"": 25, ""sacks_allowed"": 4, ""run_block_win_rate"": 62.8}",38.2
+1323,395,2024,15,"{""pressures_allowed"": 36, ""sacks_allowed"": 6, ""run_block_win_rate"": 63.3}",36.3
+1324,395,2025,16,"{""pressures_allowed"": 36, ""sacks_allowed"": 7, ""run_block_win_rate"": 63.6}",37.8
+1325,395,2026,16,"{""pressures_allowed"": 30, ""sacks_allowed"": 4, ""run_block_win_rate"": 62.1}",37.8
+1326,396,2024,16,"{""pressures_allowed"": 35, ""sacks_allowed"": 5, ""run_block_win_rate"": 60.2}",25.7
+1327,396,2025,13,"{""pressures_allowed"": 26, ""sacks_allowed"": 6, ""run_block_win_rate"": 61.4}",25.5
+1328,396,2026,16,"{""pressures_allowed"": 35, ""sacks_allowed"": 6, ""run_block_win_rate"": 63.7}",26.8
+1329,397,2024,17,"{""tackles"": 60, ""sacks"": 7.2, ""tackles_for_loss"": 12.8}",81.7
+1330,397,2025,14,"{""tackles"": 44, ""sacks"": 8.2, ""tackles_for_loss"": 11.1}",81.0
+1331,397,2026,17,"{""tackles"": 55, ""sacks"": 9.8, ""tackles_for_loss"": 8.7}",84.3
+1332,398,2025,11,"{""tackles"": 19, ""sacks"": 3.8, ""tackles_for_loss"": 6.1}",43.4
+1333,398,2026,10,"{""tackles"": 23, ""sacks"": 5.9, ""tackles_for_loss"": 10.7}",41.8
+1334,399,2023,17,"{""tackles"": 40, ""sacks"": 5.1, ""tackles_for_loss"": 6.0}",43.1
+1335,399,2024,14,"{""tackles"": 43, ""sacks"": 5.3, ""tackles_for_loss"": 7.9}",41.9
+1336,399,2025,17,"{""tackles"": 30, ""sacks"": 2.2, ""tackles_for_loss"": 5.9}",43.5
+1337,399,2026,17,"{""tackles"": 34, ""sacks"": 3.1, ""tackles_for_loss"": 3.4}",37.3
+1338,400,2023,16,"{""tackles"": 45, ""sacks"": 6.8, ""tackles_for_loss"": 5.9}",58.4
+1339,400,2024,14,"{""tackles"": 32, ""sacks"": 5.3, ""tackles_for_loss"": 8.3}",62.6
+1340,400,2025,15,"{""tackles"": 46, ""sacks"": 6.1, ""tackles_for_loss"": 7.8}",58.5
+1341,400,2026,17,"{""tackles"": 52, ""sacks"": 5.2, ""tackles_for_loss"": 5.2}",51.9
+1342,401,2025,13,"{""tackles"": 33, ""sacks"": 6.1, ""tackles_for_loss"": 10.4}",63.7
+1343,401,2026,17,"{""tackles"": 48, ""sacks"": 7.4, ""tackles_for_loss"": 8.0}",60.4
+1344,402,2023,12,"{""tackles"": 22, ""sacks"": 4.9, ""tackles_for_loss"": 6.3}",35.7
+1345,402,2024,17,"{""tackles"": 43, ""sacks"": 4.0, ""tackles_for_loss"": 5.1}",37.9
+1346,402,2025,14,"{""tackles"": 29, ""sacks"": 3.4, ""tackles_for_loss"": 8.7}",38.5
+1347,402,2026,17,"{""tackles"": 45, ""sacks"": 4.7, ""tackles_for_loss"": 5.9}",40.2
+1348,403,2023,16,"{""sacks"": 11.9, ""pressures"": 52, ""tackles"": 38}",79.7
+1349,403,2024,14,"{""sacks"": 9.3, ""pressures"": 48, ""tackles"": 30}",82.9
+1350,403,2025,16,"{""sacks"": 11.3, ""pressures"": 44, ""tackles"": 32}",76.5
+1351,403,2026,17,"{""sacks"": 10.4, ""pressures"": 51, ""tackles"": 44}",72.1
+1352,404,2023,17,"{""sacks"": 3.4, ""pressures"": 32, ""tackles"": 25}",37.7
+1353,404,2024,14,"{""sacks"": 6.7, ""pressures"": 27, ""tackles"": 22}",36.9
+1354,404,2025,17,"{""sacks"": 6.5, ""pressures"": 23, ""tackles"": 27}",32.2
+1355,404,2026,13,"{""sacks"": 2.4, ""pressures"": 9, ""tackles"": 18}",27.8
+1356,405,2023,15,"{""sacks"": 6.4, ""pressures"": 38, ""tackles"": 26}",55.9
+1357,405,2024,10,"{""sacks"": 7.7, ""pressures"": 25, ""tackles"": 15}",49.5
+1358,405,2025,14,"{""sacks"": 5.9, ""pressures"": 28, ""tackles"": 18}",45.2
+1359,405,2026,16,"{""sacks"": 6.0, ""pressures"": 23, ""tackles"": 30}",41.6
+1360,406,2025,14,"{""sacks"": 4.5, ""pressures"": 28, ""tackles"": 19}",37.1
+1361,406,2026,12,"{""sacks"": 5.2, ""pressures"": 25, ""tackles"": 16}",38.8
+1362,407,2023,13,"{""tackles"": 63, ""sacks"": 3.4, ""interceptions"": 1, ""pass_deflections"": 5}",70.7
+1363,407,2024,16,"{""tackles"": 76, ""sacks"": 3.1, ""interceptions"": 2, ""pass_deflections"": 6}",62.5
+1364,407,2025,17,"{""tackles"": 91, ""sacks"": 3.3, ""interceptions"": 1, ""pass_deflections"": 4}",56.8
+1365,407,2026,15,"{""tackles"": 49, ""sacks"": 2.9, ""interceptions"": 2, ""pass_deflections"": 5}",49.7
+1366,408,2023,15,"{""tackles"": 71, ""sacks"": 3.2, ""interceptions"": 2, ""pass_deflections"": 5}",49.0
+1367,408,2024,14,"{""tackles"": 46, ""sacks"": 3.6, ""interceptions"": 1, ""pass_deflections"": 5}",51.2
+1368,408,2025,12,"{""tackles"": 45, ""sacks"": 3.8, ""interceptions"": 2, ""pass_deflections"": 4}",50.9
+1369,408,2026,17,"{""tackles"": 83, ""sacks"": 1.4, ""interceptions"": 2, ""pass_deflections"": 6}",51.8
+1370,409,2023,17,"{""tackles"": 66, ""sacks"": 1.5, ""interceptions"": 1, ""pass_deflections"": 6}",42.2
+1371,409,2024,17,"{""tackles"": 67, ""sacks"": 3.1, ""interceptions"": 1, ""pass_deflections"": 4}",39.8
+1372,409,2025,17,"{""tackles"": 66, ""sacks"": 1.5, ""interceptions"": 1, ""pass_deflections"": 2}",33.4
+1373,409,2026,17,"{""tackles"": 57, ""sacks"": 1.7, ""interceptions"": 1, ""pass_deflections"": 5}",34.8
+1374,410,2023,13,"{""tackles"": 53, ""sacks"": 4.0, ""interceptions"": 2, ""pass_deflections"": 4}",50.4
+1375,410,2024,12,"{""tackles"": 57, ""sacks"": 2.4, ""interceptions"": 1, ""pass_deflections"": 5}",52.7
+1376,410,2025,17,"{""tackles"": 74, ""sacks"": 2.3, ""interceptions"": 3, ""pass_deflections"": 5}",54.1
+1377,410,2026,14,"{""tackles"": 68, ""sacks"": 1.5, ""interceptions"": 1, ""pass_deflections"": 3}",52.9
+1378,411,2023,15,"{""tackles"": 76, ""sacks"": 4.3, ""interceptions"": 1, ""pass_deflections"": 4}",56.1
+1379,411,2024,17,"{""tackles"": 86, ""sacks"": 2.2, ""interceptions"": 1, ""pass_deflections"": 4}",53.9
+1380,411,2025,15,"{""tackles"": 64, ""sacks"": 2.0, ""interceptions"": 2, ""pass_deflections"": 5}",48.9
+1381,411,2026,15,"{""tackles"": 64, ""sacks"": 2.6, ""interceptions"": 1, ""pass_deflections"": 4}",43.7
+1382,412,2025,13,"{""pass_deflections"": 7, ""interceptions"": 1, ""tackles"": 34, ""targets_allowed_comp_pct"": 64.3}",66.1
+1383,412,2026,13,"{""pass_deflections"": 13, ""interceptions"": 2, ""tackles"": 29, ""targets_allowed_comp_pct"": 53.5}",64.2
+1384,413,2023,12,"{""pass_deflections"": 6, ""interceptions"": 3, ""tackles"": 26, ""targets_allowed_comp_pct"": 55.0}",47.0
+1385,413,2024,12,"{""pass_deflections"": 13, ""interceptions"": 2, ""tackles"": 29, ""targets_allowed_comp_pct"": 64.8}",40.7
+1386,413,2025,15,"{""pass_deflections"": 10, ""interceptions"": 2, ""tackles"": 32, ""targets_allowed_comp_pct"": 58.7}",37.3
+1387,413,2026,14,"{""pass_deflections"": 8, ""interceptions"": 2, ""tackles"": 30, ""targets_allowed_comp_pct"": 65.0}",31.2
+1388,414,2024,12,"{""pass_deflections"": 12, ""interceptions"": 4, ""tackles"": 21, ""targets_allowed_comp_pct"": 63.0}",46.7
+1389,414,2025,14,"{""pass_deflections"": 15, ""interceptions"": 2, ""tackles"": 34, ""targets_allowed_comp_pct"": 62.0}",48.8
+1390,414,2026,15,"{""pass_deflections"": 11, ""interceptions"": 4, ""tackles"": 30, ""targets_allowed_comp_pct"": 58.4}",50.8
+1391,415,2025,14,"{""pass_deflections"": 6, ""interceptions"": 2, ""tackles"": 27, ""targets_allowed_comp_pct"": 60.1}",38.5
+1392,415,2026,16,"{""pass_deflections"": 7, ""interceptions"": 2, ""tackles"": 46, ""targets_allowed_comp_pct"": 68.6}",37.3
+1393,416,2023,17,"{""pass_deflections"": 9, ""interceptions"": 1, ""tackles"": 39, ""targets_allowed_comp_pct"": 61.2}",33.2
+1394,416,2024,14,"{""pass_deflections"": 6, ""interceptions"": 0, ""tackles"": 21, ""targets_allowed_comp_pct"": 63.3}",23.3
+1395,416,2025,14,"{""pass_deflections"": 5, ""interceptions"": 2, ""tackles"": 26, ""targets_allowed_comp_pct"": 63.4}",21.7
+1396,416,2026,14,"{""pass_deflections"": 9, ""interceptions"": 0, ""tackles"": 19, ""targets_allowed_comp_pct"": 63.1}",15.3
+1397,417,2023,17,"{""pass_deflections"": 12, ""interceptions"": 3, ""tackles"": 37, ""targets_allowed_comp_pct"": 59.2}",59.8
+1398,417,2024,15,"{""pass_deflections"": 10, ""interceptions"": 4, ""tackles"": 50, ""targets_allowed_comp_pct"": 54.6}",61.5
+1399,417,2025,9,"{""pass_deflections"": 14, ""interceptions"": 2, ""tackles"": 22, ""targets_allowed_comp_pct"": 53.8}",61.0
+1400,417,2026,17,"{""pass_deflections"": 8, ""interceptions"": 3, ""tackles"": 42, ""targets_allowed_comp_pct"": 62.3}",62.8
+1401,418,2023,11,"{""tackles"": 52, ""interceptions"": 5, ""pass_deflections"": 10}",93.8
+1402,418,2024,15,"{""tackles"": 92, ""interceptions"": 4, ""pass_deflections"": 12}",94.2
+1403,418,2025,14,"{""tackles"": 70, ""interceptions"": 3, ""pass_deflections"": 10}",92.8
+1404,418,2026,13,"{""tackles"": 62, ""interceptions"": 4, ""pass_deflections"": 8}",87.5
+1405,419,2023,15,"{""tackles"": 61, ""interceptions"": 1, ""pass_deflections"": 8}",49.9
+1406,419,2024,16,"{""tackles"": 54, ""interceptions"": 1, ""pass_deflections"": 9}",50.6
+1407,419,2025,16,"{""tackles"": 54, ""interceptions"": 2, ""pass_deflections"": 7}",51.1
+1408,419,2026,17,"{""tackles"": 55, ""interceptions"": 1, ""pass_deflections"": 7}",48.6
+1409,420,2025,17,"{""tackles"": 62, ""interceptions"": 2, ""pass_deflections"": 4}",52.8
+1410,420,2026,17,"{""tackles"": 60, ""interceptions"": 3, ""pass_deflections"": 9}",52.9
+1411,421,2025,17,"{""tackles"": 72, ""interceptions"": 3, ""pass_deflections"": 6}",47.0
+1412,421,2026,14,"{""tackles"": 62, ""interceptions"": 1, ""pass_deflections"": 3}",50.9
+1413,422,2023,16,"{""field_goal_pct"": 91.6, ""punt_avg"": 44.9, ""kicking_rating"": 85.7}",88.7
+1414,422,2024,17,"{""field_goal_pct"": 96.7, ""punt_avg"": 45.0, ""kicking_rating"": 89.0}",85.5
+1415,422,2025,16,"{""field_goal_pct"": 95.3, ""punt_avg"": 42.4, ""kicking_rating"": 87.8}",84.3
+1416,422,2026,16,"{""field_goal_pct"": 93.8, ""punt_avg"": 47.4, ""kicking_rating"": 82.8}",80.6
+1417,423,2024,16,"{""field_goal_pct"": 82.0, ""punt_avg"": 43.7, ""kicking_rating"": 65.4}",51.5
+1418,423,2025,17,"{""field_goal_pct"": 80.5, ""punt_avg"": 42.3, ""kicking_rating"": 68.7}",55.1
+1419,423,2026,17,"{""field_goal_pct"": 84.7, ""punt_avg"": 42.4, ""kicking_rating"": 66.5}",57.4
+1420,424,2023,17,"{""field_goal_pct"": 89.6, ""punt_avg"": 41.4, ""kicking_rating"": 76.5}",56.0
+1421,424,2024,12,"{""field_goal_pct"": 80.7, ""punt_avg"": 42.3, ""kicking_rating"": 65.1}",53.9
+1422,424,2025,17,"{""field_goal_pct"": 80.9, ""punt_avg"": 41.2, ""kicking_rating"": 67.2}",50.6
+1423,424,2026,15,"{""field_goal_pct"": 82.6, ""punt_avg"": 42.2, ""kicking_rating"": 60.6}",46.8

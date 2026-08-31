@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif;
+
+  /* Slate-navy analytics surface, not a consumer/fantasy palette. */
+  --color-surface-950: #0a0e17;
+  --color-surface-900: #0f1420;
+  --color-surface-800: #151b2b;
+  --color-surface-700: #1d2438;
+  --color-surface-600: #2a3350;
+  --color-surface-500: #3a4568;
+
+  --color-ink-100: #f4f6fb;
+  --color-ink-300: #c3cadd;
+  --color-ink-500: #8791ab;
+  --color-ink-600: #6a7390;
+
+  --color-brand-400: #4fd1c5;
+  --color-brand-500: #2bb8ab;
+  --color-brand-600: #1f9a8f;
+
+  --color-status-strong: #34d399;
+  --color-status-moderate: #fbbf24;
+  --color-status-concern: #fb923c;
+  --color-status-critical: #f87171;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface-950);
+  color: var(--color-ink-100);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-surface-900);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-600);
+  border-radius: 6px;
+}
